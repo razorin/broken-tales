@@ -1,0 +1,206 @@
+<div class="bt-roll-dialog-body">
+  <!-- CABECERA EDITORIAL TEXTURIZADA -->
+  <div class="bt-dlg-hero">
+    <img src="{{actorImg}}" alt="{{actorName}}" class="bt-dlg-avatar" />
+    <div class="bt-dlg-hero-info">
+      <div class="bt-dlg-hero-name">{{actorName}}</div>
+      <div class="bt-dlg-hero-meta">
+        {{#if egoActivo}}
+          <span class="bt-dlg-ego-tag" data-tooltip="{{egoActivoSnippet}}">
+            <i class="fas fa-fire"></i> {{egoActivo.name}}
+          </span>
+        {{else}}
+          <span>Asistente de prueba · Monad Echo</span>
+        {{/if}}
+      </div>
+    </div>
+    <div class="bt-dlg-hero-stat" data-tooltip="Suma de Éxitos básicos + modificadores + Soma (sin riesgo)">
+      <span>Garantizados</span>
+      <strong data-guaranteed-value>1</strong>
+    </div>
+  </div>
+
+  <!-- FILA 1: TIPO DE PRUEBA + NIVEL DE OPOSICIÓN -->
+  <div class="bt-dlg-top-grid">
+    <div class="bt-dlg-group">
+      <div class="bt-dlg-label">
+        <span>Tipo de prueba</span>
+        <i class="fas fa-circle-question bt-help-icon" data-tooltip="Posición: buscas imponerte en la escena (puede infligir 1 Herida). Defensa: evitas un ataque o peligro."></i>
+      </div>
+      <div class="bt-segmented">
+        <button type="button" class="bt-seg-btn is-active" data-test-type="posicion" data-tooltip="{{localize 'BROKEN_TALES.TestType.PosicionDesc'}}">
+          <i class="fas fa-crosshairs"></i> Posición
+        </button>
+        <button type="button" class="bt-seg-btn" data-test-type="defensa" data-tooltip="{{localize 'BROKEN_TALES.TestType.DefensaDesc'}}">
+          <i class="fas fa-shield-alt"></i> Defensa
+        </button>
+      </div>
+    </div>
+
+    <div class="bt-dlg-group">
+      <div class="bt-dlg-label">
+        <span>Nivel de Oposición (NO)</span>
+        <div class="bt-inline-stepper">
+          <button type="button" class="bt-step-xs" data-step-field="no" data-step-delta="-1">−</button>
+          <strong class="bt-no-display" data-no-value>5</strong>
+          <button type="button" class="bt-step-xs" data-step-field="no" data-step-delta="1">+</button>
+        </div>
+      </div>
+      <div class="bt-no-bar">
+        {{#each oppositionPresets as |p|}}
+          <button type="button" class="bt-no-btn {{#if (btEq p.value 5)}}is-active{{/if}}" data-no-preset="{{p.value}}">
+            {{p.label}}
+          </button>
+        {{/each}}
+      </div>
+      {{#if isAldeano}}
+        {{#unless ignoraHorror}}
+          <label class="bt-horror-check" data-tooltip="{{localize 'BROKEN_TALES.Aldeano.HorrorDesc'}}">
+            <input type="checkbox" data-horror-check />
+            <span>Horror de los Cuentos Rotos (+1 NO)</span>
+          </label>
+        {{/unless}}
+      {{/if}}
+    </div>
+  </div>
+
+  <!-- FILA 2: DESCRIPTORES -->
+  <div class="bt-dlg-group">
+    <div class="bt-dlg-label">
+      <span>Descriptor aplicado</span>
+      <span class="bt-base-badge" data-base-badge>Base: 1</span>
+    </div>
+
+    <div class="bt-descriptor-picker">
+      <button type="button" class="bt-desc-pill bt-desc-pill-none is-selected" data-no-descriptor>
+        Ninguno (1)
+      </button>
+      {{#each descriptores as |d|}}
+        <button
+          type="button"
+          class="bt-desc-pill {{#if d.selected}}is-selected{{/if}}"
+          data-descriptor-id="{{d.id}}"
+          data-tooltip="{{d.snippet}}"
+        >
+          <span>{{d.name}}</span>
+          {{#if d.especializacion}}<i class="fas fa-star bt-star-mini"></i>{{/if}}
+        </button>
+      {{/each}}
+    </div>
+
+    <label class="bt-spec-toggle" data-spec-wrap hidden>
+      <input type="checkbox" data-spec-check />
+      <span><i class="fas fa-star"></i> {{localize "BROKEN_TALES.RollDialog.UsarEspecializacion"}}</span>
+    </label>
+  </div>
+
+  <!-- FILA 3: SOMA Y MODIFICADORES EN UNA SOLA BARRA TÁCTICA -->
+  <div class="bt-dlg-mods-bar">
+    <div class="bt-mod-inline bt-mod-inline-soma">
+      <div class="bt-mod-meta">
+        <span>Soma</span>
+        <small>Disp.: <b data-soma-remaining>{{somaActual}} / {{somaMax}}</b></small>
+      </div>
+      <div class="bt-inline-stepper">
+        <button type="button" class="bt-step-xs" data-step-field="soma" data-step-delta="-1">−</button>
+        <strong data-soma-value>0</strong>
+        <button type="button" class="bt-step-xs" data-step-field="soma" data-step-delta="1">+</button>
+      </div>
+    </div>
+
+    <div class="bt-mod-inline">
+      <div class="bt-mod-meta">
+        <span>Dones / Ego</span>
+        <small>Éxitos +</small>
+      </div>
+      <div class="bt-inline-stepper">
+        <button type="button" class="bt-step-xs" data-step-field="add" data-step-delta="-1">−</button>
+        <strong data-add-value>0</strong>
+        <button type="button" class="bt-step-xs" data-step-field="add" data-step-delta="1">+</button>
+      </div>
+    </div>
+
+    <div class="bt-mod-inline">
+      <div class="bt-mod-meta">
+        <span>Penalizadores</span>
+        <small>Restan −</small>
+      </div>
+      <div class="bt-inline-stepper">
+        <button type="button" class="bt-step-xs" data-step-field="pen" data-step-delta="-1">−</button>
+        <strong data-pen-value>0</strong>
+        <button type="button" class="bt-step-xs" data-step-field="pen" data-step-delta="1">+</button>
+      </div>
+    </div>
+  </div>
+
+  {{#if hasContadores}}
+    <div class="bt-dlg-counter-row">
+      <label class="bt-field-inline">
+        <span>{{localize "BROKEN_TALES.RollDialog.GastarContador"}}</span>
+        <select data-counter-select>
+          <option value="">— Ninguno —</option>
+          {{#each contadores as |c|}}
+            <option value="{{c.id}}">{{c.name}} ({{c.valor}})</option>
+          {{/each}}
+        </select>
+      </label>
+    </div>
+  {{/if}}
+
+  <!-- FILA 4: APUESTA MONAD ECHO CON BARRAS DE RIESGO EN VIVO -->
+  <div class="bt-wager-panel">
+    <div class="bt-dlg-label">
+      <span>
+        Apuesta de la prueba
+        <i class="fas fa-circle-question bt-help-icon" data-tooltip="{{localize 'BROKEN_TALES.RollDialog.ObjetivoHelp'}}"></i>
+      </span>
+      <span class="bt-wager-legend">
+        <i class="bt-dot-ok"></i> Éxito · <i class="bt-dot-fail"></i> Lobo (1)
+      </span>
+    </div>
+
+    <div class="bt-target-grid">
+      <button type="button" class="bt-target-card" data-target-card="triunfoCoste">
+        <div class="bt-target-top">
+          <span class="bt-target-title">Con coste</span>
+          <span class="bt-target-threshold" data-target-threshold>NO (5)</span>
+        </div>
+        <strong class="bt-target-dice" data-target-dice>4 dados</strong>
+        <div class="bt-risk-bar"><span class="bt-risk-fill" data-target-bar style="width: 48%"></span></div>
+        <span class="bt-target-prob" data-target-prob></span>
+      </button>
+
+      <button type="button" class="bt-target-card is-selected" data-target-card="triunfo">
+        <div class="bt-target-top">
+          <span class="bt-target-title">Triunfo</span>
+          <span class="bt-target-threshold" data-target-threshold>NO +1 (6)</span>
+        </div>
+        <strong class="bt-target-dice" data-target-dice>5 dados</strong>
+        <div class="bt-risk-bar"><span class="bt-risk-fill" data-target-bar style="width: 40%"></span></div>
+        <span class="bt-target-prob" data-target-prob></span>
+      </button>
+
+      <button type="button" class="bt-target-card" data-target-card="triunfoIncremento">
+        <div class="bt-target-top">
+          <span class="bt-target-title">Incremento</span>
+          <span class="bt-target-threshold" data-target-threshold>NO +2 (7)</span>
+        </div>
+        <strong class="bt-target-dice" data-target-dice>6 dados</strong>
+        <div class="bt-risk-bar"><span class="bt-risk-fill" data-target-bar style="width: 33%"></span></div>
+        <span class="bt-target-prob" data-target-prob></span>
+      </button>
+    </div>
+
+    <div class="bt-wager-summary" data-wager-summary></div>
+
+    <div class="bt-manual-dice-row">
+      <div class="bt-inline-stepper" data-tooltip="Ajuste libre del número de dados">
+        <span class="bt-micro-label">Dados:</span>
+        <button type="button" class="bt-step-xs" data-step-field="dice" data-step-delta="-1">−</button>
+        <strong data-final-dice>0</strong>
+        <button type="button" class="bt-step-xs" data-step-field="dice" data-step-delta="1">+</button>
+      </div>
+      <input type="text" class="bt-note-input" data-roll-note placeholder="Nota opcional (don usado, detalle narrativo...)" />
+    </div>
+  </div>
+</div>

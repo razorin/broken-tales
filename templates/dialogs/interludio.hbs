@@ -1,0 +1,106 @@
+<div class="bt-interludio-body">
+  <p class="bt-interludio-intro">{{localize "BROKEN_TALES.Interludio.Intro"}}</p>
+
+  <!-- 1. ÉRASE UNA VEZ -->
+  <div class="bt-dialog-block">
+    <div class="bt-block-label">{{localize "BROKEN_TALES.Interludio.EraseUnaVezTitle"}}</div>
+    {{#if hasMarcados}}
+      <ul class="bt-marked-list">
+        {{#each marcados as |m|}}
+          <li><i class="fas fa-check-circle"></i> {{m.name}}</li>
+        {{/each}}
+      </ul>
+      <label class="bt-check-row">
+        <input type="checkbox" name="convertirMarcas" checked />
+        <span>Convertir marcas en <strong>+{{marcadosCount}} PX</strong> y limpiar casillas</span>
+      </label>
+    {{else}}
+      <p class="bt-empty-msg">{{localize "BROKEN_TALES.Interludio.SinMarcados"}}</p>
+    {{/if}}
+  </div>
+
+  <!-- 2. DESCANSO GRATUITO -->
+  <div class="bt-dialog-block">
+    <div class="bt-block-label">{{localize "BROKEN_TALES.Interludio.DescansoTitle"}}</div>
+    <div class="bt-radio-row">
+      <label class="bt-radio-card">
+        <input type="radio" name="descansoGratuito" value="soma" checked />
+        <span>
+          <strong>{{localize "BROKEN_TALES.Interludio.RecuperarSoma"}}</strong>
+          <small>Soma actual: {{somaActual}} / {{somaMax}}</small>
+        </span>
+      </label>
+      <label class="bt-radio-card {{#unless hasHeridasCurables}}is-disabled{{/unless}}">
+        <input type="radio" name="descansoGratuito" value="herida" {{#unless hasHeridasCurables}}disabled{{/unless}} />
+        <span>
+          <strong>{{localize "BROKEN_TALES.Interludio.CurarHerida"}}</strong>
+          <small>{{#if hasHeridasCurables}}Elegir herida curable{{else}}{{localize "BROKEN_TALES.Interludio.SinHeridasCurables"}}{{/if}}</small>
+        </span>
+      </label>
+    </div>
+
+    {{#if hasHeridasCurables}}
+      <div class="bt-sub-select" data-free-wound-wrap hidden>
+        <label class="bt-field-inline">
+          <span>Herida a curar gratis:</span>
+          <select name="heridaGratuitaId">
+            {{#each heridasCurables as |h|}}
+              <option value="{{h.id}}">{{h.name}}</option>
+            {{/each}}
+          </select>
+        </label>
+      </div>
+    {{/if}}
+  </div>
+
+  <!-- 3. GASTAR PX ADICIONALES -->
+  <div class="bt-dialog-block">
+    <div class="bt-block-head">
+      <span class="bt-block-label">{{localize "BROKEN_TALES.Interludio.GastarPXTitle"}}</span>
+      <span class="bt-px-counter">
+        PX: <strong data-px-available>{{pxTrasMarcas}}</strong> · Restantes: <strong data-px-remaining>{{pxTrasMarcas}}</strong>
+      </span>
+    </div>
+
+    <div class="bt-px-shop">
+      <label class="bt-field-inline">
+        <span>{{localize "BROKEN_TALES.Interludio.ExtraSoma"}}</span>
+        <input type="number" name="pxSoma" value="0" min="0" max="10" class="bt-small-num" />
+      </label>
+
+      {{#if hasHeridasCurables}}
+        <label class="bt-field-inline">
+          <span>{{localize "BROKEN_TALES.Interludio.ExtraHerida"}}</span>
+          <select name="pxHeridaId">
+            <option value="">— Ninguna —</option>
+            {{#each heridasCurables as |h|}}
+              <option value="{{h.id}}">{{h.name}}</option>
+            {{/each}}
+          </select>
+        </label>
+      {{/if}}
+
+      {{#if hasDescriptoresSinEspec}}
+        <label class="bt-field-inline">
+          <span>{{localize "BROKEN_TALES.Interludio.ComprarEspec"}}</span>
+          <select name="pxEspecId">
+            <option value="">— Ninguno —</option>
+            {{#each descriptoresSinEspec as |d|}}
+              <option value="{{d.id}}">{{d.name}}</option>
+            {{/each}}
+          </select>
+        </label>
+      {{/if}}
+
+      <label class="bt-check-row">
+        <input type="checkbox" name="pxComprarDon" />
+        <span>{{localize "BROKEN_TALES.Interludio.ComprarDonEscenario"}}</span>
+      </label>
+
+      <div class="bt-don-escenario-fields" data-don-escenario-fields hidden>
+        <input type="text" name="donEscenarioNombre" placeholder="{{localize 'BROKEN_TALES.Interludio.NombreDonEscenario'}}" />
+        <textarea name="donEscenarioDesc" rows="2" placeholder="{{localize 'BROKEN_TALES.Interludio.DescDonEscenario'}}"></textarea>
+      </div>
+    </div>
+  </div>
+</div>

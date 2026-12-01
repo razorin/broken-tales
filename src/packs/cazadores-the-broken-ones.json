@@ -1,0 +1,708 @@
+[
+  {
+    "_id": "btCazBO000000001",
+    "name": "Alice de Otros Mundos",
+    "img": "systems/broken-tales/assets/portraits/alice-otros-mundos.webp",
+    "soma": 5,
+    "resumen": "<p>Soy una joven doctora que ha dedicado toda su vida al tratamiento de las enfermedades mentales. Las comprendo, pues yo también padezco una, y solo quienes se quemaron jugando con fuego pueden comprender sus peligros. Tras un oscuro periodo en el que dirigí un sanatorio, la Orden me despojó de todos los honores y títulos académicos, reduciéndome a la condición de delincuente. Pero no tardaron en comprender el alcance de mis estudios y la importancia de mis capacidades. Tras poseer al mismísimo Papa, llegué a un acuerdo con la Orden. Me permitirán continuar mis estudios, pero solo podré estudiar a las criaturas contra las que luchan. Y quizá, a través de las mentes distorsionadas de los cuentos rotos, pueda demostrar que los mundos que visité de niña son reales y no las divagaciones de una mente insana.</p>",
+    "descriptores": [
+      {
+        "name": "Médica y psiquiatra fría",
+        "descripcion": "<p>Soy médica y psiquiatra experta, y diagnosticar enfermedades es sencillo. Mi trabajo me ha vuelto especialmente fría y desapegada.</p>"
+      },
+      {
+        "name": "Cheshire, lince amaestrado",
+        "descripcion": "<p>Cheshire, mi fiel lince amaestrado, es la más fiable de las compañeras: una sombra que me mantiene a salvo de cualquier amenaza. El apego que siente por mí Cheshire es una obsesión y puede llegar a amenazar a quienes no quieren hacerme daño.</p>"
+      },
+      {
+        "name": "Visiones de otros mundos",
+        "descripcion": "<p>De niña viajé a otros mundos y mi mente puede percibir y ver cosas más allá de la percepción común. Los recuerdos de mi infancia me persiguen y a menudo me pierdo en visiones del pasado.</p>"
+      }
+    ],
+    "dones": [
+      {
+        "name": "Médica",
+        "costeSoma": 1,
+        "costeSomaNota": "1/escenario · 1 Soma (calmar)",
+        "descripcion": "<p>Una vez por escenario, cuando dedicas tiempo a tratar una herida, puedes curar 1 Herida que haya sufrido uno de tus pacientes, y también resucitarlo de una muerte aparente o de la inconsciencia. Puedes gastar 1 Soma para tranquilizar y calmar a alguien que esté asustado o experimentando cualquier sentimiento negativo. Si lo haces, obtienes 1 Éxito adicional en cualquier prueba que implique la interacción con ese paciente durante el resto del escenario.</p>"
+      },
+      {
+        "name": "Cheshire la lince",
+        "costeSoma": 1,
+        "costeSomaNota": "1 Soma (inmaterial)",
+        "descripcion": "<p>Cheshire es un PNJ totalmente bajo tu control y tiene el siguiente perfil: <strong>NO Intermedio 5 – (2 Heridas)</strong>.</p><p><em>Descriptor:</em> soy una lince salvaje, grande y malhumorada, y solo vivo para servir a Alicia.</p><p><em>Don – Dos almas:</em> compartes tu alma con Cheshire, y puedes ver y sentir a través de sus sentidos. Puedes gastar 1 Soma para hacer inmaterial a Cheshire durante una acción y permitirle atravesar cualquier obstáculo.</p>"
+      }
+    ],
+    "egoOscuro": {
+      "name": "Alice de Otros Mundos",
+      "costeSoma": 1,
+      "activador": "Observar un detalle que no coincide con lo que consideras normal.",
+      "descripcion": "<p>Como acción, puedes gastar 1 Soma para intentar poseer el cuerpo de una persona o animal que te esté mirando a los ojos. Es posible que poseer a individuos especialmente poderosos requiera una prueba de posición. Puedes actuar a través del cuerpo que posees y seguir utilizando tus dones y descriptores, pero obtienes un descriptor adicional creado por el Narrador y que representa las aptitudes del cuerpo que posees. La posesión termina al final de la escena, momento en el que el cuerpo poseído sufre 1 Herida, o si decides volver a tu cuerpo por voluntad propia. Mientras controlas el cuerpo de otra persona, tu cuerpo original queda inerte y a merced del mundo. No puedes poseer a cuentos rotos ni a criaturas sobrenaturales. Tu mente no es fácil de controlar, por lo que obtienes 1 Éxito adicional en las pruebas de defensa contra cualquier tipo de control mental y magia.</p>"
+    },
+    "equipo": [
+      "Una valiosa bata de médica",
+      "Libros sobre la psique humana",
+      "Un reloj, regalo de alguien que conocí en mis viajes",
+      "Una pata de conejo de la suerte",
+      "Un juego de bisturíes afilados",
+      "Un maletín de médica",
+      "Una baraja de cartas a la que le falta la reina de corazones"
+    ]
+  },
+  {
+    "_id": "btCazBO000000002",
+    "name": "Bella y su Bestia",
+    "img": "systems/broken-tales/assets/portraits/bella-y-su-bestia.webp",
+    "soma": 6,
+    "resumen": "<p>Soy Bellina Cantalupo, pero todos me llaman Bella. Una vez fui la criada de la novia del monstruoso Dionysus Gonsalva. Jugué bien mis cartas, encandilé al noble y accedí al poder. Por desgracia, la Orden se interpuso y saboteó todo lo que había construido. Como castigo, me ataron mágicamente a Dionysus y ahora nuestras almas están entrelazadas. Siento su dolor y sus instintos bestiales. Dionysus percibe, a su vez, mi repugnancia hacia él, pero eso no afecta al profundo amor que siente por mí. Sirvo a la Orden con la esperanza de obtener su clemencia y ser liberada de este castigo. Sin embargo, en el fondo de mi corazón, sigo anhelando el poder que se me negó por haber nacido campesina, pero que sé que merezco.</p>",
+    "descriptores": [
+      {
+        "name": "Protegida por Dionysus",
+        "descripcion": "<p>Dionysus me sigue y me protege como una bestia fiel, y responde a todas mis órdenes. Por muy útil que sea, siento asco cada vez que se acerca a mí.</p>"
+      },
+      {
+        "name": "Carismática y afable",
+        "descripcion": "<p>Soy carismática y afable. Mi aire innato de superioridad fascina a la gente sencilla. Me encanta tener todas las miradas puestas en mí.</p>"
+      },
+      {
+        "name": "Vínculo maldito con la Bestia",
+        "descripcion": "<p>Estoy unida a Dionysus y compartimos el dolor y las percepciones. Él siempre sabrá dónde estoy y viceversa. Para mí, esa es la parte más humillante de la maldición.</p>"
+      }
+    ],
+    "dones": [
+      {
+        "name": "La Bestia",
+        "costeSoma": 0,
+        "costeSomaNota": "Compañero ligado",
+        "descripcion": "<p>Dionysus es un PNJ totalmente bajo tu control y tiene el siguiente perfil: <strong>NO Intermedio 5 – (Heridas: el valor actual de Bella)</strong>.</p><p><em>Descriptor:</em> soy un hombre bestia poderoso y salvaje. Solo el olor de Bella me mantiene bajo control.</p><p><em>Don – Monstruoso:</em> si se propone matar a alguien, Dionysus puede actuar dos veces en cada intercambio. Una vez por escena, puede romper o levantar incluso un objeto grande con extrema facilidad. Durante las escenas, tú decides cómo actúa Dionysus. Cualquier Herida que sufra uno de vosotros se aplica también al otro. Cuando Dionysus está a pocos pasos, sufres 1 Penalizador a todas las pruebas debido a la fuerte repugnancia que sientes por él.</p>"
+      },
+      {
+        "name": "La Bella",
+        "costeSoma": 1,
+        "costeSomaNota": "1/escena · 1 Soma",
+        "descripcion": "<p>Una vez por escena, cuando conoces a alguien nuevo, puedes gastar 1 Soma y declarar que te has encontrado con esa persona en el pasado y que hiciste algún tipo de trato. Crea, de acuerdo con el Narrador, un objetivo para dicha persona que represente el trato. Si te tomas el tiempo de hablar con alguien, el Narrador debe revelarte una pista sobre su objetivo actual o un inconveniente de uno de sus descriptores. Cuando alguien muestra un gran interés por ti, Dionysus, si está presente, pierde el uso del don <em>Monstruoso</em> debido a los fuertes celos y a la vergüenza que siente por sí mismo.</p>"
+      }
+    ],
+    "egoOscuro": {
+      "name": "Bestias en cuerpo y alma",
+      "activador": "Desatar el poder salvaje de Dionysus, o humillar o traicionar a alguien, revelando tu verdadera naturaleza.",
+      "descripcion": "<p>Cuando revelas tu verdadera naturaleza, todos se horrorizan. Uno es una bestia en cuerpo, mientras que la otra es una bestia en alma. Recibes <strong>3 Contadores de salvajismo</strong> que puedes gastar durante la escena para:</p><ol><li>Infligir 1 Herida adicional, si Dionysus gasta una acción para ayudarte en el ataque. La Herida será un tajo impresionantemente sangriento.</li><li>Hacer que un PNJ menor pierda su acción al sentirse intimidado por haber presenciado la furia de Dionysus.</li><li>Si Dionysus no está presente en la escena, puede aparecer inmediatamente (posiblemente abriendo una brecha en el entorno y derribando cualquier posible obstáculo) para apoyarte.</li><li>Llevar a cabo una segunda acción en el intercambio, si Dionysus gasta una de las suyas para abrirte el camino.</li></ol>"
+    },
+    "contadores": [
+      {
+        "name": "Contadores de salvajismo",
+        "valor": 0,
+        "max": 3,
+        "inicial": 0,
+        "descripcion": "Recibes 3 al activar tu Ego Oscuro (Bestias en cuerpo y alma) durante la escena."
+      }
+    ],
+    "equipo": [
+      "Un látigo de cuero y agujas de metal",
+      "Un vestido de noble",
+      "Vestidos y joyas refinados",
+      "Una rosa que nunca se marchita",
+      "Una bolsa con carne seca con la que mantener a raya el hambre de Dionysus",
+      "Jabones y perfumes femeninos",
+      "Un estilete envenenado que mantengo oculto para cualquier eventualidad"
+    ]
+  },
+  {
+    "_id": "btCazBO000000003",
+    "name": "Blancasangre",
+    "img": "systems/broken-tales/assets/portraits/blancasangre.webp",
+    "soma": 5,
+    "resumen": "<p>Desde mi nacimiento, me han llamado rara, abominación o, en el mejor de los casos, mutante. Y, en efecto, mi cuerpo no se parece a ningún otro y tengo unas aptitudes que mis queridos padres siempre han llamado «especiales». Todos los habitantes de Lohr, la ciudad donde vivía, siempre me trataron con amabilidad, por lo que crecí impulsada por un gran deseo de ayudar a los demás. Mi familia ha hecho todo lo posible por protegerme, incluso recurriendo al crimen para mantenerme a salvo. La llegada de la Orden lo alteró todo y, tras ser capturada, me ofrecieron un trato que no pude rechazar. Al entrar al servicio de la Orden, evité a mi familia cualquier juicio y todos sus crímenes fueron perdonados. Tras toda una vida de protección, ahora me toca a mí protegerlos a ellos.</p>",
+    "descriptores": [
+      {
+        "name": "Mutante cambiante",
+        "descripcion": "<p>Soy mutante y puedo alterar mi cuerpo a voluntad. La Orden utiliza mis habilidades únicas para ayudar a otros Cazadores. Cuando cambio, mi cuerpo emite una hormona particular que excita a los que están cerca de mí.</p>"
+      },
+      {
+        "name": "Contacto mutagénico inestable",
+        "descripcion": "<p>Mi contacto es capaz de mutar a otros seres con resultados devastadores. La carne se deforma antes de explotar. Cuando me invaden emociones fuertes, pierdo el control de mi poder y temo tocar a las personas que me importan.</p>"
+      },
+      {
+        "name": "Corazón puro y bondadoso",
+        "descripcion": "<p>Soy una buena chica y creo en el poder del amor y la justicia. Mi mirada pura llega al corazón de las personas cercanas a mí. Intento evitar a los que me miran con repugnancia y creen que soy un monstruo.</p>"
+      }
+    ],
+    "dones": [
+      {
+        "name": "Mutante",
+        "costeSoma": 0,
+        "costeSomaNota": "Contadores de mutación",
+        "descripcion": "<p>Comienzas el escenario con <strong>3 Contadores de mutación</strong>. Puedes gastar 1 Contador de mutación para modificar una parte de tu cuerpo, como convertir tus brazos en alas o tu piel en un grueso caparazón. Crea un Descriptor que represente la mutación. Obtienes 1 Éxito adicional siempre que te aproveches de tu mutación. Cuando cambies de forma, el Narrador puede decidir que la hormona emitida por tu cuerpo desconcierta la mente de un PNJ cercano, generando un objetivo específico que le induce a buscarte de algún modo. Tus mutaciones permanecen hasta el final de la escena. Una vez por escena, el Narrador puede declarar que este don se activa sin que te des cuenta y darte 1 Contador de mutación.</p>"
+      },
+      {
+        "name": "Contacto mutagénico",
+        "costeSoma": 0,
+        "costeSomaNota": "Toque letal",
+        "incrementoEspecial": "Si matas a alguien con un Triunfo con incremento, recuperas 1 Contador de mutación o 1 Soma.",
+        "descripcion": "<p>Puedes infligir 1 Herida a un ser vivo con el contacto de tu mano. Si matas al objetivo de esta forma, explotará de forma espantosa, asustando a todos los presentes. Los PNJ más impresionables, a discreción del Narrador, intentarán entonces evitar cualquier enfrentamiento contigo. Cuando consigues un triunfo con un incremento con tu contacto y matas a alguien, tu cuerpo asimila parte de la carne que ha explotado y recuperas 1 Contador de mutación o 1 Soma.</p>"
+      }
+    ],
+    "egoOscuro": {
+      "name": "Inocencia en estado puro",
+      "activador": "Abrir tu corazón e invocar la bondad de tus allegados, revelando quién eres, o sacrificar algo de ti misma por los demás.",
+      "descripcion": "<p>Al apelar a la pureza de tu corazón, hasta el conjuro más vil se rompe. Cuando activas tu ego oscuro durante una escena, te vuelves inmune a cualquier efecto de miedo o control mental, y todos los sujetos que consideres malvados bajan su Nivel de Oposición en 1 en tu presencia. Puedes gastar 1 Contador de mutación para dar 1 Éxito adicional a la primera acción de todos los aliados que te admiren por lo que eres.</p>"
+    },
+    "contadores": [
+      {
+        "name": "Contadores de mutación",
+        "valor": 3,
+        "max": 0,
+        "inicial": 3,
+        "descripcion": "Comienzas el escenario con 3. Gasta 1 para mutar tu cuerpo durante la escena o apoyar aliados con tu Ego Oscuro."
+      }
+    ],
+    "equipo": [
+      "Un vestido precioso",
+      "Una pinza para el pelo en forma de golondrina, regalo de mi madre",
+      "Una vieja pistola, regalo de un grupo de siete mercenarios que me defendieron durante mucho tiempo",
+      "El escudo de armas de mi noble familia",
+      "Unos animalitos del bosque que me siguen, atraídos por mi olor"
+    ]
+  },
+  {
+    "_id": "btCazBO000000004",
+    "name": "Carlo el Títere Viviente",
+    "img": "systems/broken-tales/assets/portraits/carlo-titere-viviente.webp",
+    "soma": 6,
+    "resumen": "<p>Soy un títere animado por un ritual mágico y, aunque recuerdo una vida, es mentira. El conjuro me dio recuerdos de una infancia y sentimientos por aquel a quien una vez llamé «padre», pero nada de ello era cierto. Ahora, mi único deseo es convertirme en un niño de verdad. Ese deseo me ha llevado a confiar en personas deshonestas y a cometer crímenes de los que ni siquiera era consciente. Todos me han engañado siempre y me han prometido cosas que no podían darme, empezando por mi padre. Pero la Orden ha perdonado mis fechorías, erigiéndose en una nueva figura paterna: honesta, directa y comprensiva. Si hago todo lo que me dicen, seré recompensado. Por fin me convertiré en un niño de verdad... ¿o quizá me miento a mí mismo con tanta facilidad como lo hacían los demás?</p>",
+    "descriptores": [
+      {
+        "name": "Animado por la magia de la mentira",
+        "descripcion": "<p>Mi vida está animada por la magia de la mentira, y por eso soy hábil a la hora de reconocer y utilizar tanto la falsedad como la magia. Aunque admitirlo resulte hiriente, mi propia vida es una mentira y solo me muevo porque finjo ser un niño de verdad.</p>"
+      },
+      {
+        "name": "Buen chico ingenuo",
+        "descripcion": "<p>Quiero demostrar que soy un buen chico, y por eso me esfuerzo en llevar a cabo todas las tareas que me asignan. Ingenuamente, tiendo a confiar ciegamente en los adultos, aunque acabe de conocerlos.</p>"
+      },
+      {
+        "name": "Marioneta de madera",
+        "descripcion": "<p>Soy una marioneta animada y mi cuerpo es de madera. No siento dolor, ni temo la mayoría de las cosas que matarían a una persona real. Solo me asusta el fuego, porque es lo único que podría acabar realmente con mi vida.</p>"
+      }
+    ],
+    "dones": [
+      {
+        "name": "Mentiras",
+        "costeSoma": 0,
+        "costeSomaNota": "+1 Contador de mentiras",
+        "descripcion": "<p>Cuando dices una mentira, puedes convertirla temporalmente en realidad. Crea un descriptor que represente tu mentira y se refiera a algo de ti de lo que te enorgullezcas, como por ejemplo: <em>Tengo la fuerza de cinco hombres</em> o <em>Soy capaz de volar</em>. El descriptor permanece durante toda la escena y obtienes 1 Éxito adicional la primera vez que lo utilizas para una acción. Cada vez que utilizas este don recibes <strong>1 Contador de mentiras</strong>. Tu nariz crecerá en proporción a la cantidad de Contadores de mentiras que tengas. Durante el escenario, el Narrador puede gastar 1 Contador de mentiras para imponer 1 Penalizador en una prueba, describiendo cómo tu torpe cuerpo de títere te impide rendir al máximo. Con cada Contador gastado, tu nariz se encoge hasta volver a la normalidad.</p>"
+      },
+      {
+        "name": "Siempre metido en líos",
+        "costeSoma": 0,
+        "costeSomaNota": "1/escena (+1 Soma, +2 PX)",
+        "descripcion": "<p>Una vez por escena, cuando te enfrentes a un peligro o problema derivado de una elección previa que hayas hecho, recuperas 1 Soma y obtienes 2 PX. Cuando haces lo que te pide un PNJ y confías en él sin hacer preguntas, puedes descartar 1 Contador de mentiras.</p>"
+      }
+    ],
+    "egoOscuro": {
+      "name": "Títere sin alma",
+      "activador": "Utilizar de forma evidente las propiedades de madera de tu cuerpo para realizar una acción, o hacer que tu nariz crezca de forma espectacular (por ejemplo, al acumular el tercer Contador de mentiras), demostrando a todo el mundo que no eres humano.",
+      "descripcion": "<p>Tu cuerpo es de madera, por lo que ignoras cualquier penalización derivada de peligros que afectarían a un ser vivo. Obtienes 1 Éxito adicional en todas las pruebas de defensa. Puedes comunicarte con otros títeres o juguetes, que, a discreción del Narrador, pueden hablar contigo. Si te quedas quieto, pareces un títere común a los ojos de quienes te ven y nadie puede descubrirte salvo con habilidades especiales o magia.</p>"
+    },
+    "contadores": [
+      {
+        "name": "Contadores de mentiras",
+        "valor": 0,
+        "max": 0,
+        "inicial": 0,
+        "descripcion": "Se acumulan al usar Mentiras (hacen crecer tu nariz). El Narrador puede gastar 1 para imponerte 1 Penalizador."
+      }
+    ],
+    "equipo": [
+      "Una bata de colegio",
+      "Un viejo libro de texto",
+      "Un mapa del famoso Campo de los Milagros",
+      "Una bolsita con restos sacados del estómago de un pez",
+      "Una medicina milagrosa, regalo de un hada"
+    ]
+  },
+  {
+    "_id": "btCazBO000000005",
+    "name": "Hatta Carter",
+    "img": "systems/broken-tales/assets/portraits/hatta-carter.webp",
+    "soma": 6,
+    "resumen": "<p>Soy un inventor excéntrico (aunque muchos dirían loco), siempre en busca de mi próxima obra maestra. El tiempo es mi obsesión y, para combatirlo, construyo extraños relojes con (demenciales) propiedades mágicas. En el pasado, ayudé a la (odiosa) noble Alice de Otros Mundos a diseñar su sanatorio (y ella me encarceló como agradecimiento) y fui acusado (¡a pesar de mis intenciones más sinceramente altruistas!) de ser su cómplice por ello. La Orden me encarceló (¡otra vez!), pero cuando les mostré mis brillantes inventos, no dudaron en acogerme (bajo coacción) en las filas de sus Cazadores. Muchos (si no todos) creen que estoy loco. Pero lo que no comprenden es que solo aquellos que son capaces de ver «más allá» de la realidad pueden realmente darle forma.</p>",
+    "descriptores": [
+      {
+        "name": "Obsesionado con el tiempo",
+        "descripcion": "<p>Estoy obsesionado con el tiempo y, cuando puedo planificar una acción, soy capaz de completarla en la mitad del tiempo que necesitaría una persona normal. A veces pierdo la concentración en lo que estoy haciendo, empleando el doble de tiempo para completar las acciones más sencillas.</p>"
+      },
+      {
+        "name": "Juguetero excéntrico",
+        "descripcion": "<p>Soy un buen juguetero y los pequeños autómatas que construyo pueden llevar a cabo multitud de tareas. Todas mis creaciones tienen un toque de mi locura y a veces no funcionan exactamente como deberían.</p>"
+      },
+      {
+        "name": "Lucidez en la locura",
+        "descripcion": "<p>Aunque finjo que todo va bien, soy consciente de mi locura y cuento con ella para encontrar siempre soluciones incomprensibles a cualquier problema. A veces, me convenzo de cosas que no son ciertas.</p>"
+      }
+    ],
+    "dones": [
+      {
+        "name": "Alterar los relojes",
+        "costeSoma": 0,
+        "costeSomaNota": "+1 Contador de tiempo",
+        "descripcion": "<p>Cuando quieras utilizar el tiempo a tu favor, puedes girar la manecilla de uno de tus relojes y elegir entre:</p><ol><li><strong>Ralentizar el mundo:</strong> obtienes 1 Éxito adicional en tu próxima prueba de posición.</li><li><strong>Acelerar al Sombrerero:</strong> puedes actuar inmediatamente (a menos que ya lo hayas hecho durante el intercambio) interrumpiendo la acción de cualquiera, independientemente de lo que esté ocurriendo en la narración.</li></ol><p>Cuando utilizas tus relojes, obtienes <strong>1 Contador de tiempo</strong>. Durante el escenario, el Narrador puede gastar 1 Contador de tiempo para congelarte unos segundos y darte 2 Penalizadores a una prueba de defensa. Si te tomas un interludio y bebes una buena taza de té, descartas todos los Contadores de tiempo acumulados.</p>"
+      },
+      {
+        "name": "Compañeros de juego",
+        "costeSoma": 0,
+        "costeSomaNota": "3 autómatas (se reparan en interludio)",
+        "descripcion": "<p>Tienes tres muñecos autómatas: el <strong>Pequeño Sombrerero</strong>, la <strong>Liebre</strong> y el <strong>Lirón</strong>. Cada autómata puede realizar pequeñas tareas (recoger/transportar objetos, entregar mensajes) y tiene una habilidad especial:</p><ul><li><strong>Pequeño Sombrerero:</strong> puede explotar, infligiendo 1 Herida a todos los que se encuentren a 3 metros a su alrededor.</li><li><strong>La Liebre:</strong> siempre puede encontrar un camino, incluso a través de lugares estrechos o puertas cerradas.</li><li><strong>El Lirón:</strong> puede dormirse y desactivarse para descartar 1 Contador de tiempo.</li></ul><p>Durante los interludios, todos los autómatas se reparan.</p>"
+      }
+    ],
+    "egoOscuro": {
+      "name": "Loco como un sombrerero",
+      "activador": "Comportarte y hablar como un loco, sin preocuparte de las reacciones de los que te rodean.",
+      "descripcion": "<p>Cuando das rienda suelta a tu locura, la realidad se doblega para darte la razón. Declara alguna locura como <em>Esa puerta lleva al lado opuesto de la ciudad</em> o <em>Este par de gafas te permite ver fantasmas</em> y crea un descriptor. Tu locura debe referirse siempre a un objeto y a su uso disparatado; no puedes afectar ni interactuar directamente con seres vivos. Cuando conviertes tu locura en realidad, sufres 1 Herida causada por la fatiga. Tu locura dura toda la escena. Si al menos un sujeto queda asombrado por lo que haces con tu locura, obtienes 1 Soma.</p>"
+    },
+    "contadores": [
+      {
+        "name": "Contadores de tiempo",
+        "valor": 0,
+        "max": 0,
+        "inicial": 0,
+        "descripcion": "Acumulados al usar Alterar los relojes. El Narrador puede gastar 1 para imponerte 2 Penalizadores a Defensa. Se limpian tomando té en un interludio."
+      }
+    ],
+    "equipo": [
+      "Un valioso e increíblemente alto sombrero de copa",
+      "Ropa de gala",
+      "Camisas y gafas de relojero",
+      "Un juego completo de más de veinte relojes",
+      "Mis preciados juguetes",
+      "Una pistola modificada que puede disparar balas multifunción",
+      "Un elegante juego de té"
+    ]
+  },
+  {
+    "_id": "btCazBO000000006",
+    "name": "El Caballero de las Cien Cabezas",
+    "img": "systems/broken-tales/assets/portraits/caballero-cien-cabezas.webp",
+    "soma": 7,
+    "resumen": "<p>Fui un hábil y temido soldado de caballería, veterano de incontables campos de batalla. Cuando terminó mi servicio militar, me retiré a la vida privada con mi querida familia. Sin embargo, dejar atrás la batalla no era tan sencillo y uno de mis enemigos encontró mi hogar, asesinó a mi familia y me cortó la cabeza. En un giro del destino, mi fiel caballo Ordog se reveló como un espíritu maligno que me resucitó con su magia, permitiéndome que me vengara de mis asesinos. Sin cabeza y sin pasado, maté a muchos enemigos, reviviendo sus recuerdos mientras llevaba a cabo mi venganza. Ahora que se ha hecho justicia, trabajaré con la Orden como Cazador durante toda la eternidad. No tengo un hogar al que regresar y debo mantener distraído a Ordog para que no robe el alma de algún otro pobre diablo.</p>",
+    "descriptores": [
+      {
+        "name": "Húsar y su corcel Ordog",
+        "descripcion": "<p>Soy un espadachín y un caballero húsar con habilidades de combate muy perfeccionadas. Ordog es más que un vulgar caballo y a menudo me ha salvado con su magia. A veces me pregunto quién es el verdadero Cazador de la Orden.</p>"
+      },
+      {
+        "name": "Defensor tenaz",
+        "descripcion": "<p>Soy un defensor tenaz y en mi vida anterior siempre me mantuve firme, sin retroceder jamás. El recuerdo de mis seres queridos me vuelve melancólico y no puedo perdonar a quienes hacen daño a las familias.</p>"
+      },
+      {
+        "name": "Caballero inmortal sin cabeza",
+        "descripcion": "<p>Soy un caballero inmortal y no siento fatiga ni dolor. Mi cuerpo se regenera rápidamente. No tengo cabeza y tengo que disimular ese hecho para no asustar a la gente corriente.</p>"
+      }
+    ],
+    "dones": [
+      {
+        "name": "Ordog, el caballo fiel",
+        "costeSoma": 0,
+        "costeSomaNota": "Espíritu caprichoso",
+        "descripcion": "<p>Ordog es un extraño ser con forma de caballo. Puede hablar y es asombrosamente inteligente, pero también muy sarcástico y caprichoso. Siempre sabe cómo encontrarte y supera todos los obstáculos para llegar hasta ti. Cuando le pides ayuda, manifiesta su poder mágico y el Narrador crea un descriptor que le permite hacer cosas increíbles, como volar o atravesar las paredes. El Narrador controla totalmente la voluntad y los caprichos de Ordog, así que cuenta con que tendrás que prometerle algo o convencerle de tus razones.</p>"
+      },
+      {
+        "name": "El puente",
+        "costeSoma": 0,
+        "costeSomaNota": "1/escena (3 Contadores juramento)",
+        "descripcion": "<p>Cuando proteges un lugar u honras un juramento que has hecho, nada puede abrumarte. Una vez por escena, puedes declarar un juramento en el que te comprometes a defender algo y obtienes <strong>3 Contadores de juramento</strong>. Mientras actúes para cumplir tu juramento, puedes gastar 1 Contador para:</p><ol><li>Resistirte a que te separen de lo que defiendes.</li><li>Obtener 1 Éxito adicional en una prueba de defensa.</li><li>Infligir 1 Herida adicional a un enemigo, pero solo si esto te permite eliminarlo. Si lo haces, debes decapitarlo.</li></ol><p>Si rompes tu juramento, la magia que te anima se debilita y el Narrador obtiene <strong>1 Contador de sueño</strong> que puede gastar en cualquier momento para que falles automáticamente una prueba.</p>"
+      }
+    ],
+    "egoOscuro": {
+      "name": "El caballero sin cabeza",
+      "activador": "Revelar quién eres y demostrar a todos que no tienes cabeza, o bien que Ordog desvele un atisbo de su verdadera naturaleza.",
+      "descripcion": "<p>Eres un espíritu vengativo inmortal. Cuando sufres tu última Herida, te disuelves en el aire para volver al principio de la siguiente escena habiendo recuperado 2 Heridas, y el Narrador obtiene <strong>1 Contador de sueño</strong>. Puedes llevar la cabeza de alguien a quien hayas decapitado, haciéndola tuya durante el resto de la escena: recibes algunos de los recuerdos de tu víctima a través de una analepsis y un descriptor que representa sus habilidades.</p>"
+    },
+    "contadores": [
+      {
+        "name": "Contadores de juramento",
+        "valor": 0,
+        "max": 3,
+        "inicial": 0,
+        "descripcion": "Obtienes 3 al declarar un juramento con El puente."
+      },
+      {
+        "name": "Contadores de sueño (Narrador)",
+        "valor": 0,
+        "max": 0,
+        "inicial": 0,
+        "descripcion": "El Narrador puede gastar 1 en cualquier momento para hacerte fallar automáticamente una prueba."
+      }
+    ],
+    "equipo": [
+      "Un uniforme militar gastado y colorido",
+      "Mi fiel sable de duelo",
+      "Un par de pistolas de buena factura",
+      "Un gran sombrero tricornio que me cubre la cabeza",
+      "Un reloj de bolsillo",
+      "Una trenza de pelo que perteneció a la persona que amaba",
+      "Una carta de un camarada caído en combate",
+      "Un gran pañuelo con el que envolverme la cara y ocultar la cabeza que me falta"
+    ]
+  },
+  {
+    "_id": "btCazBO000000007",
+    "name": "Iskra la Joven Loba",
+    "img": "systems/broken-tales/assets/portraits/iskra-joven-loba.webp",
+    "soma": 6,
+    "resumen": "<p>Mi madre me abandonó en un gran bosque y sobreviví uniéndome a una manada de hombres lobo. Tras un año perfeccionando mis habilidades depredadoras, localicé a la mujer a la que una vez llamé «madre» y hundí mis colmillos en su garganta. Un grupo de Cazadores disgregó mi manada y la Orden me capturó. Tras otro año de educación y entrenamiento, finalmente encontré en la Orden mi nueva manada e hice de los Cazadores mis leales compañeros de caza. Sirvo a la Orden con firmeza y dedicación, feliz de hacer todo lo que el Cazador alfa me pide.</p>",
+    "descriptores": [
+      {
+        "name": "Niña pequeña e indefensa",
+        "descripcion": "<p>Cuando estoy tranquila, sigo pareciendo una niña pequeña e indefensa y, gracias a ello, los adultos tienden a subestimarme. Lucho por comportarme como una niña normal, pero no puedo mantener mi lado lobuno contenido para siempre.</p>"
+      },
+      {
+        "name": "Fiel a la manada",
+        "descripcion": "<p>Me desenvuelvo mejor cuando coopero con mis compañeros de caza. Aprendo rápidamente los puntos fuertes y débiles de la manada. Sigo todas las órdenes de quien considero más importante que yo dentro de la manada, sin vacilación ni remordimiento.</p>"
+      },
+      {
+        "name": "Niña loba de olfato infalible",
+        "descripcion": "<p>Soy una niña loba y me defiendo con garras y colmillos. Mi sentido del olfato es infalible. Soy joven y conozco poco el mundo, por lo que me siento intimidada fácilmente cuando me enfrento a algo que no conozco.</p>"
+      }
+    ],
+    "dones": [
+      {
+        "name": "La caperucita roja",
+        "costeSoma": 1,
+        "costeSomaNota": "1 Soma",
+        "descripcion": "<p>Puedes gastar 1 Soma para tener el mismo aspecto que una niña común. Crea un descriptor que contenga una de las palabras <em>Linda</em>, <em>Pequeña</em> o <em>Dulce</em>. Mientras mantengas tu disfraz, ningún adulto se fijará en ti ni te considerará un peligro potencial. Obtienes 2 Éxitos adicionales en la primera acción que realices cuando decidas abandonar tu disfraz y revelar quién eres.</p>"
+      },
+      {
+        "name": "Manada",
+        "costeSoma": 0,
+        "costeSomaNota": "Cooperación (+1 Soma fin escena)",
+        "descripcion": "<p>Cuando te coordinas y actúas con uno o varios de tus compañeros contra una amenaza común, todos obtenéis 1 Éxito adicional en vuestra prueba de posición. Al final de la escena, si has resuelto un asunto importante gracias a la colaboración con tus compañeros, recuperas 1 Soma.</p>"
+      }
+    ],
+    "egoOscuro": {
+      "name": "La Joven Loba",
+      "costeSoma": 1,
+      "activador": "Dar rienda suelta a tu lado feroz o cumplir una tarea para la manada con tus habilidades de loba.",
+      "descripcion": "<p>Desatas tu instinto feroz, dispuesta a morder a cualquiera que se enfrente a tu manada. Si obtienes un triunfo con un incremento en una prueba de posición, puedes gastar el incremento para realizar una acción adicional inmediatamente. También puedes infligirte 1 Herida para realizar una acción adicional después de tu acción normal (no puedes llevar a cabo más de 3 acciones por intercambio). Puedes gastar 1 Soma para memorizar el olor de una persona con la que estés interactuando: siempre la reconocerás y te será fácil seguir su rastro incluso después de mucho tiempo.</p>"
+    },
+    "equipo": [
+      "Una capa roja de excelente factura, bordada con el escudo de armas de la Orden",
+      "Una máscara de loba tallada en madera",
+      "Una muñeca de barro rota, recuerdo de uno de mis pocos momentos felices con mi madre",
+      "Un colmillo del líder de mi antigua manada",
+      "Una muñeca de trapo que representa a una niña bien vestida, regalo de mi querida abuela"
+    ]
+  },
+  {
+    "_id": "btCazBO000000008",
+    "name": "La Banda de los Tres Cerdos",
+    "img": "systems/broken-tales/assets/portraits/banda-tres-cerdos.webp",
+    "soma": 6,
+    "resumen": "<p>Somos tres hermanos que renunciaron a sus nombres para convertirse en emisarios del Dios Bajo la Mina. Éramos un grupo de anarquistas y rebeldes, pero la Orden nos capturó, obligándonos a convertirnos en Cazadores. Llevamos con nosotros la última pieza del Dios Bajo la Mina, una criatura antigua y poderosa. Mantenemos los restos del Dios en secreto para que la Orden no ponga sus sucias manos en ellos. Al alimentarnos de él, nuestros cuerpos pueden regenerarse e incluso volver de la muerte, lo que convierte a nuestra banda en inmortal.</p>",
+    "descriptores": [
+      {
+        "name": "Banda de tres enmascarados",
+        "descripcion": "<p>Somos una banda y utilizamos la superioridad numérica para llegar más allá de nuestras limitaciones humanas. Nuestros rostros están siempre cubiertos por una máscara de cabeza de cerdo, que intimida a la gente corriente.</p>"
+      },
+      {
+        "name": "Carne del Dios Bajo la Mina",
+        "descripcion": "<p>Gracias a la carne del Dios Bajo la Mina, nuestro cuerpo es capaz de regenerarse. No tememos el dolor ni la enfermedad. Conservar la carne del Dios es una obsesión para nosotros, más importante que cualquier otra cosa.</p>"
+      },
+      {
+        "name": "Constructores y asaltantes",
+        "descripcion": "<p>Somos constructores capaces y no hay edificio que no podamos fortificar o asaltar. Somos muy protectores de lo que creemos que es nuestro.</p>"
+      }
+    ],
+    "dones": [
+      {
+        "name": "Banda",
+        "costeSoma": 0,
+        "costeSomaNota": "3 hermanos (1 Herida c/u)",
+        "descripcion": "<p>Puedes actuar como tres personajes independientes con los mismos descriptores, dones y Soma. Cada miembro de la banda tiene 1 sola Herida, con un total de 3. Cada uno es hábil en algo:</p><ul><li><strong>El hermano mayor:</strong> +1 Éxito adicional al reparar o manipular el entorno.</li><li><strong>El mediano:</strong> +1 Éxito adicional al construir o manipular objetos.</li><li><strong>El pequeño:</strong> +1 Éxito adicional en acciones no relacionadas con obligaciones o deberes hacia la banda o la misión actual.</li></ul>"
+      },
+      {
+        "name": "Devorar lo divino",
+        "costeSoma": 1,
+        "costeSomaNota": "Fin escena · 1 Soma (1/escena)",
+        "descripcion": "<p>Al comer la carne, podéis regenerar vuestros cuerpos e incluso volver de la muerte. Al final de cada escena, cada miembro recupera su Herida siempre que al menos uno de los hermanos siga vivo para activar este don. Una vez por escena, uno de vosotros puede gastar 1 Soma para curarse inmediatamente de 1 Herida y volver a la vida al instante.</p>"
+      }
+    ],
+    "egoOscuro": {
+      "name": "Nuestra casa",
+      "activador": "Tomarte tiempo para trabajar en un lugar y hacerlo tuyo.",
+      "descripcion": "<p>Cuando llegas a una nueva ubicación, puedes tomarte el tiempo necesario para examinarla, modificarla y repararla. Puedes utilizar una de las siguientes opciones para cada miembro presente de la banda:</p><ol><li><strong>Vía de escape:</strong> detalla un descriptor que representa una vía de escape que solo tú puedes abrir.</li><li><strong>Trampa:</strong> detalla un descriptor que explique cómo se activa y hiere a los intrusos (1 Herida; individuos atentos pueden intentar prueba de posición para evitarla).</li><li><strong>Mejora:</strong> crea un descriptor de mejora en el entorno (+1 Éxito adicional al usarla).</li><li><strong>Alteración:</strong> detalla un descriptor de una nueva característica del sitio que solo tú puedes activar.</li></ol>"
+    },
+    "equipo": [
+      "Máscaras de cabeza de cerdo",
+      "Bolsas de herramientas de carpintero",
+      "Muchos ladrillos",
+      "Mucha madera",
+      "Mucha paja seca",
+      "Picos y martillos",
+      "Linternas de minero",
+      "Pesadas batas de trabajo de cuero",
+      "Un estuche reforzado que contiene la carne del Dios Bajo la Mina",
+      "Tres llaves"
+    ]
+  },
+  {
+    "_id": "btCazBO000000009",
+    "name": "Morgana del Lago",
+    "img": "systems/broken-tales/assets/portraits/morgana-del-lago.webp",
+    "soma": 5,
+    "resumen": "<p>Soy una joven ilusionista que ha perdido la memoria, por eso viajo como Cazadora, buscando pistas sobre mi pasado. A menudo, en mis sueños, veo a un poderoso hechicero y a una gran bruja forjando una alianza para derrotarme, abrumándome con la combinación de su poder. No sé quiénes son, pero mi habilidad natural para leer los hilos del destino me dice que son los responsables de mi estado. Tras años ganándome la vida como ilusionista y adivina, un anciano llamado Ambrosio me acogió en la Orden. Me dijo que allí encontraría la forma de hacer un buen uso de mi poder.</p>",
+    "descriptores": [
+      {
+        "name": "Comprensión intuitiva del destino",
+        "descripcion": "<p>Siempre he tenido una comprensión intuitiva del destino. Sueños y visiones pueden sobrevenirme de forma incontrolable, dándome una idea del rumbo que debo seguir. A menudo veo cosas que preferiría no ver y vivo con el dolor de averiguar lo que ocurrirá en el futuro de alguien que me importa.</p>"
+      },
+      {
+        "name": "Hábil ilusionista",
+        "descripcion": "<p>Soy una hábil ilusionista. Gracias a mi poder, puedo conjurar trucos de luz y espejismos. Me atraen irremediablemente los espejos y los juegos de manos.</p>"
+      },
+      {
+        "name": "Poder mágico sellado",
+        "descripcion": "<p>Mi cuerpo contiene un poder mágico inconmensurable, pero alguien lo ha encerrado. Sin embargo, puedo realizar una gran magia cuando consigo desatarlo. Puedo percibir cualquier magia activa a mi alrededor y la sensación me produce un escalofrío que me atraviesa el cuerpo, por lo que me resulta difícil enmascarar mi afinidad.</p>"
+      }
+    ],
+    "dones": [
+      {
+        "name": "Tejedora del destino",
+        "costeSoma": 1,
+        "costeSomaNota": "1/escena · 1 Soma (decidir)",
+        "descripcion": "<p>Una vez por escena, puedes dar un objetivo a un aliado (como <em>Derrotar a ese enemigo</em> o <em>Recuperar ese objeto</em>). Mientras actúe para cumplir ese destino, obtendrá 1 Éxito adicional en todas sus acciones; sin embargo, si al final de la escena no lo habéis conseguido, ambos sufriréis 1 Herida por contragolpe mágico. Cuando te enfrentes a varias elecciones, puedes gastar 1 Soma, elegir una palabra clave (como <em>enemigo</em> o <em>peligro</em>) y el Narrador te dirá cuál de las opciones está más relacionada con ella.</p>"
+      },
+      {
+        "name": "Ilusión",
+        "costeSoma": 1,
+        "costeSomaNota": "1 Soma",
+        "descripcion": "<p>Puedes gastar 1 Soma para crear hasta tres ilusiones y moverlas como quieras, creando un descriptor que las represente (distorsión visual + 1 elemento a elegir entre sonido, olor o tacto; se descubren al examinarlas de cerca). Alternativamente, gasta 1 Soma para crear tres copias ilusorias de ti misma: obtienes 3 Éxitos adicionales en tu primera prueba de defensa, restando 1 Éxito adicional (hasta 0) en cada defensa posterior.</p>"
+      }
+    ],
+    "egoOscuro": {
+      "name": "El hada suprema",
+      "activador": "Evocar todo tu potencial cuando experimentas una emoción fuerte o cuando te encuentras en un lugar cargado de magia, y dejarte inundar por el poder.",
+      "descripcion": "<p>Puedes liberar tu verdadera esencia de hada y alterar la propia realidad. Al hacerlo, sufres 1 Herida y eliges un efecto:</p><ol><li><strong>Hacer realidad lo irreal:</strong> una de tus ilusiones se convierte en realidad (si hace falta, el Narrador crea un perfil ad hoc).</li><li><strong>Hada suprema:</strong> replicas un don con efecto mágico que hayas presenciado al menos una vez en el escenario y lo utilizas durante la escena.</li><li><strong>Dama del destino:</strong> cambias el destino de un PNJ menor reescribiendo su descriptor y su objetivo (a discreción del Narrador, puede no afectar a enemigos muy poderosos).</li></ol>"
+    },
+    "equipo": [
+      "Un práctico vestido de artista callejera",
+      "Una diadema de plata, regalo de alguien a quien he olvidado",
+      "Un pequeño diario donde transcribo mis sueños",
+      "Una moneda antigua grabada con la palabra Camelot",
+      "Dos muñecos de madera que abrazo mientras duermo, una bruja y un hechicero"
+    ]
+  },
+  {
+    "_id": "btCazBO000000010",
+    "name": "OZena la Aquejada",
+    "img": "systems/broken-tales/assets/portraits/ozena-aquejada.webp",
+    "soma": 6,
+    "resumen": "<p>Soy una joven estadounidense de 1939. A causa de un tornado mágico, me precipité a la Europa Rota con un extraño médico llamado Norman Henkle. Padezco una forma rara de OZena, que me desfigura la cara y ha arruinado mi vida desde que era una niña. El doctor Henkle me engañó con la promesa de una cura y un camino de vuelta a mi época, pidiéndome que me convirtiera en cazadora de brujas. Cometí delitos, incluso asesinatos, hasta que la Orden puso fin a mi locura. Fui perdonada y encontré en la Orden un nuevo hogar del que no quiero huir. Aunque a veces resurgen los recuerdos de mi «pasado en el futuro», provocándome nostalgia... ¿Y si la Orden me está engañando como hizo Henkle? ¿Estoy destinada a ser siempre un simple peón en el juego de otros?</p>",
+    "descriptores": [
+      {
+        "name": "Asesina de los zapatos de plata",
+        "descripcion": "<p>Me entrené para ser una eficaz guerrera y asesina, aprovechando los zapatos mágicos que quité a mi primera víctima. La enfermedad que me aqueja me desfigura el rostro y me avergüenzo de mi dolencia.</p>"
+      },
+      {
+        "name": "Líder extranjera desconfiada",
+        "descripcion": "<p>Llevo mucho tiempo dirigiendo un grupo de seguidores y sé cómo debe comportarse una líder. Se me da bien imponer mi voluntad a los demás. Aunque a menudo me ofrecen lealtad, ser una extranjera lejos de mi hogar en el tiempo y el espacio hace que me resulte difícil confiar en los demás.</p>"
+      },
+      {
+        "name": "Fuera de su tiempo",
+        "descripcion": "<p>Soy una persona fuera de su tiempo y en gran medida inmune a los que utilizan conjuros y magia. Tengo un talento natural para luchar contra los usuarios de la magia. Odio a las brujas y a los hechiceros porque, a pesar de su poder, no pueden curarme.</p>"
+      }
+    ],
+    "dones": [
+      {
+        "name": "Los zapatos de plata",
+        "costeSoma": 1,
+        "costeSomaNota": "1 Soma (acompañante) · 1/escenario (largo)",
+        "descripcion": "<p>Cuando te mueves, puedes teletransportarte a distancias cortas, eludiendo automáticamente cualquier intento de obstaculizar tus movimientos (debes ver el punto de llegada). Si sostienes la mano de alguien, puedes gastar 1 Soma para llevarlo contigo. Una vez durante el escenario, puedes emprender un viaje más largo, incluso de varios kilómetros, a cualquier lugar que hayas visto al menos una vez.</p>"
+      },
+      {
+        "name": "Experiencia de un viaje oscuro",
+        "costeSoma": 0,
+        "costeSomaNota": "Cada efecto 1/escenario",
+        "descripcion": "<p>Has llevado a cabo muchas misiones con compañeros extraños y aprendiste algo de cada uno. Puedes invocar cada efecto una vez por escenario:</p><ol><li><strong>Dura como la hojalata:</strong> ignoras 1 Herida que deberías sufrir por daño físico.</li><li><strong>La valentía de un león:</strong> obtienes 2 Éxitos adicionales cuando te lanzas contra un gran peligro sin importarte las consecuencias.</li><li><strong>El cerebro de un espantapájaros brillante:</strong> el Narrador te proporciona información útil sobre un lugar, personalidad o acontecimiento con los que estés tratando.</li></ol>"
+      }
+    ],
+    "egoOscuro": {
+      "name": "De otro mundo",
+      "costeSoma": 1,
+      "activador": "Revelar que procedes de otra época mediante un gesto o una palabra. Alternativamente, actuar de forma amenazadora hacia un ser mágico.",
+      "descripcion": "<p>Al ser una criatura desplazada en el tiempo, eres naturalmente resistente a la magia. Obtienes 2 Éxitos adicionales cuando te defiendes de un peligro relacionado con la magia. Cuando infliges 1 Herida a un ser vinculado a la magia, le impides utilizar sus poderes (dones y descriptores) durante su siguiente acción (bloquear a enemigos especialmente poderosos puede requerir prueba de posición). Cuando tocas un objeto mágico o encantado, puedes gastar 1 Soma para interrumpir temporalmente su poder.</p>"
+    },
+    "equipo": [
+      "Una capa verde con una capucha ancha y caída",
+      "Una espada de diseño moderno",
+      "Una bolsa llena de pequeños objetos de mi época",
+      "Una máscara de delicada factura que representa un rostro que sufre",
+      "Mis fieles zapatos de plata",
+      "Una serie de estiletes ocultos en mi pelo rubio",
+      "Una medalla de mi querido perro fallecido"
+    ]
+  },
+  {
+    "_id": "btCazBO000000011",
+    "name": "Sherazade la Tejedora de Cuentos",
+    "img": "systems/broken-tales/assets/portraits/sherazade-tejedora.webp",
+    "soma": 6,
+    "resumen": "<p>Soy la mejor cuentacuentos que jamás haya existido, pues aprendí mis habilidades tras servir a un rico sultán durante muchos años. No recuerdo por qué me marché, pero de repente me encontré en Europa, donde utilicé mis habilidades contra la Orden y los Cazadores. Tras mi derrota, me perdonaron, pues mis carceleros tenían claro que una fuerza oscura había nublado mi mente. Sirvo a la Orden para recuperar mi libertad, pero también para encontrar a quien corrompió mi corazón, obligándome a hacer daño. Odio la violencia en todas sus formas y lo único que quiero es alegrar el corazón de la gente con cuentos y poemas.</p>",
+    "descriptores": [
+      {
+        "name": "Conocedora de mil cuentos",
+        "descripcion": "<p>Conozco más de un millar de cuentos y de cada uno extraigo una lección con la que afrontar los peligros. Haría cualquier cosa por aprender un nuevo cuento.</p>"
+      },
+      {
+        "name": "Arte de la adulación",
+        "descripcion": "<p>Conozco el delicado arte de la adulación y sé cómo halagar de la mejor manera a los demás para que se sientan bien. No tolero a los que utilizan la violencia.</p>"
+      },
+      {
+        "name": "Afinidad por las sombras",
+        "descripcion": "<p>Mis cuentos se convierten en realidad. Las sombras, esos omnipresentes reflejos de la realidad, pueden interactuar conmigo. Una vida entre las sombras de mi dormitorio me ha hecho difícil soportar la luz del sol.</p>"
+      }
+    ],
+    "dones": [
+      {
+        "name": "El relato",
+        "costeSoma": 0,
+        "costeSomaNota": "1/escena · Contadores de cuento",
+        "descripcion": "<p>Comienzas cada escenario con <strong>3 Contadores de cuento</strong>. Una vez por escena puedes contar un cuento corto, gastar 1 Contador de cuento y anotar una palabra clave de tu narración. Si durante el escenario el Narrador introduce esa palabra clave en una escena (p. ej. <em>soldado</em>), borra la palabra para obtener <strong>1 PX</strong> y <strong>2 Éxitos adicionales</strong> en tu siguiente acción o la de un aliado. Cuando conoces un nuevo cuento interesante, recibes 1 Contador de cuento.</p>"
+      },
+      {
+        "name": "Palabras melosas",
+        "costeSoma": 0,
+        "costeSomaNota": "1 Contador de cuento",
+        "descripcion": "<p>Pronuncias bellas palabras para hacer aflorar un recuerdo, emoción o miedo. Gasta 1 Contador de cuento y elige una palabra clave: todos los PNJs o Cazadores que te escuchen y estén vinculados a ella quedan abrumados y deben crear un descriptor relevante durante toda la escena (los muy poderosos pueden requerir prueba de posición). Tus aliados obtienen 1 Éxito adicional en su primera acción al aprovechar cualquier descriptor creado por este don.</p>"
+      }
+    ],
+    "egoOscuro": {
+      "name": "Las mil y una noches",
+      "activador": "Manifestar tu afinidad por las sombras o contar una historia oscura llena de miedo y de monstruos.",
+      "descripcion": "<p>Uno de los personajes de un cuento que hayas contado durante la sesión cobra vida como una <strong>Sombra</strong> (<strong>NO Intermedio 5 · 1 Herida</strong>), con un descriptor de apoyo que tú creas (como volar o caminar sobre el agua). Por cada Contador de cuento adicional que gastes, convocas una Sombra extra. Tus Sombras no hablan y no pueden actuar en lugares donde haya más luz que oscuridad.</p>"
+    },
+    "contadores": [
+      {
+        "name": "Contadores de cuento",
+        "valor": 3,
+        "max": 0,
+        "inicial": 3,
+        "descripcion": "Comienzas cada escenario con 3. Ganas 1 al conocer un cuento nuevo."
+      }
+    ],
+    "equipo": [
+      "Preciosos vestidos orientales",
+      "Un velo de seda roja con el que cubrir mi rostro",
+      "Un enorme libro de cuentos",
+      "Incienso y perfumes",
+      "Una bolsa llena de regalos de nobles devotos, cautivados por mis historias",
+      "Una pequeña daga recubierta de veneno",
+      "El peine con el que cepillaba el pelo de mi amada hermana",
+      "El huevo de una extraña criatura que me regaló Simbad, el Viajero de Mil Mares"
+    ]
+  },
+  {
+    "_id": "btCazBO000000012",
+    "name": "Talia la Durmiente",
+    "img": "systems/broken-tales/assets/portraits/talia-durmiente.webp",
+    "soma": 7,
+    "resumen": "<p>Soy una hija maldita, nacida de un amor prohibido, destinada a dormir para siempre. Sin embargo, mi mente está alerta y percibo lo que ocurre en el mundo que me rodea. La maldición que me aflige me permite manipular objetos, razón por la que la Orden me mantuvo con vida tras salvarme del castillo que era mi hogar y mi prisión. Como Cazadora, me comprometo a acabar con la injusticia y espero encontrar una cura para mi maldición. Sin embargo, lo único que realmente deseo encontrar es a alguien que no me rompa el corazón.</p>",
+    "descriptores": [
+      {
+        "name": "Cuerpo flotante en hábito de monja",
+        "descripcion": "<p>Mi cuerpo flota, llevado por mi poder, ignorando obstáculos de todo tipo. Puedo utilizar mi larguísimo pelo como si fueran mis manos. Viajo con un pesado hábito de monja y llevo una máscara para ocultar al mundo mi verdadero estado.</p>"
+      },
+      {
+        "name": "Lectora de sueños solitaria",
+        "descripcion": "<p>Puedo comunicarme con los que están dormidos o comprender sus deseos y miedos a través de los sueños. Odio cuando hay demasiada gente alrededor. El zumbido de sus vidas me recuerda lo que no puedo tener.</p>"
+      },
+      {
+        "name": "Mente telequinética en sueño eterno",
+        "descripcion": "<p>Puedo mover objetos solo con el poder del pensamiento. Mediante este poder, puedo manifestar mi presencia en el mundo. Mi cuerpo real está inmóvil y encerrado en un sueño eterno, a merced del mundo. Anhelo la menor caricia que me recuerde que estoy viva.</p>"
+      }
+    ],
+    "dones": [
+      {
+        "name": "La capa",
+        "costeSoma": 0,
+        "costeSomaNota": "1/escena",
+        "descripcion": "<p>Tu gran capa de monja flota para defenderte del mundo y contiene muchos objetos pequeños que puedes manipular. Puedes flotar y desplazarte por el aire a velocidad humana. Una vez por escena puedes:</p><ol><li>Esconder un objeto dentro de tu capa, ocultándolo a todo el mundo (incluso a búsquedas mágicas).</li><li>Extraer un objeto que necesites de tu capa (puede ser raro y peculiar, pero no mágico ni único).</li></ol>"
+      },
+      {
+        "name": "En el sueño",
+        "costeSoma": 1,
+        "costeSomaNota": "1/escena · 1 Soma (consciente)",
+        "descripcion": "<p>Una vez por escena, puedes comunicarte libremente con un sujeto inconsciente a través de un sueño. Alternativamente, gasta 1 Soma para «leer» los sueños de alguien consciente: el Narrador te revela una parte o todo el objetivo del sujeto a través de la narración de uno de sus sueños (puede requerir prueba de posición contra sujetos muy poderosos o Cazadores).</p>"
+      }
+    ],
+    "egoOscuro": {
+      "name": "La voluntad dormida",
+      "activador": "Quitarte la capa, revelando tu cuerpo indefenso, o exponiéndote a los demás manipulando el mundo que te rodea.",
+      "descripcion": "<p>Puedes utilizar tu poder para manipular los objetos que te rodean hasta 9 metros de distancia, haciéndolos flotar o lanzándolos como armas. Puedes actuar hasta 3 veces en un intercambio manipulando el entorno, sin actuar más de una vez contra el mismo objetivo. Una vez por escena, puedes concentrar las 3 acciones en un único objeto grande (como una casa) y manipularlo a tu gusto.</p>"
+    },
+    "equipo": [
+      "Una gran capa de monja",
+      "Una gran capucha con un velo que oculta mi rostro",
+      "Objetos y pequeñas cosas que flotan bajo mi capa",
+      "Un trozo de hiedra que se ha quedado aferrado a mi brazo izquierdo",
+      "El diario en el que escribía sobre mi triste vida antes de la maldición"
+    ]
+  },
+  {
+    "_id": "btCazBO000000013",
+    "name": "Yvonne de la Oscuridad",
+    "img": "systems/broken-tales/assets/portraits/yvonne-oscuridad.webp",
+    "soma": 6,
+    "resumen": "<p>Soy el espíritu de una pobre niña que murió quemada por un hombre malvado. Tras mi muerte, vagaba inquieta por París hasta que la Orden me encontró y me enseñó a controlar mi nueva forma. Ahora, mi vida tiene sentido y actúo como Cazadora con la esperanza de ayudar a quienes, como yo, han soportado el sufrimiento causado por un mundo cruel. Aunque no recuerdo por qué, siento una profunda aversión por los servidores de la Iglesia y por cualquiera que finja ser caritativo sin ayudar realmente a los demás.</p>",
+    "descriptores": [
+      {
+        "name": "Señora de las llamas",
+        "descripcion": "<p>Morí con mis queridas velas en la mano y renací con el poder de controlar el fuego. Odio estar en la oscuridad y siempre quiero al menos una pequeña fuente de luz.</p>"
+      },
+      {
+        "name": "Eterno cuerpo infantil",
+        "descripcion": "<p>No tengo más remedio que permanecer en mi cuerpo infantil toda la eternidad. Tengo una sonrisa dulce y la gente suele sentirse protectora conmigo. Los animales me perciben como realmente soy y se alteran en mi presencia.</p>"
+      },
+      {
+        "name": "Fantasma solitario",
+        "descripcion": "<p>Soy un fantasma, pero la Orden me ha enseñado a hacer que mi cuerpo sea sólido y tangible. Puedo volverme etérea durante breves momentos y aprovechar mi estado en beneficio propio. Aunque casi siempre me lo guardo para mí, sufro cuando me doy cuenta de que estoy sola.</p>"
+      }
+    ],
+    "dones": [
+      {
+        "name": "Prender llamas",
+        "costeSoma": 0,
+        "costeSomaNota": "+1 Éxito con fuego",
+        "descripcion": "<p>Puedes manipular el fuego siempre que ya haya una llama en el entorno, aumentando o disminuyendo su tamaño, intensidad y dirección, o haciendo que alcance algo a menos de 3 metros. Obtienes 1 Éxito adicional en todas las acciones que realices mientras manipulas el fuego. La primera vez que utilizas este don en una escena, el Narrador puede decidir que tu acción propaga las llamas de algún modo.</p>"
+      },
+      {
+        "name": "Sonrisa inocente",
+        "costeSoma": 1,
+        "costeSomaNota": "1 Soma (simpatía)",
+        "descripcion": "<p>Cuando hablas con alguien, puedes gastar 1 Soma para provocar su simpatía (a criterio del Narrador) y crear un objetivo en el que el sujeto se sienta responsable de ti. Durante una escena, si el lugar está lleno de gente, puedes actuar o moverte sin que nadie se dé cuenta.</p>"
+      }
+    ],
+    "egoOscuro": {
+      "name": "Fantasma solitario",
+      "costeSoma": 1,
+      "activador": "Reaccionar con rabia cuando el mundo te ignora o te deja claro que no le importas a nadie.",
+      "descripcion": "<p>Al adoptar tu forma fantasmal obtienes <strong>1 Contador de soledad</strong> y te vuelves intangible (sin interacción física ni habla; nadie puede tocarte salvo con magia, aunque sigues siendo visible como fantasma). En forma de espectro obtienes 1 Éxito adicional en cualquier acción manipulando llamas y puedes gastar 1 Soma para encender una llama de la nada y prender fuego a algo. El Narrador puede gastar 1 Contador de soledad para obligarte a seguir etérea unos minutos más. Al tomar un interludio o pasar tiempo con alguien que se preocupa por ti, eliminas todos los Contadores de soledad. Cuando usas este don sin cumplir el activador, puedes ignorar la Herida y recibir 1 Contador de soledad en su lugar.</p>"
+    },
+    "contadores": [
+      {
+        "name": "Contadores de soledad",
+        "valor": 0,
+        "max": 0,
+        "inicial": 0,
+        "descripcion": "Se acumulan al volverte fantasmal o activar tu Ego Oscuro sin activador. Se limpian en un interludio o con alguien que se preocupe por ti."
+      }
+    ],
+    "equipo": [
+      "Un manto desgastado",
+      "Una bolsa llena de velas",
+      "Un yesquero y palitos secos",
+      "Alcohol y otras sustancias inflamables",
+      "Algunas monedas recibidas como limosna",
+      "Un pequeño rosario que me regaló alguien que no recuerdo"
+    ]
+  }
+]

@@ -1,0 +1,27 @@
+<section class="tab bt-tab-panel {{tab.cssClass}}" data-group="primary" data-tab="biografia">
+  <div class="bt-bio-layout">
+    <!-- BLOQUE ROJO EDITORIAL (HISTORIA DEL CAZADOR) -->
+    <section class="bt-crimson-story-box">
+      <div class="bt-crimson-story-head">
+        <h3>{{localize "BROKEN_TALES.Sections.HistoriaBreve"}}</h3>
+      </div>
+      <div class="bt-editor-wrap bt-editor-on-crimson">
+        <prose-mirror name="system.resumen" value="{{system.resumen}}" document-uuid="{{actor.uuid}}" toggled compact>
+          {{{enrichedResumen}}}
+        </prose-mirror>
+      </div>
+    </section>
+
+    <!-- TRASFONDO, VÍNCULOS Y DIARIO -->
+    <section class="bt-section bt-editor-section">
+      <div class="bt-section-head">
+        <h3 class="bt-section-title">{{localize "BROKEN_TALES.Sections.Biografia"}}</h3>
+      </div>
+      <div class="bt-editor-wrap">
+        <prose-mirror name="system.biografia" value="{{system.biografia}}" document-uuid="{{actor.uuid}}" toggled compact>
+          {{{enrichedBiografia}}}
+        </prose-mirror>
+      </div>
+    </section>
+  </div>
+</section>

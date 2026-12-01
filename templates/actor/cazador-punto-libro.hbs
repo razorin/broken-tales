@@ -1,0 +1,106 @@
+<section class="tab bt-tab-panel {{tab.cssClass}}" data-group="primary" data-tab="puntoLibro">
+  <div class="bt-bookmark-layout">
+    <aside class="bt-bookmark-spine" aria-hidden="true">
+      <div class="bt-bookmark-spine-label">BROKEN TALES</div>
+    </aside>
+
+    <div class="bt-bookmark-content">
+      <div class="bt-bookmark-header">
+        <h2 class="bt-bookmark-title">{{localize "BROKEN_TALES.Sections.PuntoLibroTitle"}}</h2>
+        <p class="bt-bookmark-subtitle">{{localize "BROKEN_TALES.Sections.PuntoLibroSubtitle"}}</p>
+      </div>
+
+      <div class="bt-bookmark-grid">
+        <!-- DESCRIPTORES ADICIONALES -->
+        <section class="bt-section">
+          <div class="bt-section-head">
+            <h3 class="bt-section-title">{{localize "BROKEN_TALES.Sections.DescriptoresAdicionales"}}</h3>
+            {{#if editable}}
+              <button type="button" class="bt-add-btn" data-action="createItem" data-type="descriptor" data-categoria="adicional">
+                <i class="fas fa-plus"></i> {{localize "BROKEN_TALES.Actions.Anadir"}}
+              </button>
+            {{/if}}
+          </div>
+          <div class="bt-item-list">
+            {{#each descriptoresAdicionales as |entry|}}
+              <article class="bt-descriptor-card {{#if entry.system.marcado}}is-marked{{/if}}" data-item-id="{{entry.item.id}}">
+                <button
+                  type="button"
+                  class="bt-once-circle {{#if entry.system.marcado}}is-checked{{/if}}"
+                  data-action="toggleDescriptorMarca"
+                  title="{{localize 'BROKEN_TALES.Descriptor.MarcadoHint'}}"
+                >
+                  {{#if entry.system.marcado}}<i class="fas fa-check"></i>{{/if}}
+                </button>
+                <div class="bt-descriptor-body">
+                  <div class="bt-item-top-row">
+                    <a class="bt-item-name" data-action="openItem">{{entry.item.name}}</a>
+                    <div class="bt-row-controls">
+                      <button type="button" class="bt-icon-btn bt-icon-roll" data-action="rollWithDescriptor" title="Tirar con este descriptor">
+                        <i class="fas fa-dice-d6"></i>
+                      </button>
+                      <button type="button" class="bt-icon-btn" data-action="postItem" title="{{localize 'BROKEN_TALES.Actions.EnviarChat'}}">
+                        <i class="fas fa-comment-alt"></i>
+                      </button>
+                      {{#if ../editable}}
+                        <button type="button" class="bt-icon-btn" data-action="openItem"><i class="fas fa-pen"></i></button>
+                        <button type="button" class="bt-icon-btn bt-icon-danger" data-action="deleteItem"><i class="fas fa-trash"></i></button>
+                      {{/if}}
+                    </div>
+                  </div>
+                  <div class="bt-descriptor-text">{{{entry.enrichedDescripcion}}}</div>
+                </div>
+              </article>
+            {{else}}
+              <p class="bt-empty-msg">Sin descriptores adicionales de escenario.</p>
+            {{/each}}
+          </div>
+        </section>
+
+        <!-- DONES DE ESCENARIO -->
+        <section class="bt-section">
+          <div class="bt-section-head">
+            <h3 class="bt-section-title">{{localize "BROKEN_TALES.Sections.DonesEscenario"}}</h3>
+            {{#if editable}}
+              <button type="button" class="bt-add-btn" data-action="createItem" data-type="don" data-categoria="escenario">
+                <i class="fas fa-plus"></i> {{localize "BROKEN_TALES.Actions.Anadir"}}
+              </button>
+            {{/if}}
+          </div>
+          <div class="bt-item-list">
+            {{#each donesEscenario as |entry|}}
+              <article class="bt-don-card" data-item-id="{{entry.item.id}}">
+                <div class="bt-item-top-row">
+                  <span class="bt-rosette" aria-hidden="true">✿</span>
+                  <a class="bt-don-name" data-action="openItem">{{entry.item.name}}</a>
+                  <div class="bt-row-controls">
+                    <button type="button" class="bt-icon-btn" data-action="postItem"><i class="fas fa-comment-alt"></i></button>
+                    {{#if ../editable}}
+                      <button type="button" class="bt-icon-btn" data-action="openItem"><i class="fas fa-pen"></i></button>
+                      <button type="button" class="bt-icon-btn bt-icon-danger" data-action="deleteItem"><i class="fas fa-trash"></i></button>
+                    {{/if}}
+                  </div>
+                </div>
+                <div class="bt-don-text">{{{entry.enrichedDescripcion}}}</div>
+              </article>
+            {{else}}
+              <p class="bt-empty-msg">Sin dones de escenario adquiridos.</p>
+            {{/each}}
+          </div>
+        </section>
+      </div>
+
+      <!-- NOTAS DE PARTIDA -->
+      <section class="bt-section bt-editor-section">
+        <div class="bt-section-head">
+          <h3 class="bt-section-title"><i class="fas fa-feather"></i> {{localize "BROKEN_TALES.Sections.Notas"}}</h3>
+        </div>
+        <div class="bt-editor-wrap">
+          <prose-mirror name="system.notas" value="{{system.notas}}" document-uuid="{{actor.uuid}}" toggled compact>
+            {{{enrichedNotas}}}
+          </prose-mirror>
+        </div>
+      </section>
+    </div>
+  </div>
+</section>

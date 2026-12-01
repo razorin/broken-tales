@@ -1,0 +1,16 @@
+<header class="bt-item-header">
+  <div class="bt-ink-top-bar" aria-hidden="true"></div>
+  <div class="bt-item-header-inner">
+    <img
+      src="{{item.img}}"
+      alt="{{item.name}}"
+      class="bt-item-icon"
+      data-action="onEditImage"
+      data-field="img"
+    />
+    <div class="bt-item-title-block">
+      <span class="bt-item-type-tag">{{typeLabel}}</span>
+      <input type="text" name="name" value="{{item.name}}" class="bt-item-name-input" placeholder="Nombre..." />
+    </div>
+  </div>
+</header>

@@ -1,0 +1,130 @@
+<section class="bt-item-body">
+  {{#if isDescriptor}}
+    <div class="bt-form-grid">
+      <label class="bt-field-block">
+        <span>{{localize "BROKEN_TALES.Descriptor.Categoria"}}</span>
+        <select name="system.categoria">
+          {{selectOptions descriptorChoices selected=system.categoria}}
+        </select>
+      </label>
+
+      <div class="bt-checkbox-stack">
+        <label class="bt-check-row">
+          <input type="checkbox" name="system.marcado" {{checked system.marcado}} />
+          <span>{{localize "BROKEN_TALES.Descriptor.Marcado"}}</span>
+        </label>
+        <label class="bt-check-row">
+          <input type="checkbox" name="system.especializacion" {{checked system.especializacion}} />
+          <span>{{localize "BROKEN_TALES.Descriptor.Especializacion"}}</span>
+        </label>
+        {{#if system.especializacion}}
+          <label class="bt-check-row">
+            <input type="checkbox" name="system.especializacionUsada" {{checked system.especializacionUsada}} />
+            <span>{{localize "BROKEN_TALES.Descriptor.EspecializacionUsada"}}</span>
+          </label>
+        {{/if}}
+      </div>
+    </div>
+  {{/if}}
+
+  {{#if isDon}}
+    <div class="bt-form-grid">
+      <label class="bt-field-block">
+        <span>{{localize "BROKEN_TALES.Don.Categoria"}}</span>
+        <select name="system.categoria">
+          {{selectOptions donChoices selected=system.categoria}}
+        </select>
+      </label>
+
+      <label class="bt-field-block">
+        <span>{{localize "BROKEN_TALES.Don.CosteSoma"}}</span>
+        <input type="number" name="system.costeSoma" value="{{system.costeSoma}}" min="0" max="10" />
+      </label>
+
+      <label class="bt-field-block">
+        <span>{{localize "BROKEN_TALES.Don.CosteSomaNota"}}</span>
+        <input type="text" name="system.costeSomaNota" value="{{system.costeSomaNota}}" placeholder="Ej.: 0–2 Soma, 1/escena..." />
+      </label>
+
+      <label class="bt-field-block bt-col-span-2">
+        <span>{{localize "BROKEN_TALES.Don.IncrementoEspecial"}}</span>
+        <input type="text" name="system.incrementoEspecial" value="{{system.incrementoEspecial}}" placeholder="Efecto especial si obtienes Triunfo con incremento (NO + 2)..." />
+      </label>
+    </div>
+  {{/if}}
+
+  {{#if isEgoOscuro}}
+    <div class="bt-form-grid">
+      <label class="bt-field-block bt-col-span-2">
+        <span>{{localize "BROKEN_TALES.EgoOscuro.Activador"}}</span>
+        <input type="text" name="system.activador" value="{{system.activador}}" placeholder="Condición narrativa que despierta el Ego Oscuro..." />
+      </label>
+
+      <label class="bt-check-row">
+        <input type="checkbox" name="system.activo" {{checked system.activo}} />
+        <span>{{localize "BROKEN_TALES.EgoOscuro.Activo"}}</span>
+      </label>
+
+      <label class="bt-field-block">
+        <span>{{localize "BROKEN_TALES.Don.CosteSoma"}}</span>
+        <input type="number" name="system.costeSoma" value="{{system.costeSoma}}" min="0" max="10" />
+      </label>
+    </div>
+  {{/if}}
+
+  {{#if isEquipo}}
+    <div class="bt-form-grid">
+      <label class="bt-field-block">
+        <span>{{localize "BROKEN_TALES.Equipo.Categoria"}}</span>
+        <select name="system.categoria">
+          {{selectOptions equipoChoices selected=system.categoria}}
+        </select>
+      </label>
+      <label class="bt-field-block">
+        <span>{{localize "BROKEN_TALES.Equipo.Cantidad"}}</span>
+        <input type="number" name="system.cantidad" value="{{system.cantidad}}" min="0" max="999" />
+      </label>
+    </div>
+  {{/if}}
+
+  {{#if isHerida}}
+    <div class="bt-form-grid">
+      <label class="bt-field-block">
+        <span>{{localize "BROKEN_TALES.Herida.Tipo"}}</span>
+        <select name="system.tipo">
+          {{selectOptions heridaChoices selected=system.tipo}}
+        </select>
+      </label>
+      <label class="bt-check-row">
+        <input type="checkbox" name="system.agravada" {{checked system.agravada}} />
+        <span>{{localize "BROKEN_TALES.Herida.Agravada"}}</span>
+      </label>
+    </div>
+  {{/if}}
+
+  {{#if isContador}}
+    <div class="bt-form-grid bt-grid-3">
+      <label class="bt-field-block">
+        <span>{{localize "BROKEN_TALES.Contador.Valor"}}</span>
+        <input type="number" name="system.valor" value="{{system.valor}}" min="0" max="99" />
+      </label>
+      <label class="bt-field-block">
+        <span>{{localize "BROKEN_TALES.Contador.Max"}}</span>
+        <input type="number" name="system.max" value="{{system.max}}" min="0" max="99" />
+      </label>
+      <label class="bt-field-block">
+        <span>{{localize "BROKEN_TALES.Contador.Inicial"}}</span>
+        <input type="number" name="system.inicial" value="{{system.inicial}}" min="0" max="99" />
+      </label>
+    </div>
+  {{/if}}
+
+  <div class="bt-editor-section">
+    <label class="bt-field-heading">Descripción / Reglas</label>
+    <div class="bt-editor-wrap">
+      <prose-mirror name="system.descripcion" value="{{system.descripcion}}" document-uuid="{{item.uuid}}" toggled compact>
+        {{{enrichedDescripcion}}}
+      </prose-mirror>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,198 @@
+{
+  "id": "broken-tales",
+  "title": "Broken Tales",
+  "description": "Sistema nativo para Foundry VTT v14 del juego de rol Broken Tales (Monad Echo), creado por The World Anvil. Incluye Cazadores, Aldeanos (El Pueblo), PNJs/Presencias Oscuras, asistente interactivo de tiradas, Interludios, Tesoros de la Orden y compendios completos.",
+  "version": "1.1.1",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "14"
+  },
+  "authors": [
+    {
+      "name": "razorin",
+      "flags": {}
+    }
+  ],
+  "esmodules": [
+    "module/broken-tales.mjs"
+  ],
+  "styles": [
+    "styles/broken-tales.css"
+  ],
+  "languages": [
+    {
+      "lang": "es",
+      "name": "Español",
+      "path": "lang/es.json"
+    },
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ],
+  "documentTypes": {
+    "Actor": {
+      "cazador": {
+        "htmlFields": [
+          "resumen",
+          "biografia",
+          "notas"
+        ]
+      },
+      "aldeano": {
+        "htmlFields": [
+          "resumen",
+          "biografia",
+          "notas"
+        ]
+      },
+      "pnj": {
+        "htmlFields": [
+          "biografia",
+          "notas"
+        ]
+      }
+    },
+    "Item": {
+      "descriptor": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      },
+      "don": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      },
+      "egoOscuro": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      },
+      "equipo": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      },
+      "herida": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      },
+      "contador": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      }
+    }
+  },
+  "packs": [
+    {
+      "name": "cazadores-pregenerados",
+      "label": "Cazadores Pregenerados (Libro Básico)",
+      "path": "packs/cazadores-pregenerados",
+      "type": "Actor",
+      "system": "broken-tales",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "cazadores-the-broken-ones",
+      "label": "Cazadores — The Broken Ones",
+      "path": "packs/cazadores-the-broken-ones",
+      "type": "Actor",
+      "system": "broken-tales",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "tesoros-de-la-orden",
+      "label": "Tesoros de la Orden",
+      "path": "packs/tesoros-de-la-orden",
+      "type": "Item",
+      "system": "broken-tales",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "dones-aldeano",
+      "label": "Dones de Aldeano (El Pueblo)",
+      "path": "packs/dones-aldeano",
+      "type": "Item",
+      "system": "broken-tales",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "presencias-oscuras",
+      "label": "Presencias Oscuras",
+      "path": "packs/presencias-oscuras",
+      "type": "Actor",
+      "system": "broken-tales",
+      "ownership": {
+        "PLAYER": "LIMITED",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "pnjs-escenarios",
+      "label": "PNJs de Escenarios",
+      "path": "packs/pnjs-escenarios",
+      "type": "Actor",
+      "system": "broken-tales",
+      "ownership": {
+        "PLAYER": "LIMITED",
+        "ASSISTANT": "OWNER"
+      }
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "Broken Tales — La Orden y El Pueblo",
+      "sorting": "m",
+      "color": "#b81820",
+      "packs": [
+        "cazadores-pregenerados",
+        "cazadores-the-broken-ones",
+        "tesoros-de-la-orden",
+        "dones-aldeano"
+      ]
+    },
+    {
+      "name": "Broken Tales — Bestiario y PNJs",
+      "sorting": "m",
+      "color": "#5c1118",
+      "packs": [
+        "presencias-oscuras",
+        "pnjs-escenarios"
+      ]
+    }
+  ],
+  "flags": {
+    "hotReload": {
+      "extensions": ["css", "hbs", "json"],
+      "paths": ["styles", "lang", "templates"]
+    }
+  },
+  "grid": {
+    "distance": 1,
+    "units": "m"
+  },
+  "primaryTokenAttribute": "soma",
+  "url": "https://github.com/razorin/broken-tales",
+  "manifest": "https://github.com/razorin/broken-tales/releases/latest/download/system.json",
+  "download": "https://github.com/razorin/broken-tales/releases/download/v1.1.1/broken-tales.zip",
+  "readme": "https://github.com/razorin/broken-tales/blob/main/README.md",
+  "bugs": "https://github.com/razorin/broken-tales/issues",
+  "changelog": "https://github.com/razorin/broken-tales/releases",
+  "license": "MIT"
+}

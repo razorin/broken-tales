@@ -1,0 +1,28 @@
+<div class="bt-chat-card bt-chat-interludio">
+  <header class="bt-chat-head">
+    <img src="{{actorImg}}" alt="{{actorName}}" class="bt-chat-avatar" />
+    <div class="bt-chat-head-info">
+      <div class="bt-chat-actor">Interludio</div>
+      <div class="bt-chat-sub">
+        <span class="bt-chat-owner">Descanso y progreso</span>
+      </div>
+    </div>
+  </header>
+
+  <ul class="bt-interludio-log">
+    {{#each summary.actionsLog as |line|}}
+      <li><i class="fas fa-feather-alt"></i> {{line}}</li>
+    {{/each}}
+  </ul>
+
+  <div class="bt-chat-breakdown">
+    <div class="bt-stat-cell is-soma">
+      <span>Soma</span>
+      <strong>{{summary.somaFinal}} / {{summary.somaMax}}</strong>
+    </div>
+    <div class="bt-stat-cell">
+      <span>PX</span>
+      <strong>{{summary.pxFinal}}</strong>
+    </div>
+  </div>
+</div>

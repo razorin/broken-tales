@@ -1,0 +1,9 @@
+export { CazadorData } from "./actor-cazador.mjs";
+export { AldeanoData } from "./actor-aldeano.mjs";
+export { PnjData } from "./actor-pnj.mjs";
+export { DescriptorData } from "./item-descriptor.mjs";
+export { DonData } from "./item-don.mjs";
+export { EgoOscuroData } from "./item-ego-oscuro.mjs";
+export { EquipoData } from "./item-equipo.mjs";
+export { HeridaData } from "./item-herida.mjs";
+export { ContadorData } from "./item-contador.mjs";

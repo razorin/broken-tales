@@ -1,0 +1,98 @@
+<div class="bt-wizard-body">
+  <div class="bt-dlg-hero">
+    <div class="bt-dlg-hero-info">
+      <div class="bt-dlg-hero-name">Creación de Aldeano — El Pueblo</div>
+      <div class="bt-dlg-hero-meta">Genera al azar paso a paso o elige cada rasgo manualmente</div>
+    </div>
+    <button type="button" class="bt-btn bt-btn-primary" data-wiz-roll="all">
+      <i class="fas fa-dice"></i> Generar todo al azar
+    </button>
+  </div>
+
+  <div class="bt-wizard-content">
+    <!-- PASO 1 Y 2: EDAD Y ROL -->
+    <div class="bt-dlg-top-grid">
+      <div class="bt-dlg-group">
+        <div class="bt-dlg-label">
+          <span>1. Edad (1d6)</span>
+          <button type="button" class="bt-step-xs" data-wiz-roll="age" data-tooltip="Tirar 1d6 en Tabla de Edad">
+            <i class="fas fa-dice-d6"></i>
+          </button>
+        </div>
+        <select data-wiz-age>
+          {{#each ages as |a|}}
+            <option value="{{a.key}}">{{a.roll}}: {{a.label}}</option>
+          {{/each}}
+        </select>
+        <div class="bt-wiz-age-stats" data-wiz-age-stats></div>
+      </div>
+
+      <div class="bt-dlg-group">
+        <div class="bt-dlg-label">
+          <span>2. Rol (2d6)</span>
+          <button type="button" class="bt-step-xs" data-wiz-roll="role" data-tooltip="Tirar 2d6 en Lista de Roles">
+            <i class="fas fa-dice"></i>
+          </button>
+        </div>
+        <select data-wiz-role>
+          {{#each roles as |r|}}
+            <option value="{{r.code}}">[{{r.code}}] {{r.name}}</option>
+          {{/each}}
+        </select>
+        <p class="bt-wiz-role-summary" data-wiz-role-summary></p>
+      </div>
+    </div>
+
+    <!-- PASO 3 Y 4: CONTACTO, RASGOS Y VÍNCULO -->
+    <div class="bt-dlg-group">
+      <div class="bt-dlg-label">
+        <span>3. Contacto con los Cuentos Rotos (1d6)</span>
+        <button type="button" class="bt-step-xs" data-wiz-roll="contact" data-tooltip="Tirar 1d6">
+          <i class="fas fa-dice-d6"></i>
+        </button>
+      </div>
+      <select data-wiz-contact></select>
+
+      <div class="bt-dlg-label bt-mt-sm">
+        <span>Rasgos distintivos (2d6)</span>
+        <button type="button" class="bt-step-xs" data-wiz-roll="features" data-tooltip="Tirar 2 rasgos al azar">
+          <i class="fas fa-dice"></i>
+        </button>
+      </div>
+      <input type="text" data-wiz-features placeholder="Pulsa el dado o escribe rasgos..." />
+
+      <div class="bt-dlg-label bt-mt-sm">
+        <span>4. Vínculo (1d6)</span>
+        <button type="button" class="bt-step-xs" data-wiz-roll="bond" data-tooltip="Tirar 1d6">
+          <i class="fas fa-dice-d6"></i>
+        </button>
+      </div>
+      <select data-wiz-bond></select>
+    </div>
+
+    <!-- PASO 5: POSESIONES EXTRA -->
+    <div class="bt-dlg-group">
+      <div class="bt-dlg-label">
+        <span>5. Posesiones (Rol + extras por Edad)</span>
+        <button type="button" class="bt-step-xs" data-wiz-roll="possessions" data-tooltip="Retirar posesiones extra (2d6)">
+          <i class="fas fa-dice"></i>
+        </button>
+      </div>
+      <div class="bt-wiz-possessions" data-wiz-possessions></div>
+    </div>
+
+    <!-- PASO 6: DONES -->
+    <div class="bt-dlg-group">
+      <div class="bt-dlg-label">
+        <span>6. Dones (Exclusivo del Rol + Genéricos)</span>
+        <span class="bt-base-badge" data-wiz-gifts-count>1 / 2</span>
+      </div>
+      <div class="bt-wiz-gifts-grid" data-wiz-gifts></div>
+    </div>
+
+    <label class="bt-check-row">
+      <input type="checkbox" data-wiz-replace checked />
+      <span>Reemplazar descriptores, dones y posesiones actuales de la ficha</span>
+    </label>
+  </div>
+</div>

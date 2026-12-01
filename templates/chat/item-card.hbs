@@ -1,0 +1,44 @@
+<div class="bt-chat-card bt-chat-item {{#if isEgoOscuro}}is-ego{{/if}}">
+  <header class="bt-chat-head">
+    <img src="{{item.img}}" alt="{{item.name}}" class="bt-chat-avatar" />
+    <div class="bt-chat-head-info">
+      <div class="bt-chat-actor">{{item.name}}</div>
+      <div class="bt-chat-sub">
+        <span class="bt-chat-type">{{typeLabel}}</span>
+        {{#if actorName}}<span class="bt-chat-owner">{{actorName}}</span>{{/if}}
+      </div>
+    </div>
+  </header>
+
+  {{#if isEgoOscuro}}
+    <div class="bt-chat-ego-state {{#if system.activo}}is-active{{/if}}">
+      {{#if system.activo}}
+        <i class="fas fa-fire"></i> Ego Oscuro activo en esta escena
+      {{else}}
+        <i class="fas fa-moon"></i> Ego Oscuro latente
+      {{/if}}
+    </div>
+  {{/if}}
+
+  {{#if system.descripcion}}
+    <div class="bt-chat-item-body">{{{system.descripcion}}}</div>
+  {{/if}}
+
+  {{#if (btAnd isEgoOscuro system.activador)}}
+    <div class="bt-chat-activador">
+      <strong>Activador:</strong> {{system.activador}}
+    </div>
+  {{/if}}
+
+  {{#if (btAnd isDon system.incrementoEspecial)}}
+    <div class="bt-chat-activador">
+      <strong>Incremento especial:</strong> {{system.incrementoEspecial}}
+    </div>
+  {{/if}}
+
+  {{#if isContador}}
+    <div class="bt-chat-counter-used">
+      Valor actual: <strong>{{system.valor}}</strong>{{#if (btGt system.max 0)}} / {{system.max}}{{/if}}
+    </div>
+  {{/if}}
+</div>

@@ -1,0 +1,406 @@
+<section class="tab bt-tab-panel {{tab.cssClass}}" data-group="primary" data-tab="hoja">
+  {{#if estaFueraDeJuego}}
+    <div class="bt-out-banner">
+      <i class="fas fa-skull"></i>
+      <div>
+        <strong>{{localize "BROKEN_TALES.Resources.FueraDeJuego"}}</strong>
+        <span>{{localize "BROKEN_TALES.Resources.FueraDeJuegoHint"}}</span>
+      </div>
+    </div>
+  {{/if}}
+
+  <div class="bt-sheet-columns">
+    <!-- COLUMNA IZQUIERDA: DESCRIPTORES Y DONES -->
+    <div class="bt-col bt-col-main">
+      <!-- DESCRIPTORES -->
+      <section class="bt-section">
+        <div class="bt-section-head">
+          <h2 class="bt-section-title">{{localize "BROKEN_TALES.Sections.Descriptores"}}</h2>
+          {{#if editable}}
+            <button type="button" class="bt-add-btn" data-action="createItem" data-type="descriptor" data-categoria="principal" title="{{localize 'BROKEN_TALES.Actions.Anadir'}}">
+              <i class="fas fa-plus"></i> {{localize "BROKEN_TALES.Actions.Anadir"}}
+            </button>
+          {{/if}}
+        </div>
+
+        <div class="bt-item-list">
+          {{#each descriptoresPrincipales as |entry|}}
+            <article class="bt-descriptor-card {{#if entry.system.marcado}}is-marked{{/if}} {{#if (btEq entry.system.categoria 'especial')}}is-special{{/if}}" data-item-id="{{entry.item.id}}">
+              <button
+                type="button"
+                class="bt-once-circle {{#if entry.system.marcado}}is-checked{{/if}}"
+                data-action="toggleDescriptorMarca"
+                title="{{localize 'BROKEN_TALES.Descriptor.MarcadoHint'}}"
+              >
+                {{#if entry.system.marcado}}<i class="fas fa-check"></i>{{/if}}
+              </button>
+
+              <div class="bt-descriptor-body">
+                <div class="bt-item-top-row">
+                  <a class="bt-item-name" data-action="openItem">{{entry.item.name}}</a>
+                  <div class="bt-item-badges">
+                    {{#if (btEq entry.system.categoria "especial")}}
+                      <span class="bt-tag bt-tag-dark">{{localize "BROKEN_TALES.Descriptor.Especial"}}</span>
+                    {{/if}}
+                    {{#if entry.system.especializacion}}
+                      <button
+                        type="button"
+                        class="bt-tag bt-tag-spec {{#if entry.system.especializacionUsada}}is-used{{/if}}"
+                        data-action="toggleDescriptorSpecUsada"
+                        title="{{localize 'BROKEN_TALES.Descriptor.EspecializacionHint'}}"
+                      >
+                        <i class="fas fa-star"></i>
+                        {{localize "BROKEN_TALES.Descriptor.Especializacion"}}
+                        {{#if entry.system.especializacionUsada}}(usada){{/if}}
+                      </button>
+                    {{/if}}
+                  </div>
+                  <div class="bt-row-controls">
+                    <button type="button" class="bt-icon-btn bt-icon-roll" data-action="rollWithDescriptor" title="Tirar con este descriptor">
+                      <i class="fas fa-dice-d6"></i>
+                    </button>
+                    <button type="button" class="bt-icon-btn" data-action="postItem" title="{{localize 'BROKEN_TALES.Actions.EnviarChat'}}">
+                      <i class="fas fa-comment-alt"></i>
+                    </button>
+                    {{#if ../editable}}
+                      <button type="button" class="bt-icon-btn" data-action="openItem" title="{{localize 'BROKEN_TALES.Actions.Editar'}}">
+                        <i class="fas fa-pen"></i>
+                      </button>
+                      <button type="button" class="bt-icon-btn bt-icon-danger" data-action="deleteItem" title="{{localize 'BROKEN_TALES.Actions.Eliminar'}}">
+                        <i class="fas fa-trash"></i>
+                      </button>
+                    {{/if}}
+                  </div>
+                </div>
+                <div class="bt-descriptor-text">{{{entry.enrichedDescripcion}}}</div>
+              </div>
+            </article>
+          {{else}}
+            <p class="bt-empty-msg">{{localize "BROKEN_TALES.Descriptor.Empty"}}</p>
+          {{/each}}
+        </div>
+      </section>
+
+      <!-- DONES -->
+      <section class="bt-section">
+        <div class="bt-section-head">
+          <h2 class="bt-section-title">{{localize "BROKEN_TALES.Sections.Dones"}}</h2>
+          {{#if editable}}
+            <button type="button" class="bt-add-btn" data-action="createItem" data-type="don" data-categoria="don" title="{{localize 'BROKEN_TALES.Actions.Anadir'}}">
+              <i class="fas fa-plus"></i> {{localize "BROKEN_TALES.Actions.Anadir"}}
+            </button>
+          {{/if}}
+        </div>
+
+        <div class="bt-item-list">
+          {{#each donesPrincipales as |entry|}}
+            <article class="bt-don-card" data-item-id="{{entry.item.id}}">
+              <div class="bt-item-top-row">
+                <span class="bt-rosette" aria-hidden="true">✿</span>
+                <a class="bt-don-name" data-action="openItem">{{entry.item.name}}</a>
+                <div class="bt-item-badges">
+                  {{#if (btGt entry.system.costeSoma 0)}}
+                    <button type="button" class="bt-tag bt-tag-soma" data-action="useDonSoma" title="Gastar {{entry.system.costeSoma}} Soma y enviar al chat">
+                      <i class="fas fa-tint"></i> {{entry.system.costeSoma}} Soma
+                    </button>
+                  {{else if entry.system.costeSomaNota}}
+                    <span class="bt-tag bt-tag-outline">{{entry.system.costeSomaNota}}</span>
+                  {{/if}}
+                </div>
+                <div class="bt-row-controls">
+                  <button type="button" class="bt-icon-btn" data-action="postItem" title="{{localize 'BROKEN_TALES.Actions.EnviarChat'}}">
+                    <i class="fas fa-comment-alt"></i>
+                  </button>
+                  {{#if ../editable}}
+                    <button type="button" class="bt-icon-btn" data-action="openItem" title="{{localize 'BROKEN_TALES.Actions.Editar'}}">
+                      <i class="fas fa-pen"></i>
+                    </button>
+                    <button type="button" class="bt-icon-btn bt-icon-danger" data-action="deleteItem" title="{{localize 'BROKEN_TALES.Actions.Eliminar'}}">
+                      <i class="fas fa-trash"></i>
+                    </button>
+                  {{/if}}
+                </div>
+              </div>
+              <div class="bt-don-text">{{{entry.enrichedDescripcion}}}</div>
+              {{#if entry.system.incrementoEspecial}}
+                <div class="bt-increment-box">
+                  <strong>{{localize "BROKEN_TALES.Don.IncrementoEspecial"}}:</strong>
+                  <span>{{entry.system.incrementoEspecial}}</span>
+                </div>
+              {{/if}}
+            </article>
+          {{else}}
+            <p class="bt-empty-msg">{{localize "BROKEN_TALES.Don.Empty"}}</p>
+          {{/each}}
+        </div>
+      </section>
+    </div>
+
+    <!-- COLUMNA DERECHA: EGO OSCURO, HERIDAS, CONTADORES Y EQUIPO -->
+    <div class="bt-col bt-col-side">
+      <!-- EGO OSCURO -->
+      <section class="bt-section bt-ego-section">
+        <div class="bt-section-head">
+          <h2 class="bt-section-title">{{localize "BROKEN_TALES.Sections.EgoOscuro"}}</h2>
+          {{#if editable}}
+            <button type="button" class="bt-add-btn" data-action="createItem" data-type="egoOscuro" title="{{localize 'BROKEN_TALES.Actions.Anadir'}}">
+              <i class="fas fa-plus"></i> {{localize "BROKEN_TALES.Actions.Anadir"}}
+            </button>
+          {{/if}}
+        </div>
+
+        {{#each egosOscuros as |entry|}}
+          <article class="bt-ego-card {{#if entry.system.activo}}is-active{{/if}}" data-item-id="{{entry.item.id}}">
+            <div class="bt-item-top-row">
+              <span class="bt-rosette" aria-hidden="true">✿</span>
+              <a class="bt-ego-name" data-action="openItem">{{entry.item.name}}</a>
+              <div class="bt-row-controls">
+                <button type="button" class="bt-icon-btn" data-action="postItem" title="{{localize 'BROKEN_TALES.Actions.EnviarChat'}}">
+                  <i class="fas fa-comment-alt"></i>
+                </button>
+                {{#if ../editable}}
+                  <button type="button" class="bt-icon-btn" data-action="openItem" title="{{localize 'BROKEN_TALES.Actions.Editar'}}">
+                    <i class="fas fa-pen"></i>
+                  </button>
+                  <button type="button" class="bt-icon-btn bt-icon-danger" data-action="deleteItem" title="{{localize 'BROKEN_TALES.Actions.Eliminar'}}">
+                    <i class="fas fa-trash"></i>
+                  </button>
+                {{/if}}
+              </div>
+            </div>
+
+            <div class="bt-ego-status-bar">
+              <button
+                type="button"
+                class="bt-ego-toggle {{#if entry.system.activo}}is-active{{/if}}"
+                data-action="toggleEgoOscuro"
+              >
+                {{#if entry.system.activo}}
+                  <i class="fas fa-fire"></i> {{localize "BROKEN_TALES.EgoOscuro.Activo"}}
+                {{else}}
+                  <i class="fas fa-moon"></i> {{localize "BROKEN_TALES.EgoOscuro.Inactivo"}}
+                {{/if}}
+              </button>
+
+              {{#unless entry.system.activo}}
+                {{#if ../editable}}
+                  <button
+                    type="button"
+                    class="bt-ego-self-btn"
+                    data-action="selfInflictEgo"
+                    title="{{localize 'BROKEN_TALES.EgoOscuro.AutoinfligirHint'}}"
+                  >
+                    <i class="fas fa-tint"></i> {{localize "BROKEN_TALES.EgoOscuro.Autoinfligir"}}
+                  </button>
+                {{/if}}
+              {{/unless}}
+            </div>
+
+            <div class="bt-don-text">{{{entry.enrichedDescripcion}}}</div>
+
+            {{#if entry.system.activador}}
+              <div class="bt-activador-line">
+                <strong>{{localize "BROKEN_TALES.EgoOscuro.Activador"}}:</strong>
+                <span>{{entry.system.activador}}</span>
+              </div>
+            {{/if}}
+          </article>
+        {{else}}
+          <p class="bt-empty-msg">{{localize "BROKEN_TALES.EgoOscuro.Empty"}}</p>
+        {{/each}}
+      </section>
+
+      <!-- HERIDAS -->
+      <section class="bt-section bt-wounds-section">
+        <div class="bt-section-head">
+          <h2 class="bt-section-title">
+            {{localize "BROKEN_TALES.Sections.Heridas"}}
+            <span class="bt-count-chip {{#if estaFueraDeJuego}}is-danger{{/if}}">{{heridasCount}} / {{limiteHeridas}}</span>
+          </h2>
+          <div class="bt-head-tools">
+            {{#if editable}}
+              <button
+                type="button"
+                class="bt-mini-toggle {{#if system.heridaAdicionalDisponible}}is-on{{/if}}"
+                data-action="toggleHeridaAdicional"
+                title="{{localize 'BROKEN_TALES.Resources.HeridaAdicionalHint'}}"
+              >
+                +4.ª
+              </button>
+              <button type="button" class="bt-add-btn" data-action="createItem" data-type="herida" data-wound-type="normal">
+                <i class="fas fa-plus"></i> {{localize "BROKEN_TALES.Actions.Anadir"}}
+              </button>
+            {{/if}}
+          </div>
+        </div>
+
+        <div class="bt-wound-slots">
+          {{#each woundSlots as |slot|}}
+            <div class="bt-wound-row {{#if slot.item}}is-filled{{else}}is-empty{{/if}}" {{#if slot.item}}data-item-id="{{slot.item.id}}"{{/if}}>
+              <span class="bt-wound-num">{{slot.number}}.</span>
+              {{#if slot.item}}
+                <a class="bt-wound-name" data-action="openItem">
+                  {{slot.item.name}}
+                  {{#if slot.item.system.agravada}}
+                    <span class="bt-tag bt-tag-dark" title="{{localize 'BROKEN_TALES.Herida.AgravadaHint'}}">
+                      <i class="fas fa-skull-crossbones"></i> {{localize "BROKEN_TALES.Herida.Agravada"}}
+                    </span>
+                  {{/if}}
+                </a>
+                <div class="bt-row-controls">
+                  <button type="button" class="bt-icon-btn" data-action="postItem" title="{{localize 'BROKEN_TALES.Actions.EnviarChat'}}">
+                    <i class="fas fa-comment-alt"></i>
+                  </button>
+                  {{#if ../editable}}
+                    <button type="button" class="bt-icon-btn" data-action="openItem" title="{{localize 'BROKEN_TALES.Actions.Editar'}}">
+                      <i class="fas fa-pen"></i>
+                    </button>
+                    <button type="button" class="bt-icon-btn bt-icon-danger" data-action="deleteItem" title="{{localize 'BROKEN_TALES.Herida.Curar'}}">
+                      <i class="fas fa-bandage"></i>
+                    </button>
+                  {{/if}}
+                </div>
+              {{else}}
+                <button type="button" class="bt-wound-placeholder" data-action="createItem" data-type="herida" data-wound-type="normal">
+                  <span>— {{localize "BROKEN_TALES.Herida.Empty"}} —</span>
+                </button>
+              {{/if}}
+            </div>
+          {{/each}}
+
+          {{#each extraNormalWounds as |w|}}
+            <div class="bt-wound-row is-filled" data-item-id="{{w.id}}">
+              <span class="bt-wound-num">•</span>
+              <a class="bt-wound-name" data-action="openItem">{{w.name}}</a>
+              <div class="bt-row-controls">
+                {{#if ../editable}}
+                  <button type="button" class="bt-icon-btn bt-icon-danger" data-action="deleteItem" title="{{localize 'BROKEN_TALES.Herida.Curar'}}">
+                    <i class="fas fa-bandage"></i>
+                  </button>
+                {{/if}}
+              </div>
+            </div>
+          {{/each}}
+
+          {{#if showExtraWoundSlot}}
+            <div class="bt-wound-extra-block">
+              <div class="bt-wound-extra-label">{{localize "BROKEN_TALES.Resources.HeridaAdicional"}}</div>
+              {{#each heridasAdicionales as |w|}}
+                <div class="bt-wound-row is-filled is-extra" data-item-id="{{w.id}}">
+                  <span class="bt-wound-num">+</span>
+                  <a class="bt-wound-name" data-action="openItem">{{w.name}}</a>
+                  <div class="bt-row-controls">
+                    <button type="button" class="bt-icon-btn" data-action="postItem" title="{{localize 'BROKEN_TALES.Actions.EnviarChat'}}">
+                      <i class="fas fa-comment-alt"></i>
+                    </button>
+                    {{#if ../editable}}
+                      <button type="button" class="bt-icon-btn" data-action="openItem" title="{{localize 'BROKEN_TALES.Actions.Editar'}}">
+                        <i class="fas fa-pen"></i>
+                      </button>
+                      <button type="button" class="bt-icon-btn bt-icon-danger" data-action="deleteItem" title="{{localize 'BROKEN_TALES.Herida.Curar'}}">
+                        <i class="fas fa-bandage"></i>
+                      </button>
+                    {{/if}}
+                  </div>
+                </div>
+              {{else}}
+                <div class="bt-wound-row is-empty is-extra">
+                  <span class="bt-wound-num">+</span>
+                  <button type="button" class="bt-wound-placeholder" data-action="createItem" data-type="herida" data-wound-type="adicional">
+                    <span>— Ranura adicional libre —</span>
+                  </button>
+                </div>
+              {{/each}}
+            </div>
+          {{/if}}
+        </div>
+      </section>
+
+      <!-- CONTADORES -->
+      <section class="bt-section">
+        <div class="bt-section-head">
+          <h2 class="bt-section-title">{{localize "BROKEN_TALES.Sections.Contadores"}}</h2>
+          {{#if editable}}
+            <button type="button" class="bt-add-btn" data-action="createItem" data-type="contador">
+              <i class="fas fa-plus"></i> {{localize "BROKEN_TALES.Actions.Anadir"}}
+            </button>
+          {{/if}}
+        </div>
+
+        <div class="bt-counter-list">
+          {{#each contadores as |entry|}}
+            <div class="bt-counter-row" data-item-id="{{entry.item.id}}">
+              <div class="bt-counter-info">
+                <a class="bt-item-name" data-action="openItem">{{entry.item.name}}</a>
+                {{#if entry.enrichedDescripcion}}
+                  <div class="bt-counter-desc">{{{entry.enrichedDescripcion}}}</div>
+                {{/if}}
+              </div>
+              <div class="bt-counter-controls">
+                <button type="button" class="bt-step-btn" data-action="adjustContador" data-delta="-1">−</button>
+                <span class="bt-counter-val">
+                  {{entry.system.valor}}{{#if (btGt entry.system.max 0)}} / {{entry.system.max}}{{/if}}
+                </span>
+                <button type="button" class="bt-step-btn" data-action="adjustContador" data-delta="1">+</button>
+                {{#if ../editable}}
+                  <button type="button" class="bt-icon-btn bt-icon-danger" data-action="deleteItem" title="{{localize 'BROKEN_TALES.Actions.Eliminar'}}">
+                    <i class="fas fa-trash"></i>
+                  </button>
+                {{/if}}
+              </div>
+            </div>
+          {{else}}
+            <p class="bt-empty-msg">{{localize "BROKEN_TALES.Contador.Empty"}}</p>
+          {{/each}}
+        </div>
+      </section>
+
+      <!-- EQUIPO Y OBJETOS -->
+      <section class="bt-section">
+        <div class="bt-section-head">
+          <h2 class="bt-section-title">{{localize "BROKEN_TALES.Sections.Equipo"}}</h2>
+          {{#if editable}}
+            <button type="button" class="bt-add-btn" data-action="createItem" data-type="equipo">
+              <i class="fas fa-plus"></i> {{localize "BROKEN_TALES.Actions.Anadir"}}
+            </button>
+          {{/if}}
+        </div>
+
+        <ul class="bt-gear-list">
+          {{#each equipo as |entry|}}
+            <li class="bt-gear-row" data-item-id="{{entry.item.id}}">
+              <span class="bt-gear-bullet" aria-hidden="true">◆</span>
+              <div class="bt-gear-main">
+                <a class="bt-gear-name" data-action="openItem">{{entry.item.name}}</a>
+                {{#if (btGt entry.system.cantidad 1)}}
+                  <span class="bt-gear-qty">×{{entry.system.cantidad}}</span>
+                {{/if}}
+                {{#if (btNeq entry.system.categoria "equipo")}}
+                  <span class="bt-tag bt-tag-outline">{{entry.system.categoria}}</span>
+                {{/if}}
+                {{#if entry.enrichedDescripcion}}
+                  <div class="bt-gear-desc">{{{entry.enrichedDescripcion}}}</div>
+                {{/if}}
+              </div>
+              <div class="bt-row-controls">
+                <button type="button" class="bt-icon-btn" data-action="postItem" title="{{localize 'BROKEN_TALES.Actions.EnviarChat'}}">
+                  <i class="fas fa-comment-alt"></i>
+                </button>
+                {{#if ../editable}}
+                  <button type="button" class="bt-icon-btn" data-action="openItem" title="{{localize 'BROKEN_TALES.Actions.Editar'}}">
+                    <i class="fas fa-pen"></i>
+                  </button>
+                  <button type="button" class="bt-icon-btn bt-icon-danger" data-action="deleteItem" title="{{localize 'BROKEN_TALES.Actions.Eliminar'}}">
+                    <i class="fas fa-trash"></i>
+                  </button>
+                {{/if}}
+              </div>
+            </li>
+          {{else}}
+            <li class="bt-empty-msg">{{localize "BROKEN_TALES.Equipo.Empty"}}</li>
+          {{/each}}
+        </ul>
+      </section>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,601 @@
+[
+  {
+    "_id": "btPres01Ambrosio",
+    "name": "Ambrosio el Hechicero (el Viejo Merlín)",
+    "img": "systems/broken-tales/assets/npcs/ambrosio-viejo-merlin.webp",
+    "categoria": "presenciaOscura",
+    "nivelOposicion": 7,
+    "heridasMax": 1,
+    "cuentoOrigen": "Inspirado en el Merlín del mito artúrico (Neutral) — Libro Básico",
+    "objetivo": "Fingir ser un anciano sabio siempre dispuesto a ayudar a los demás con los consejos adecuados. Obtener ventajas personales manipulando a los demás.",
+    "biografia": "<p>Bajo el falso nombre de Merlín, Ambrosio lleva siglos moviendo los hilos del destino de la humanidad, constreñido en el cuerpo de un cansado anciano mientras libra una lucha secreta por el control del mundo arcano frente a Baba Yaga.</p><p><strong>Objetivo especial (Baba Yaga):</strong> Respeto y a la vez odio a Yaga. Su poder es el único que puede enfrentarse al mío. Aunque las leyes de la magia me impiden matarla directamente, nada me prohíbe conducirla al peligro.</p><p><strong>Objetivo especial (Morgana del Lago):</strong> Temo el poder de la mayor hechicera de todos los tiempos. Gracias a un acuerdo con Baba Yaga, hemos sellado los recuerdos de la joven Morgana. Haré lo que sea necesario para evitar que despierte.</p><p><strong>Objetivo especial (Marina, la Exploradora del Mar):</strong> Respeto a Marina como bruja experta y quiero su ayuda contra Baba Yaga. Una vez derrotada mi gran enemiga, me aseguraré de que Marina no ocupe su lugar.</p>",
+    "descriptores": [
+      {
+        "name": "Antiguo hechicero",
+        "descripcion": "Soy un antiguo hechicero, mi cuerpo es débil, pero mi poder mágico es inigualable."
+      }
+    ],
+    "dones": [
+      {
+        "name": "Hechicero antiguo",
+        "descripcion": "El poder de Merlín es increíble y puede lograr prácticamente cualquier cosa mediante la magia. Quienes confíen en sus consejos podrán, una vez por sesión, activar el poder que el mago ha infundido en ellos, definiendo un descriptor apropiado (como Levantar el vuelo como un pájaro o Tener la piel dura como una piedra) que dura toda la escena."
+      },
+      {
+        "name": "Sabio consejo",
+        "costeSoma": 1,
+        "descripcion": "Merlín nunca interviene personalmente, pero puede aparecer ante sus protegidos en un sueño o visión. Una vez por escenario, un Cazador puede gastar 1 Soma para convocar la ayuda de Merlín; aparecerá con información útil o para bendecir al personaje con uno de sus hechizos."
+      }
+    ]
+  },
+  {
+    "_id": "btPres02CaraRana",
+    "name": "Cara de Rana",
+    "img": "systems/broken-tales/assets/npcs/cara-de-rana.webp",
+    "categoria": "presenciaOscura",
+    "nivelOposicion": 3,
+    "heridasMax": 3,
+    "cuentoOrigen": "Inspirado en El príncipe rana (Neutral) — Libro Básico",
+    "objetivo": "Encontrar a alguien verdaderamente enamorado y obligarle a besarme para recuperar una apariencia normal.",
+    "biografia": "<p>Heredero noble nacido deforme, de rostro ancho cubierto de pústulas, enormes ojos amarillos y piel verdosa. Convencido de ser víctima de una maldición que solo el beso de alguien verdaderamente enamorado puede romper, viaja acompañado de su fiel sirviente Heinrich secuestrando a uno de los miembros de parejas enamoradas para arrebatarles un beso.</p>",
+    "descriptores": [
+      {
+        "name": "Noble rico y deforme",
+        "descripcion": "Soy un noble rico y deforme que utiliza sus recursos para lograr sus propósitos."
+      }
+    ],
+    "dones": [
+      {
+        "name": "Beso de amor verdadero",
+        "descripcion": "Tras años de medicina experimental, la saliva de Cara de Rana ha adquirido extraños atributos. Quien es besado o lamido por Cara de Rana queda aturdido durante el resto de la escena, bajando su Nivel de Oposición en 2 (si es un PNJ) o sufriendo 2 Penalizadores en todas las pruebas (si es un Cazador). Un Cazador puede efectuar una prueba de defensa para resistirlo."
+      },
+      {
+        "name": "Por cualquier medio",
+        "descripcion": "El único deseo de Cara de Rana es romper la «maldición» que le aqueja. Cuando trata de obtener algo que le acerca claramente a su objetivo, su Nivel de Oposición pasa a ser Difícil 7."
+      }
+    ]
+  },
+  {
+    "_id": "btPres03Heinrich",
+    "name": "Heinrich el Fiel",
+    "img": "systems/broken-tales/assets/icons/pnj.svg",
+    "categoria": "presenciaOscura",
+    "nivelOposicion": 5,
+    "heridasMax": 3,
+    "cuentoOrigen": "Acompañante de Cara de Rana — El príncipe rana — Libro Básico",
+    "objetivo": "Ayudar a mi señor a hacer realidad su disparatado sueño, preservándole de una verdad que no aceptaría.",
+    "biografia": "<p>El viejo cochero de la familia de Cara de Rana y el único que conoce la auténtica verdad sobre el origen de su amo. Acompaña y protege a Cara de Rana en su enfermiza búsqueda de amor verdadero.</p>",
+    "descriptores": [
+      {
+        "name": "Viejo cochero enloquecido",
+        "descripcion": "Soy el viejo cochero de la familia, el único que conoce la verdad sobre mi amo. Con el tiempo, el dolor por su destino me ha vuelto loco."
+      }
+    ],
+    "dones": []
+  },
+  {
+    "_id": "btPres04HuaMulan",
+    "name": "Hua Mulan, el Demonio de la Espada",
+    "img": "systems/broken-tales/assets/npcs/hua-mulan-demonio-espada.webp",
+    "categoria": "presenciaOscura",
+    "nivelOposicion": 7,
+    "heridasMax": 3,
+    "cuentoOrigen": "Inspirada en la leyenda de Hua Mulan (Oponente) — Libro Básico",
+    "objetivo": "Castigar la injusticia y corregir los errores utilizando lo único que los viles pueden entender: el lenguaje de la espada. En el fondo de mi corazón espero encontrar a alguien que pueda mostrarme lo que es la verdadera justicia.",
+    "biografia": "<p>Exiliada de su tierra tras ser acusada de traición por los celosos generales cuando se descubrió su verdadera identidad, la guerrera vagó hasta Europa. Ocultando su rostro tras una armadura ancestral con rasgos de demonio enfurecido, combate todo lo que representa el statu quo, incluida la Orden.</p>",
+    "descriptores": [
+      {
+        "name": "Guerrera de mil batallas",
+        "descripcion": "Soy una hábil guerrera y he ganado mil batallas. Odio la injusticia y sé que el camino de la espada es la única respuesta."
+      }
+    ],
+    "dones": [
+      {
+        "name": "Guerrera legendaria",
+        "descripcion": "En el transcurso de una escena, ningún enemigo podrá utilizar el mismo don dos veces contra ella. Tras haberlo visto en acción una vez, el Demonio siempre encuentra la manera de anticiparse al enemigo y contrarrestar su estrategia."
+      },
+      {
+        "name": "La hoja del demonio",
+        "descripcion": "Cualquier arma de filo blandida por el Demonio de la Espada se vuelve letal: puede cortar objetos sólidos, detener flechas e incluso disipar la magia. Gracias a su férrea voluntad, es capaz de defenderse de cualquier tipo de ataque, anulando la ventaja narrativa que otorgan los descriptores asociados."
+      }
+    ]
+  },
+  {
+    "_id": "btPres05Insigne0",
+    "name": "El Insigne Azul Lavanda",
+    "img": "systems/broken-tales/assets/npcs/insigne-azul-lavanda.webp",
+    "categoria": "presenciaOscura",
+    "nivelOposicion": 5,
+    "heridasMax": 3,
+    "cuentoOrigen": "Inspirado en el Príncipe Azul (Oponente) — Libro Básico",
+    "objetivo": "Debo demostrar mi perfección, aunque signifique bañar en sangre a los que dudan.",
+    "biografia": "<p>Apuesto noble famoso por su capa de color azul lavanda, obsesionado hasta la locura con la perfección. Tras asesinar a su propio hermano y desertar del ejército entre crímenes de sangre, deambula buscando desafíos donde probar su superioridad y sirviendo a cualquiera que alabe su perfección.</p>",
+    "descriptores": [
+      {
+        "name": "Obsesionado con la perfección",
+        "descripcion": "Soy el mejor en todo lo que hago y debo ganar cualquier desafío. No destaco en los conocimientos científicos y académicos, pero nadie debe descubrir tal debilidad. Prefiero demostrar mi destreza física y adiestramiento."
+      }
+    ],
+    "dones": [
+      {
+        "name": "Encanto divino",
+        "descripcion": "Con su sola presencia puede seducir a cualquiera. Durante una escena en la que esté presente, el Narrador puede crear un objetivo para un PNJ menor que describa su flechazo con el Insigne (por encima de vínculos previos). También puede influir en PNJs principales o en un Cazador, creando un nuevo descriptor que dura hasta el siguiente interludio."
+      },
+      {
+        "name": "Obsesión por la perfección",
+        "descripcion": "Cuando un enemigo tiene éxito en una prueba de defensa contra su acción, el Insigne obtiene +1 a su Nivel de Oposición durante el resto de la escena (acumulativo). Una vez por escena, al perder su última Herida, saca fuerzas de flaqueza en un arrebato de ira y recupera inmediatamente 1 Herida."
+      }
+    ]
+  },
+  {
+    "_id": "btPres06Draco000",
+    "name": "El Antiguo Enemigo (Draco)",
+    "img": "systems/broken-tales/assets/npcs/el-antiguo-enemigo.webp",
+    "categoria": "presenciaOscura",
+    "nivelOposicion": 7,
+    "heridasMax": 6,
+    "cuentoOrigen": "Inspirado en el Dragón (Neutral) — Libro Básico",
+    "objetivo": "Vivir en soledad y evitar el contacto con los humanos, aunque en el fondo de mi corazón siga queriendo creer que hay un mortal digno de mi respeto.",
+    "biografia": "<p>Criatura antigua y colosal testigo del mundo desde tiempos inmemoriales. No era malvado, solo curioso, pero durante mil años los hombres le robaron cada huevo que puso, condenándolo a la soledad y alimentando leyendas de un gran enemigo de los mortales.</p><p><strong>Objetivo especial (San Jorge, el Matadragones):</strong> Odio a San Jorge porque es un símbolo de los que juzgan a los demás ciegamente y están dominados por la fe. Quiero humillarlo y hacer que los que creen en él lo vean como un ser despreciable.</p>",
+    "descriptores": [
+      {
+        "name": "Forjado en los fuegos de la creación",
+        "descripcion": "Soy una criatura antigua y poderosa. Mi cuerpo se forjó en los fuegos de la creación y las armas comunes no pueden hacer nada contra mí."
+      }
+    ],
+    "dones": [
+      {
+        "name": "Cuerpo colosal",
+        "descripcion": "Capaz de volar a gran velocidad. Durante una escena o intercambio puede actuar 3 veces (mordisco, patas delanteras y cola). Cada una de sus acciones inflige 1 Herida adicional. Una vez por escena puede escupir llamas realizando un ataque de área frente a él."
+      },
+      {
+        "name": "El poder del mito",
+        "descripcion": "Puede utilizar a voluntad: 1. Cambiaformas (adopta forma humana o animal); 2. Quebrar la magia (cancela inmediatamente un hechizo u objeto arcano; el usuario puede intentar prueba de defensa); 3. Don del dragón (desprende una escama o diente para forjar objetos extraordinarios)."
+      }
+    ]
+  },
+  {
+    "_id": "btPres07Cisnes00",
+    "name": "La Banda de los Cisnes Salvajes",
+    "img": "systems/broken-tales/assets/npcs/banda-cisnes-salvajes.webp",
+    "categoria": "presenciaOscura",
+    "nivelOposicion": 5,
+    "heridasMax": 1,
+    "cuentoOrigen": "Inspirada en Los cisnes salvajes (Oponente) — Libro Básico",
+    "objetivo": "Derrotar a los Cazadores de la Orden y encontrar a Elisa. Salvar a Elisa de las garras de la Orden, aunque signifique su destrucción.",
+    "biografia": "<p>Once hermanos maldecidos por una madrastra celosa mediante un pacto con la bruja Morgana. Cuando la Orden capturó a su amada hermana menor Elisa y la entregó a los inquisidores papales, los once juraron venganza eterna contra la Orden. <em>(1 Herida por cada uno de los 11 miembros de la banda.)</em></p><p><strong>Objetivo especial (Morgana del Lago):</strong> Hemos descubierto que todo lo que nos ha pasado es culpa de la bruja Morgana, así que queremos secuestrarla y obligarla a salvar a Elisa con su magia.</p>",
+    "descriptores": [
+      {
+        "name": "Once hermanos malditos",
+        "descripcion": "Somos una banda de hermanos y estamos especializados en combatir a los emisarios de la Orden. Gracias a la maldición que nos ha sido impuesta, podemos transformarnos en cisnes."
+      }
+    ],
+    "dones": [
+      {
+        "name": "Convertirse en cisne",
+        "descripcion": "Un miembro puede transformarse en cisne a voluntad e inmediatamente, obteniendo el descriptor: «Soy un cisne salvaje, puedo volar, pero mantengo mi conciencia humana». Ropa y pertenencias no se pierden."
+      },
+      {
+        "name": "Bandada de cisnes",
+        "descripcion": "Cuando un miembro actúa con el apoyo de al menos un compañero, aumenta su Nivel de Oposición en 1. Si al menos tres miembros apoyan la misma acción, quien la ejecuta aumenta su Nivel de Oposición en 3 puntos."
+      }
+    ]
+  },
+  {
+    "_id": "btPres08Silencio",
+    "name": "La Silenciosa",
+    "img": "systems/broken-tales/assets/npcs/la-silenciosa.webp",
+    "categoria": "presenciaOscura",
+    "nivelOposicion": 5,
+    "heridasMax": 3,
+    "cuentoOrigen": "Inspirada en La sirenita (Oponente) — Libro Básico",
+    "objetivo": "Trabajo para quien pueda pagar con objetos mágicos y arcanos, que pienso utilizar para volver a ser una sirena.",
+    "biografia": "<p>Antigua sirena que entregó su voz a la bruja Marina a cambio de volverse humana por un príncipe que la olvidó. En una noche de luna llena bebió la sangre de su amor perdido y de toda su nueva familia. Ahora actúa como asesina a sueldo a cambio de reliquias mágicas.</p><p><strong>Objetivo especial (Marina, la Exploradora del Mar):</strong> Odio a Marina por lo que me hizo. Quiero que me convierta en una sirena de nuevo antes de matarla.</p>",
+    "descriptores": [
+      {
+        "name": "Asesina sin voz",
+        "descripcion": "Soy una asesina sin escrúpulos, odio a la humanidad y el cuerpo al que estoy condenada. Mi voz se reduce a un débil susurro, lo que ha debilitado mis poderes de sirena, pero no me los ha quitado."
+      }
+    ],
+    "dones": [
+      {
+        "name": "El encanto de la sirena",
+        "descripcion": "Una vez por escena, todo sujeto en su presencia sufre el descriptor «Deseo a la Silenciosa con todo mi corazón y haría cualquier cosa por tenerla». Un Cazador puede intentar una prueba de defensa para resistirse."
+      },
+      {
+        "name": "El susurro de la sirena",
+        "descripcion": "Cualquier oponente que actúe contra ella debe superar una prueba de defensa antes de realizar su acción, o queda aturdido y pierde la oportunidad de actuar (máximo una vez por escena por sujeto)."
+      }
+    ]
+  },
+  {
+    "_id": "btPres09Zorro000",
+    "name": "El Zorro Sabio",
+    "img": "systems/broken-tales/assets/npcs/el-zorro-sabio.webp",
+    "categoria": "presenciaOscura",
+    "nivelOposicion": 7,
+    "heridasMax": 6,
+    "cuentoOrigen": "Inspirado en El pájaro de oro (Aliado) — Libro Básico",
+    "objetivo": "Ayudar a los humanos que considero que lo merecen pidiendo a cambio un precio justo.",
+    "biografia": "<p>Espíritu inmortal y benévolo encarnado en el cuerpo de un zorro parlante que ha observado los errores humanos durante siglos. Dispensa su ayuda solo cuando el necesitado paga un precio justo, pues los mortales valoran únicamente lo que les cuesta esfuerzo.</p>",
+    "descriptores": [
+      {
+        "name": "Espíritu inmortal en forma de zorro",
+        "descripcion": "Soy un espíritu inmortal encarnado en el cuerpo de un zorro que habla y siempre he estado pendiente de los asuntos humanos."
+      }
+    ],
+    "dones": [
+      {
+        "name": "Un buen consejo",
+        "descripcion": "Una vez por escena puede aparecerse a alguien que haya realizado una buena acción para darle un consejo, objeto o información decisiva, exigiendo un precio a elegir entre: 1. Sangre derramada (infligirse 1 Herida); 2. Buena acción (realizar una tarea difícil o peligrosa); 3. Muestra de compromiso (pasar toda una escena sin usar dones)."
+      },
+      {
+        "name": "Ofrecer ayuda",
+        "costeSoma": 1,
+        "descripcion": "Una vez por escena, puede aparecer y ayudar a quien haya pagado previamente su precio. Un Cazador puede gastar 1 Soma para recibir consejo del Zorro Sabio y obtener 2 Éxitos adicionales en una prueba de posición."
+      }
+    ]
+  },
+  {
+    "_id": "btPres10Comefueg",
+    "name": "Comefuego el Titiritero",
+    "img": "systems/broken-tales/assets/npcs/comefuego-titiritero.webp",
+    "categoria": "presenciaOscura",
+    "nivelOposicion": 5,
+    "heridasMax": 3,
+    "cuentoOrigen": "Inspirado en Pinocho (Neutral) — Libro Básico",
+    "objetivo": "Escuchar atentamente las historias personales de quienes conozco y juzgar quién merece formar parte de mi colección de marionetas. Tratar a todos por igual, inocentes o asesinos, porque la vida como títere es una bendición.",
+    "biografia": "<p>Alquimista y titiritero obsesionado con la marioneta perfecta. Descubrió un sangriento ritual capaz de atar el alma de un moribundo a un cuerpo artificial de madera. Siempre viaja acompañado de al menos 6 títeres (NO Fácil 3, 1 Herida).</p><p><strong>Objetivo especial (Carlo, el Títere Viviente):</strong> Siempre estoy buscando el títere perfecto. Cuando lo encuentre, lo haré mío, cueste lo que cueste.</p>",
+    "descriptores": [
+      {
+        "name": "Alquimista y titiritero",
+        "descripcion": "Soy un hábil alquimista y titiritero. Entre mis ropas se esconden todo tipo de herramientas y armas, muy útiles para desmontar y volver a montar cuerpos, ya sean de carne o de madera."
+      }
+    ],
+    "dones": [
+      {
+        "name": "El ritual de los títeres",
+        "descripcion": "Comefuego puede animar un títere introduciéndole el alma de un moribundo, quedando ligado a su creador hasta ser liberado. Perfil del títere: NO Fácil 3, 1 Herida. A 0 Heridas se rompe, pero al repararlo recupera su Herida. Actuar sobre la característica de lo que fue en vida puede despertar su conciencia."
+      },
+      {
+        "name": "Señor de los títeres",
+        "descripcion": "Siempre está rodeado de al menos 6 títeres. En su presencia, aumenta el Nivel de Oposición de los títeres en 1. Cuando sufre 1 Herida, Comefuego puede sacrificar un títere en lugar de sufrirla."
+      }
+    ]
+  },
+  {
+    "_id": "btPres11Espadach",
+    "name": "El Espadachín Enmascarado",
+    "img": "systems/broken-tales/assets/npcs/espadachin-enmascarado.webp",
+    "categoria": "presenciaOscura",
+    "nivelOposicion": 5,
+    "heridasMax": 3,
+    "cuentoOrigen": "Inspirado en El Gato con Botas (Oponente) — Libro Básico",
+    "objetivo": "Servir a mi cliente sin hacer preguntas. Burlarme de los que confían demasiado en los demás.",
+    "biografia": "<p>Astuto gato traicionado y asesinado por sus ingratos amos, que resucitó gracias a sus nueve vidas (aún le quedan ocho). Tras vengarse oculto tras una máscara mágica que le da aspecto de noble duelista, ahora solo sirve al dinero.</p>",
+    "descriptores": [
+      {
+        "name": "Duelista de nueve vidas",
+        "descripcion": "Soy un gato astuto que puede fingir ser humano gracias a una máscara mágica. Me pongo al servicio del mejor postor sin reparos y utilizo mis innumerables vidas para salir airoso de cualquier problema."
+      }
+    ],
+    "dones": [
+      {
+        "name": "Nueve vidas como un gato",
+        "descripcion": "Le quedan ocho vidas y puede volver a la acción tras ser eliminado. En la siguiente escena regresa con ventajas: 1. Una vez por escena impide a un enemigo usar un don ya visto (acción desperdiciada); 2. +1 NO al defenderse de un enemigo con el que ya se batió en duelo; 3. Una vez por escena usa un objeto mágico desechable con descriptor propio."
+      },
+      {
+        "name": "Máscara de gato",
+        "descripcion": "Gracias a su máscara mágica puede cambiar libremente entre humano y gato de forma instantánea, aunque no puede hacerlo ante testigos."
+      }
+    ]
+  },
+  {
+    "_id": "btPres12Orcus000",
+    "name": "Orcus el Guardián",
+    "img": "systems/broken-tales/assets/npcs/orcus-el-guardian.webp",
+    "categoria": "presenciaOscura",
+    "nivelOposicion": 5,
+    "heridasMax": 3,
+    "cuentoOrigen": "Inspirado en El orco maligno (Aliado) — Libro Básico",
+    "objetivo": "Hacer todo lo posible para servir a los Cazadores, pero evitando matar a alguien con mi fuerza.",
+    "biografia": "<p>Gigante deforme y bondadoso cuya descomunal fuerza ha matado accidentalmente a cada señor que intentó proteger. Finalmente encontró un hogar en la Orden como guardián de los Cazadores.</p>",
+    "descriptores": [
+      {
+        "name": "Gigante guardián de la Orden",
+        "descripcion": "Soy un gigante de fuerza increíble y aspecto repulsivo. Sirvo a la Orden como guardián de los Cazadores y cumplo todas las órdenes lo mejor que puedo."
+      }
+    ],
+    "dones": [
+      {
+        "name": "Fuerza de ogro",
+        "descripcion": "Una vez por escena un Cazador puede invocar a Orcus para: 1. Levantar, mover o romper algo con la fuerza de cinco hombres; 2. Apoyar una acción otorgando 2 Éxitos adicionales. Tira 1 dado: con 5 o 6 causa involuntariamente un daño irreparable a un objeto, entorno o persona."
+      },
+      {
+        "name": "Guardián de los Cazadores",
+        "descripcion": "Una vez por escena un Cazador puede invocar la protección de Orcus, que sufrirá 1 Herida en su lugar. Tira 1 dado: con un 6, Orcus sufre la Herida pero inflige también 1 Herida al Cazador al aplastarlo accidentalmente."
+      }
+    ]
+  },
+  {
+    "_id": "btPres13Ricitos0",
+    "name": "Ricitos de Oro y sus Osos de Guerra",
+    "img": "systems/broken-tales/assets/npcs/ricitos-de-oro.webp",
+    "categoria": "presenciaOscura",
+    "nivelOposicion": 5,
+    "heridasMax": 3,
+    "cuentoOrigen": "Inspirada en Ricitos de Oro y los tres osos (Oponente) — Libro Básico",
+    "objetivo": "Vivir sin que nadie me diga lo que debo o puedo hacer. Cuidar mi precioso pelo rubio, la única parte de mi cuerpo que no se ha echado a perder.",
+    "biografia": "<p>Huérfana desfigurada tras matar a una osa en defensa propia, adoptó a sus tres cachorros y se convirtió en la mercenaria más temida de los campos de batalla.</p><p><strong>Los Tres Osos:</strong> Descriptor: «Somos los hijos de Ricitos de Oro y luchamos junto a ella con una furia imparable». Objetivo: Defender a nuestra madre a cualquier precio.<br>• <em>Colmillo:</em> 3 Heridas, NO Fácil 3<br>• <em>Negro:</em> 1 Herida, NO Difícil 7<br>• <em>Garra:</em> 2 Heridas, NO Intermedio 5</p>",
+    "descriptores": [
+      {
+        "name": "Mercenaria furiosa y sus osos",
+        "descripcion": "Soy una joven mercenaria que combina sus habilidades de combate con una furia incontrolada. Mis leales osos de guerra son mi familia y nadie puede ponerme un dedo encima."
+      }
+    ],
+    "dones": [
+      {
+        "name": "Osos de guerra",
+        "descripcion": "Siempre viaja con sus tres fieles osos guerreros, inmunes a ser influidos o asustados incluso con magia. Al actuar, puede usar una acción de sus osos para: 1. Infligir 1 Herida adicional con un ataque acertado; 2. Cancelar 1 Herida que sufrirá un oso; 3. Incrementar el Nivel de Oposición de una acción en 1."
+      }
+    ]
+  },
+  {
+    "_id": "btPres14Simbad00",
+    "name": "Simbad, el Viajero de Mil Mares",
+    "img": "systems/broken-tales/assets/npcs/simbad-viajero.webp",
+    "categoria": "presenciaOscura",
+    "nivelOposicion": 5,
+    "heridasMax": 1,
+    "cuentoOrigen": "Inspirado en Simbad de Las mil y una noches (Aliado) — Libro Básico",
+    "objetivo": "Estoy dispuesto a hacer cualquier cosa para volver a experimentar la emoción del descubrimiento.",
+    "biografia": "<p>Marinero legendario que ha visto todas las tierras conocidas y, aburrido del mundo corriente, se puso al servicio de la Orden para explorar los secretos prohibidos de los cuentos rotos.</p><p><strong>Objetivo especial (Sherezade, la Tejedora de Cuentos):</strong> Me enorgullece conocer todas las historias y leyendas. Quiero ridiculizar las historias que cuenta Sherezade, destacando las verdades que solo yo conozco.</p>",
+    "descriptores": [
+      {
+        "name": "Viajero experimentado e inquieto",
+        "descripcion": "Soy un viajero experimentado y he visto todas las tierras conocidas. Me aburro fácilmente si no me interesa lo que estoy haciendo."
+      }
+    ],
+    "dones": [
+      {
+        "name": "Viajero de mil lugares",
+        "descripcion": "Un Cazador puede invocar su ayuda para obtener información o crear un descriptor adicional de un área de conocimiento de Simbad. Antes de ayudar, el Cazador debe entretenerlo y captar su interés con acciones creativas adecuadas a la escena."
+      },
+      {
+        "name": "Sé cómo hacerlo",
+        "descripcion": "Una vez por escena, un Cazador puede pedir un consejo útil a Simbad y obtener 1 Éxito adicional en su prueba, siempre tras haber captado su interés."
+      }
+    ]
+  },
+  {
+    "_id": "btPres15Alfred00",
+    "name": "Alfred Leaves, el Fantasma Locuaz",
+    "img": "systems/broken-tales/assets/npcs/alfred-leaves.webp",
+    "categoria": "presenciaOscura",
+    "nivelOposicion": 3,
+    "heridasMax": 1,
+    "cuentoOrigen": "Inspirado en Pepito Grillo de Pinocho (Neutral) — Libro Básico",
+    "objetivo": "Cuando estoy vivo, descubrir todos los secretos posibles para informar a El Que Conspira en las Sombras. Cuando estoy muerto, deambular como fantasma compartiendo los secretos que conozco.",
+    "biografia": "<p>Antiguo criminal londinense obsesionado con los secretos que se quitó la vida para descubrir qué hay tras la muerte. Se encontró con El Que Conspira en las Sombras y renació en carne y hueso para servirle.</p><p><strong>Objetivo especial (Carlo, el Títere Viviente):</strong> Odio la mentira, porque devalúa un secreto. Ese pequeño títere animado es la máxima representación de la mentira y quiero que deje de hablar.</p>",
+    "descriptores": [
+      {
+        "name": "Usurero de secretos inmortal",
+        "descripcion": "Soy un usurero de secretos y los vendo a un alto precio. Si muero, me convierto en un fantasma hasta que renazco en carne y hueso."
+      }
+    ],
+    "dones": [
+      {
+        "name": "El fantasma que regresa",
+        "descripcion": "Al morir se convierte en fantasma (NO Fácil 3, sin recuerdos de vivo, vaga por el cementerio) y tras una o más escenas vuelve a la vida subiendo su NO un rango (Intermedio 5, luego Difícil 7) y ganando +1 Herida. Tras morir por tercera vez vuelve a su perfil normal olvidando quién lo mató."
+      },
+      {
+        "name": "Comerciante de secretos",
+        "descripcion": "Al entablar conversación obliga a su interlocutor a compartir un secreto o pecado (prueba de defensa para resistir). Siempre conoce un secreto sobre uno o más PNJs del escenario actual."
+      }
+    ]
+  },
+  {
+    "_id": "btPres16Corazon0",
+    "name": "Corazón de Roble, la Dama de los Bosques",
+    "img": "systems/broken-tales/assets/npcs/corazon-de-roble.webp",
+    "categoria": "presenciaOscura",
+    "nivelOposicion": 5,
+    "heridasMax": 1,
+    "cuentoOrigen": "Inspirada en Blodeuwedd (Aliada) — Libro Básico",
+    "objetivo": "Encontrar compañeros dispuestos a mirar más allá de mi apariencia y tratarme con amabilidad. Me atraen los especialmente bellos, pues deseo secretamente un amante.",
+    "biografia": "<p>Mujer retorcida de piel de corteza, piernas de raíces enroscadas y rostro oculto por una tosca máscara de madera. Desprovista de su bosque y su amado dios silvestre, vaga solitaria recompensando la bondad y enloqueciendo a quien ve su rostro desnudo.</p>",
+    "descriptores": [
+      {
+        "name": "Dama solitaria de corteza y raíces",
+        "descripcion": "Soy un ser retorcido y solitario que vaga por los bosques y recompensa con dádivas la compañía y la amabilidad."
+      }
+    ],
+    "dones": [
+      {
+        "name": "Cara putrefacta",
+        "descripcion": "Al quitarse la máscara, quien ve su rostro enloquece temporalmente (recibe un descriptor de locura y sufre 1 Herida). Alternativamente, puede otorgar su horrible rostro a un Cazador para que use este don una vez durante el escenario."
+      },
+      {
+        "name": "Dádiva de flores",
+        "descripcion": "Tras experimentar amor o verdadera amistad, sus ramas florecen generando 3 Contadores de pétalos: cada pétalo puede curar 1 Herida o calmar a alguien con sentimientos negativos para ignorar descriptores y objetivos alterados durante el resto de la escena."
+      }
+    ],
+    "contadores": [
+      {
+        "name": "Contadores de pétalos",
+        "valor": 3,
+        "max": 3,
+        "inicial": 3,
+        "descripcion": "Generados por Dádiva de flores. Cada pétalo cura 1 Herida o calma estados alterados durante la escena."
+      }
+    ]
+  },
+  {
+    "_id": "btPres17Musicos0",
+    "name": "Los Feroces Músicos de Bremen",
+    "img": "systems/broken-tales/assets/npcs/musicos-de-bremen.webp",
+    "categoria": "presenciaOscura",
+    "nivelOposicion": 5,
+    "heridasMax": 4,
+    "cuentoOrigen": "Inspirados en Los músicos de Bremen (Neutral) — Libro Básico",
+    "objetivo": "Alimentar los miedos de los clientes, corrompiendo su mente para que se deleiten con la violencia generada.",
+    "biografia": "<p>Pequeña posada embrujada cerca de Bremen que cobró vida propia absorbiendo el dolor y la violencia de fugitivos y criminales. Manifiesta cuatro aspectos (1 Herida por Músico): la Bruja y su gato negro; el Cazador con cuchillo y sabueso; el Juez con pluma de gallo; y el Monstruo cuyo rebuzno enloquece.</p>",
+    "descriptores": [
+      {
+        "name": "Posada viva de violencia y miedo",
+        "descripcion": "Soy un lugar lleno de violencia y sufrimiento, capaz de despertar los miedos más profundos en las almas de quienes se acercan."
+      }
+    ],
+    "dones": [
+      {
+        "name": "Cacofonía",
+        "descripcion": "Los horribles ruidos emitidos por las entidades de la posada hacen vacilar al alma más robusta: cualquier acción realizada dentro de la posada durante la manifestación de un aspecto sufre 1 Penalizador."
+      },
+      {
+        "name": "Un pasado de sufrimiento",
+        "descripcion": "Infligir 1 Herida a uno de los Músicos exige una prueba de defensa para no sufrir también 1 Herida al revivir una pérdida dolorosa. Al recibir 4 Heridas se aquietan hasta la siguiente escena; solo pueden destruirse arrasando la propia posada."
+      }
+    ]
+  },
+  {
+    "_id": "btPres18LoboRet0",
+    "name": "El Lobo Retornado",
+    "img": "systems/broken-tales/assets/npcs/el-lobo-retornado.webp",
+    "categoria": "presenciaOscura",
+    "nivelOposicion": 5,
+    "heridasMax": 3,
+    "cuentoOrigen": "Inspirado en el Lobo Feroz (Oponente) — Libro Básico",
+    "objetivo": "Vengarme del mundo humano y saciar mi interminable hambre de carne humana y miedo. Odio especialmente a los niños, los ancianos y los cazadores.",
+    "biografia": "<p>Condenado a una docena de muertes distintas al propagarse el relato de su ejecución —ahogado, hervido, partido y rellenado con piedras—, todos esos cuentos sangraron juntos y el Lobo resucitó para cobrar venganza.</p><p><strong>Objetivo especial (Iskra, la Joven Loba):</strong> Albergo un profundo odio por esta alimaña; está unida a mi dolor. Quiero devorarla y dejar que muera lentamente en mi estómago.</p><p><strong>Objetivo especial (Garou, el Viejo Lobo):</strong> Quiero advertir a ese pobre tonto de lo que le espera si sigue del lado de esos malditos humanos.</p>",
+    "descriptores": [
+      {
+        "name": "El cazador resucitado",
+        "descripcion": "Soy el Lobo Retornado: soy feroz, tengo hambre y ahora yo soy el cazador."
+      }
+    ],
+    "dones": [
+      {
+        "name": "Para comerte mejor",
+        "descripcion": "Cuando inflige 1 Herida, puede tragarse a la víctima entera como efecto adicional. En su siguiente acción la víctima solo puede intentar liberarse; si falla la prueba de posición o permanece en el vientre lleno de piedras, sufre 1 Herida adicional."
+      },
+      {
+        "name": "Resucitado aterrador",
+        "descripcion": "Sus horribles mutilaciones paralizan de terror a los PNJs comunes (no se acercan ni luchan contra él). Cuando un Cazador actúa contra el Lobo Retornado, sufre 1 Penalizador en todas las acciones."
+      }
+    ]
+  },
+  {
+    "_id": "btPres19Sastre00",
+    "name": "El Insólito Sastre del Rey",
+    "img": "systems/broken-tales/assets/npcs/sastre-del-rey.webp",
+    "categoria": "presenciaOscura",
+    "nivelOposicion": 3,
+    "heridasMax": 1,
+    "cuentoOrigen": "Inspirado en El traje nuevo del emperador (Neutral) — Libro Básico",
+    "objetivo": "Encontrar a la persona con el corazón más puro del país para hacerle un traje al rey. Me enamoré de la hija menor del rey, pero si no encuentro a nadie más puro, tendré que utilizarla a ella.",
+    "biografia": "<p>Joven sastre capaz de ver las almas que comenzó a mezclar su propia sangre y luego la de inocentes secuestrados en París para teñir trajes capaces de disfrazar las almas más corruptas de la corte.</p>",
+    "descriptores": [
+      {
+        "name": "Sastre anémico de almas",
+        "descripcion": "Soy un joven anémico con el cuerpo cubierto de cicatrices, escoltado y ayudado por mi amigo rico, que me considera su posesión más preciada."
+      }
+    ],
+    "dones": [
+      {
+        "name": "Sastre de almas",
+        "descripcion": "Un traje confeccionado por el Sastre enmascara el alma de quien lo lleva de tal modo que parece admirable y bueno incluso cometiendo atrocidades. Solo los niños e inocentes ven a través de la ilusión; un Cazador debe superar una prueba de defensa contra NO Difícil 7."
+      }
+    ]
+  },
+  {
+    "_id": "btPres20AmigoTr0",
+    "name": "El Amigo Tramposo",
+    "img": "systems/broken-tales/assets/icons/pnj.svg",
+    "categoria": "presenciaOscura",
+    "nivelOposicion": 7,
+    "heridasMax": 1,
+    "cuentoOrigen": "Acompañante del Insólito Sastre del Rey — Libro Básico",
+    "objetivo": "Mantener vivo al sastre, hacerme cada vez más rico y utilizar su favor para pedir la mano de la hija del rey.",
+    "biografia": "<p>El ambicioso «mejor amigo» que descubrió el don del Sastre del Rey y lo empujó al secuestro y al asesinato para encumbrarse en la corte de París.</p>",
+    "descriptores": [
+      {
+        "name": "Manipulador sin escrúpulos",
+        "descripcion": "Soy el «mejor amigo» del joven sastre y, para mantener mi cómoda vida, estoy dispuesto a hacer cualquier cosa. Cuando actúo en mi propio beneficio, nadie puede detenerme."
+      }
+    ],
+    "dones": []
+  },
+  {
+    "_id": "btPres21Madres00",
+    "name": "Las Madres del Destino",
+    "img": "systems/broken-tales/assets/npcs/madres-del-destino.webp",
+    "categoria": "presenciaOscura",
+    "nivelOposicion": 5,
+    "heridasMax": 3,
+    "cuentoOrigen": "Inspiradas en las hadas madrinas de los cuentos (Aliadas) — Libro Básico",
+    "objetivo": "Fingir amistad y amabilidad mientras manipulamos las decisiones de los demás a nuestra voluntad. Aparecer de la nada en momentos de necesidad.",
+    "biografia": "<p>Cloris, Panis y Galis, tres hermanas que tejen y cortan los hilos del destino desde el principio de los tiempos ocultas tras el nombre de hadas madrinas. <em>(3 Heridas: 1 para cada Madre.)</em></p>",
+    "descriptores": [
+      {
+        "name": "Tejedoras del destino",
+        "descripcion": "Somos tres hermanas, nunca mostramos nuestra verdadera identidad, pero retorcemos el destino a nuestro antojo gracias a nuestra poderosa magia."
+      }
+    ],
+    "dones": [
+      {
+        "name": "El camino a seguir",
+        "descripcion": "Una vez por sesión puedes hacer una pregunta directa al Narrador sobre una persona, lugar o secreto, que responderá con detalle. A cambio el Cazador obtiene 1 Contador de pacto por una tarea olvidada que realizó para las Madres, que el Narrador podrá gastar en cualquier escena para revelar sus consecuencias."
+      },
+      {
+        "name": "Como por arte de magia",
+        "costeSoma": 1,
+        "descripcion": "Aceptando incondicionalmente una petición de las Madres y gastando 1 Soma, una vez por sesión el Cazador puede pedirles que modifiquen el entorno circundante añadiendo o quitando cualquier objeto para crear una ventaja."
+      }
+    ]
+  },
+  {
+    "_id": "btPres22Hansen00",
+    "name": "Hansen, conocido como el Porquero",
+    "img": "systems/broken-tales/assets/npcs/hansen-porquero.webp",
+    "categoria": "presenciaOscura",
+    "nivelOposicion": 5,
+    "heridasMax": 3,
+    "cuentoOrigen": "Inspirado en El porquero (Neutral) — The Broken Ones (El Tesoro de la Orden)",
+    "objetivo": "Estudiar minuciosamente cada objeto que custodia el Tesoro de la Orden, así como a todo Cazador que pase por allí.",
+    "biografia": "<p>Noble caído en desgracia y brillante artesano obsesionado con lograr la «creación perfecta». Tras vagar disfrazado de porquero experimentando con artilugios a menudo mortales, fue capturado por la Orden y nombrado administrador del Tesoro de la Orden en la iglesia fortificada de Valea Viilor (Transilvania).</p>",
+    "descriptores": [
+      {
+        "name": "Maestro artesano del Tesoro",
+        "descripcion": "Soy un hábil artesano y conozco cada Tesoro de la Orden hasta el más mínimo detalle. Puedo desmontar cualquier objeto con unos pocos gestos precisos de mi mano."
+      }
+    ],
+    "dones": [
+      {
+        "name": "Maestro artesano",
+        "descripcion": "Con unos minutos de estudio, Hansen comprende el funcionamiento de cualquier objeto relacionado con los Cuentos Rotos. Su profundo conocimiento de la magia también le permite deducir los Descriptores y Dones de quien tiene delante tras poco tiempo. Un Cazador puede intentar una prueba de defensa para ocultar ciertos detalles, pero resulta imposible esconderlo todo ante la mirada vigilante del Porquero."
+      }
+    ]
+  },
+  {
+    "_id": "btPres23Karen000",
+    "name": "Karen el Maniquí, Guardiana del Tesoro",
+    "img": "systems/broken-tales/assets/npcs/karen-maniqui.webp",
+    "categoria": "presenciaOscura",
+    "nivelOposicion": 5,
+    "heridasMax": 3,
+    "cuentoOrigen": "Inspirada en Las zapatillas rojas (Neutral / Oponente) — The Broken Ones (El Tesoro de la Orden)",
+    "objetivo": "Adquirir cualquier objeto que considere especial y maravilloso para mantenerlo a salvo en el Tesoro.",
+    "biografia": "<p>Campesina casada con un rico heredero que recibió unas zapatillas rojas malditas que despertaron una envidia y codicia insaciables. Tras sufrir terribles castigos por sus robos —perdiendo los pies y las manos—, aceptó la oferta de la Orden al pie de la horca para custodiar eternamente las maravillas del Tesoro.</p><p><strong>Objetivo especial (Obsesión por el objeto):</strong> No soporto la idea de que los Cazadores tomen prestados mis preciados objetos del Tesoro. Debo vigilarlos: cuanto antes muera el Cazador, antes podré recuperar mi precioso tesoro. <em>(Este objetivo convierte a Karen de Neutral en Oponente.)</em></p>",
+    "descriptores": [
+      {
+        "name": "Obsesionada con las maravillas",
+        "descripcion": "Estoy obsesionada con los objetos mágicos y con todo aquello que cumpla mis estándares de belleza. Mi cuerpo lleva las cicatrices de todos los castigos que sufrí por mi codicia, pero el único dolor que siento de verdad es la espera de un nuevo tesoro."
+      }
+    ],
+    "dones": [
+      {
+        "name": "El maniquí humano",
+        "descripcion": "Los brazos y piernas de Karen son prótesis de metal y madera que le permiten moverse con total libertad. Durante una escena puede desplazarse por superficies verticales y anclarse a ellas ignorando cualquier penalizador de movimiento, y sus brazos pueden extenderse hasta alcanzar una distancia de tres metros."
+      }
+    ]
+  }
+]

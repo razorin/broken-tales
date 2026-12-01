@@ -1,0 +1,248 @@
+{
+  "TYPES": {
+    "Actor": {
+      "cazador": "Cazador",
+      "aldeano": "Aldeano (El Pueblo)",
+      "pnj": "PNJ / Presencia Oscura"
+    },
+    "Item": {
+      "descriptor": "Descriptor",
+      "don": "Don",
+      "egoOscuro": "Ego Oscuro",
+      "equipo": "Equipo / Objeto",
+      "herida": "Herida",
+      "contador": "Contador"
+    }
+  },
+  "BROKEN_TALES": {
+    "SystemTitle": "Broken Tales",
+    "Sheet": {
+      "Cazador": "Hoja de Cazador",
+      "Aldeano": "Hoja de Aldeano",
+      "Pnj": "Hoja de PNJ / Presencia Oscura",
+      "Item": "Hoja de Elemento",
+      "Jugador": "Jugador",
+      "CazadorPlaceholder": "Nombre del Cazador",
+      "JugadorPlaceholder": "Nombre del jugador",
+      "Tabs": {
+        "Hoja": "Hoja del Cazador",
+        "HojaAldeano": "Hoja del Aldeano",
+        "PuntoLibro": "Punto de libro",
+        "Biografia": "Biografía"
+      }
+    },
+    "Aldeano": {
+      "NombrePlaceholder": "Nombre del Aldeano",
+      "Rol": "Rol",
+      "Edad": "Edad",
+      "WizardBtn": "Crear Aldeano",
+      "WizardHint": "Asistente de creación de Aldeano con las tablas oficiales de El Pueblo (Edad, 21 Roles, Contacto, Rasgos, Vínculo, Posesiones y Dones).",
+      "OrigenTitle": "Identidad y Vínculo",
+      "ContactoCuentos": "Tu contacto con los Cuentos Rotos",
+      "RasgosDistintivos": "Rasgos distintivos",
+      "Vinculo": "Tu Vínculo",
+      "Posesiones": "Posesiones",
+      "DescripcionTitle": "Descripción del Aldeano",
+      "HorrorTitle": "El Horror de los Cuentos Rotos",
+      "HorrorShort": "+1 al NO contra PNJs o Amenazas ligados a los Cuentos Rotos hasta infligirles 1 Herida o superarlos.",
+      "HorrorDesc": "Las capacidades de un Aldeano no son como las de un Cazador: cualquier prueba contra un PNJ o Amenaza claramente vinculado a los Cuentos Rotos aumenta su NO en +1 hasta lograr infligirle 1 Herida o superarlo.",
+      "Muerto": "MUERTO / FUERA DE ESCENARIO",
+      "MuertoHint": "El Aldeano ha sufrido su última Herida. El jugador puede crear inmediatamente un nuevo Aldeano a partir de un Vínculo."
+    },
+    "Resources": {
+      "Soma": "Soma",
+      "SomaHint": "Fuerza interior. Gastar 1 Soma otorga +1 Éxito garantizado o activa ciertos dones.",
+      "PX": "PX",
+      "PXHint": "Puntos de Experiencia obtenidos en Interludios a partir de Descriptores marcados.",
+      "Heridas": "Heridas",
+      "HeridaAdicional": "Herida adicional",
+      "HeridaAdicionalHint": "Activar casilla extra de Herida adicional",
+      "FueraDeJuego": "FUERA DE JUEGO / MUERTO",
+      "FueraDeJuegoHint": "El Cazador ha sufrido su límite de Heridas. El Narrador revela su destino según la situación."
+    },
+    "Sections": {
+      "Descriptores": "Descriptores",
+      "DescriptoresAdicionales": "Descriptores adicionales",
+      "Dones": "Dones",
+      "DonesEscenario": "Dones de escenario",
+      "EgoOscuro": "Ego oscuro",
+      "Equipo": "Equipo",
+      "Heridas": "Heridas",
+      "Contadores": "Contadores",
+      "Notas": "Notas de partida",
+      "HistoriaBreve": "La historia del Cazador",
+      "Biografia": "Trasfondo, vínculos y diario",
+      "PuntoLibroTitle": "Érase una vez...",
+      "PuntoLibroSubtitle": "Descriptores adicionales, dones de escenario y notas del Cazador"
+    },
+    "Descriptor": {
+      "Categoria": "Tipo de descriptor",
+      "Principal": "Principal",
+      "Adicional": "Adicional (Escenario)",
+      "Especial": "Especial (Don / Ego Oscuro)",
+      "Marcado": "Érase una vez... (Desventaja)",
+      "MarcadoHint": "Marca esta casilla cuando metas al Cazador en problemas con la desventaja de este descriptor (+1 PX en el próximo Interludio).",
+      "Especializacion": "Especialización",
+      "EspecializacionHint": "Adquirida por 1 PX en un Interludio: otorga +1 Éxito adicional la primera vez que se utiliza en cada escena.",
+      "EspecializacionUsada": "Usada en esta escena",
+      "Empty": "Sin descriptores. Añade uno o arrástralo aquí."
+    },
+    "Don": {
+      "Categoria": "Tipo de don",
+      "Estandar": "Don del Cazador",
+      "Escenario": "Don de escenario",
+      "Pnj": "Don de PNJ / Amenaza",
+      "CosteSoma": "Coste de Soma",
+      "CosteSomaNota": "Nota de coste",
+      "IncrementoEspecial": "Incremento especial (NO + 2)",
+      "GastarSoma": "Gastar Soma",
+      "Empty": "Sin dones. Añade uno o arrástralo aquí."
+    },
+    "EgoOscuro": {
+      "Activador": "Activador",
+      "Activo": "Activo en escena",
+      "Inactivo": "Latente",
+      "Activar": "Activar Ego Oscuro",
+      "Desactivar": "Finalizar Ego Oscuro",
+      "Autoinfligir": "Autoinfligir 1 Herida y activar",
+      "AutoinfligirHint": "Un jugador puede infligirse voluntariamente 1 Herida para activar instantáneamente su Ego Oscuro.",
+      "Empty": "Sin Ego Oscuro asignado. Añade uno o arrástralo aquí."
+    },
+    "Equipo": {
+      "Categoria": "Categoría",
+      "Equipo": "Equipo",
+      "Objeto": "Objeto",
+      "Reliquia": "Reliquia / Tesoro",
+      "Consumible": "Consumible",
+      "Cantidad": "Cantidad",
+      "Empty": "Sin equipo registrado."
+    },
+    "Herida": {
+      "Tipo": "Ranura",
+      "Normal": "Herida (1–3)",
+      "Adicional": "Herida adicional",
+      "Agravada": "Agravada / Envenenada",
+      "AgravadaHint": "Las heridas agravadas no pueden curarse normalmente en un Interludio sin antídoto o remedio específico.",
+      "Curar": "Curar Herida",
+      "Empty": "Ileso"
+    },
+    "Contador": {
+      "Valor": "Actual",
+      "Max": "Máximo (0 = sin límite)",
+      "Inicial": "Inicial de escenario",
+      "Empty": "Sin contadores activos."
+    },
+    "Pnj": {
+      "Categoria": "Categoría",
+      "Menor": "PNJ menor",
+      "Principal": "PNJ principal",
+      "PresenciaOscura": "Presencia oscura",
+      "Amenaza": "Amenaza",
+      "NivelOposicion": "Nivel de Oposición (NO)",
+      "HeridasMax": "Heridas máximas",
+      "Objetivo": "Objetivo",
+      "CuentoOrigen": "Cuento de origen",
+      "PalabrasClave": "Palabras clave",
+      "PerturbacionPuntal": "Efecto de entorno (Perturbación / Puntal)"
+    },
+    "Actions": {
+      "RealizarPrueba": "Realizar Prueba",
+      "Interludio": "Interludio",
+      "Anadir": "Añadir",
+      "Editar": "Editar",
+      "Eliminar": "Eliminar",
+      "EnviarChat": "Enviar al chat",
+      "Sumar": "Aumentar",
+      "Restar": "Reducir"
+    },
+    "Opposition": {
+      "Facil": "Fácil (3)",
+      "Intermedio": "Intermedio (5)",
+      "Dificil": "Difícil (7)",
+      "Personalizado": "Personalizado"
+    },
+    "TestType": {
+      "Posicion": "Prueba de Posición",
+      "Defensa": "Prueba de Defensa",
+      "PosicionDesc": "Buscas imponerte en la escena (y puedes infligir 1 Herida si tiene sentido). El Narrador describe el resultado.",
+      "DefensaDesc": "Evitas un peligro, trampa o ataque de un PNJ/amenaza. El jugador describe cómo lo sortea; fallar suele implicar 1 Herida."
+    },
+    "Outcomes": {
+      "Fracaso": "Fracaso",
+      "TriunfoCoste": "Triunfo con coste",
+      "Triunfo": "Triunfo",
+      "TriunfoIncremento": "Triunfo con incremento",
+      "Posicion": {
+        "Fracaso": "La acción fracasa. El Narrador hace avanzar la situación con consecuencias adversas para el Cazador.",
+        "TriunfoCoste": "El Cazador consigue lo que quiere, pero con un coste elegido por el Narrador. Si tiene sentido, puede infligir 1 Herida.",
+        "Triunfo": "El Cazador consigue lo que quiere limpiamente. Si tiene sentido, también puede infligir 1 Herida.",
+        "TriunfoIncremento": "Éxito mayor del esperado: obtienes un incremento decidido por el Narrador o activas el incremento especial de un don. Si tiene sentido, puedes infligir 1 Herida."
+      },
+      "Defensa": {
+        "Fracaso": "El Cazador no logra evitar la amenaza y sufre las consecuencias (habitualmente 1 Herida u otro efecto grave).",
+        "TriunfoCoste": "Se evita el problema planteado, pero con una complicación elegida por el Narrador.",
+        "Triunfo": "El problema se resuelve y el peligro se evita sin complicaciones.",
+        "TriunfoIncremento": "El problema se evita perfectamente y además se obtiene un incremento narrativo o de don."
+      }
+    },
+    "RollDialog": {
+      "Title": "Asistente de Prueba — Monad Echo",
+      "TipoPrueba": "Tipo de prueba",
+      "NivelOposicion": "Nivel de Oposición (NO)",
+      "DescriptoresTitle": "¿Qué Descriptor entra en la narración?",
+      "SinDescriptor": "Ningún descriptor relevante (1 Éxito básico)",
+      "ConDescriptor": "Descriptor relevante aplicado (3 Éxitos básicos)",
+      "UsarEspecializacion": "Usar Especialización (+1 Éxito adicional)",
+      "Modificadores": "Modificadores",
+      "ExitosAdicionales": "Éxitos adicionales",
+      "Penalizadores": "Penalizadores",
+      "GastoSoma": "Gasto de Soma",
+      "SomaDisponible": "Disponible",
+      "GastarContador": "Gastar Contador (opcional)",
+      "ObjetivoTitle": "Elige tu apuesta antes de tirar",
+      "ObjetivoHelp": "En Broken Tales no tiras al azar: eliges a qué grado aspiras. Cada dado d6 suma +1 Éxito, pero sacar un 1 en CUALQUIER dado convierte toda la prueba en Fracaso.",
+      "ExitosGarantizados": "Éxitos garantizados",
+      "DadosATirar": "Dados a tirar",
+      "ExitoSeguro": "Éxito automático (0 dados)",
+      "ProbExito": "Éxito",
+      "ProbFracaso": "Fracaso (≥ un 1)",
+      "NoAlcanza": "No llega al NO",
+      "ConfirmarTirada": "Lanzar Prueba",
+      "ConfirmarSinDados": "Resolver sin dados",
+      "Cancelar": "Cancelar"
+    },
+    "Interludio": {
+      "Title": "Declaración de Interludio",
+      "Intro": "Los Cazadores toman aliento entre escenas. Recuerda que el escenario y los PNJ siguen avanzando mientras tanto.",
+      "EraseUnaVezTitle": "1. Érase una vez... (Descriptores marcados → PX)",
+      "SinMarcados": "No hay descriptores marcados en esta escena.",
+      "ConvertirMarcas": "Convertir marcas en +{count} PX y limpiar casillas",
+      "DescansoTitle": "2. Recuperación gratuita del Interludio",
+      "RecuperarSoma": "Recuperar 2 puntos de Soma",
+      "CurarHerida": "Curar 1 Herida",
+      "SinHeridasCurables": "No hay heridas curables",
+      "GastarPXTitle": "3. Gastar PX adicionales (opcional)",
+      "PXDisponibles": "PX disponibles tras marcas",
+      "PXRestantes": "PX restantes",
+      "ExtraSoma": "+2 Soma (1 PX c/u)",
+      "ExtraHerida": "Curar Herida adicional (1 PX)",
+      "ComprarEspec": "Convertir Descriptor en Especialización (1 PX)",
+      "ComprarDonEscenario": "Obtener Don de escenario (1 PX)",
+      "NombreDonEscenario": "Nombre del don de escenario",
+      "DescDonEscenario": "Efecto del don de escenario",
+      "Aplicar": "Completar Interludio",
+      "Cancelar": "Cancelar"
+    },
+    "Notifications": {
+      "SinSoma": "No tienes suficiente Soma disponible.",
+      "SinPX": "No tienes suficientes PX para todas las compras seleccionadas.",
+      "EgoOscuroHint": "Has sufrido 1 Herida. Recuerda que puedes activar tu Ego Oscuro durante esta escena.",
+      "EgoOscuroActivado": "{name} activa su Ego Oscuro: {ego}",
+      "EgoOscuroDesactivado": "{name} apacigua su Ego Oscuro.",
+      "HeridaAutoinfligida": "{name} se autoinflige 1 Herida para despertar su Ego Oscuro.",
+      "FueraDeJuego": "¡{name} ha alcanzado su límite de Heridas y queda fuera de juego!",
+      "ItemEnviado": "Elemento enviado al chat.",
+      "InterludioCompletado": "Interludio completado para {name}."
+    }
+  }
+}

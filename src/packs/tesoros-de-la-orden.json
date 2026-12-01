@@ -1,0 +1,189 @@
+[
+  {
+    "_id": "btTesoro00000001",
+    "name": "Durend, la Hoja Rota",
+    "type": "equipo",
+    "img": "systems/broken-tales/assets/treasures/durend.webp",
+    "system": {
+      "categoria": "reliquia",
+      "cantidad": 1,
+      "descripcion": "<p><em>Inspirado en Orlando Furioso.</em></p><p>Érase una vez un paladín obsesionado con la justicia que pidió a Dios una espada indestructible. Por una extraña burla del destino recibió a Durend, una hoja frágil que se hacía añicos con cada golpe asestado y que cada noche volvía a recomponerse por sí sola, pues ser indestructible no significa no caer nunca, sino volver siempre a levantarse. Incapaz de comprender su esencia, el paladín la arrojó furioso contra el muro de la catedral de Rocamadour, donde permaneció clavada hasta que llegó la Orden.</p><p><strong>Palabras clave:</strong> Espada / Esquirlas / Furia / Bendición / Fe / Metal.</p><p><strong>Don — La Hoja Rota:</strong> Durend tiene siempre un descriptor que determina su estado: <em>Entera</em> o <em>Hecha añicos</em>. Quien empuñe a Durend <em>Entera</em> puede decidir en cualquier momento que pase a <em>Hecha añicos</em>. Al atacar con Durend <em>Hecha añicos</em> (usando lo que queda de la espada o una esquirla) y sorprender al oponente, obtienes <strong>+1 Éxito adicional</strong> en la prueba de posición. Puedes gastar <strong>1 Soma</strong> en cualquier momento para que vuelva a estar <em>Entera</em>. Si obtienes un <strong>Triunfo con incremento</strong> defendiéndote con Durend <em>Entera</em>, puedes quebrarla para infligir <strong>1 Herida</strong> al enemigo con las esquirlas metálicas. Al final de cada escena, Durend vuelve a estar <em>Entera</em>.</p>"
+    }
+  },
+  {
+    "_id": "btTesoro00000002",
+    "name": "Las Habichuelas Prodigiosas",
+    "type": "equipo",
+    "img": "systems/broken-tales/assets/treasures/habichuelas-prodigiosas.webp",
+    "system": {
+      "categoria": "reliquia",
+      "cantidad": 5,
+      "descripcion": "<p><em>Inspirado en Jack y las habichuelas mágicas.</em></p><p>Un muchacho con los ojos llenos de locura entregó estas extrañas semillas a la Orden entre relatos de gigantes devoradores de hombres y tesoros en las nubes, asegurando que se las había dado un anciano y que habían resultado ser una maldición.</p><p><strong>Palabras clave:</strong> Semillas / Plantas / Crecimiento / Vegetación / Flores / Árbol.</p><p><strong>Don — Crecimiento Vegetal:</strong> Recibes <strong>5 Contadores de habichuela</strong> por escenario. Gastando 1 contador y arrojando una semilla a la tierra haces crecer y moldeas la vegetación cercana de dos maneras:</p><ul><li><strong>Controlado (1 Soma):</strong> creas un descriptor útil (como <em>Escalera trepadora</em> o <em>Muro de corteza</em>) y ganas <strong>+1 Éxito adicional</strong> la primera vez que lo aprovechas.</li><li><strong>Salvaje (0 Soma):</strong> tras crear tu descriptor, el Narrador crea un segundo descriptor que representa el problema desatado por el crecimiento descontrolado.</li></ul><p><strong>Efecto especial (Ambrosio el Hechicero / Viejo Merlín):</strong> si Merlín está presente en el escenario, en un uso <em>Salvaje</em> el descriptor del Narrador abre el paso a una escena especial beneficiosa para Merlín; seguir esa senda otorga <strong>2 PX</strong> al portador y a sus compañeros.</p>"
+    }
+  },
+  {
+    "_id": "btTesoro00000003",
+    "name": "Las Vestiduras del Difunto Emperador",
+    "type": "equipo",
+    "img": "systems/broken-tales/assets/treasures/vestiduras-emperador.webp",
+    "system": {
+      "categoria": "reliquia",
+      "cantidad": 1,
+      "descripcion": "<p><em>Inspirado en El traje nuevo del emperador.</em></p><p>En el Tesoro de la Orden se guarda una prenda perturbadora de la que se dice está confeccionada con la piel del sastre, desollado vivo por un noble vanidoso. Siempre hambrienta de carne y sangre, vuelve invisible a quien la viste ante quienes no saben mirar con atención.</p><p><strong>Palabras clave:</strong> Vestido / Cuero / Sangre / Invisible / Capa / Color.</p><p><strong>Don — Manto Invisible:</strong> Quien viste las Vestiduras se vuelve invisible durante toda la escena y obtiene el descriptor adicional <em>Soy invisible al ojo humano y solo los niños ven a través del engaño de mis ropas</em>. Obtiene todas las ventajas narrativas de no ser visto y <strong>+2 Éxitos adicionales</strong> en cada prueba de defensa donde la invisibilidad suponga una ventaja tangible. Activar este poder <strong>inflige 1 Herida</strong> al portador mientras la prenda se alimenta de su carne y su sangre.</p>"
+    }
+  },
+  {
+    "_id": "btTesoro00000004",
+    "name": "El Fruto del Edén",
+    "type": "equipo",
+    "img": "systems/broken-tales/assets/treasures/fruto-del-eden.webp",
+    "system": {
+      "categoria": "reliquia",
+      "cantidad": 1,
+      "descripcion": "<p><em>Inspirado en Blancanieves.</em></p><p>Una jugosa manzana roja imperecedera que se regenera en pocas horas tras ser mordida o devorada por completo. Quienes comen del Fruto del Edén ven mutar su cuerpo o caen en un letargo semejante a la muerte.</p><p><strong>Palabras clave:</strong> Manzana / Rojo / Buen aroma / Sabor / Mutación / Sueño.</p><p><strong>Don — Fruto Mutagénico:</strong> Quien come parte del fruto elige un efecto (o lo elige quien se lo dio a un sujeto desprevenido, que puede intentar una prueba de defensa):</p><ol><li><strong>Mutación:</strong> altera una parte del cuerpo toda la escena y crea un descriptor (ej. <em>Alas membranosas</em> o <em>Branquias</em>), difícil de ocultar pero con <strong>+1 Éxito adicional</strong> en toda acción donde ayude.</li><li><strong>Letargo:</strong> sume el cuerpo en un estado de muerte aparente imposible de distinguir incluso para médicos expertos, manteniendo intactos los cinco sentidos hasta el final de la escena.</li></ol><p>Una vez mordida tarda el resto de la escena en regenerarse; un segundo uso en la misma escena la deja inservible el resto del escenario.</p><p><strong>Efecto especial (Blancasangre / Bloodwhite):</strong> tu metabolismo solo permite el efecto <em>Letargo</em>, pero puedes despertar cuando quieras sin esperar al final de la escena.</p>"
+    }
+  },
+  {
+    "_id": "btTesoro00000005",
+    "name": "El Gólem",
+    "type": "equipo",
+    "img": "systems/broken-tales/assets/treasures/el-golem.webp",
+    "system": {
+      "categoria": "reliquia",
+      "cantidad": 1,
+      "descripcion": "<p><em>Inspirado en la mitología judía.</em></p><p>Entre las blasfemias alumbradas por la alquimia, los gólems son gigantes animados con arcilla y los materiales a mano. La Orden emplea a este coloso incansable como guardián al servicio de sus Cazadores.</p><p><strong>Palabras clave:</strong> Gigante / Fuerza / Sin mente / Resistente / Arcilla / Vínculo.</p><p><strong>Don — El Guardián Inmortal:</strong> Un Gólem obedece lentamente tus órdenes (<strong>NO Intermedio 5 · 3 Heridas</strong> · <em>Descriptor:</em> Soy un gólem poderoso y resistente; solo actúo cuando mi amo me da una orden). Si sufre su 3.ª Herida se desmorona y se regenera en la siguiente escena; solo muere definitivamente si muere su amo. Por cada acción que realice el Gólem en una escena activa, el Cazador sufre <strong>1 Penalizador</strong> en su siguiente acción. Durante una escena puedes usar:</p><ol><li><strong>¡Protégeme!:</strong> el Gólem sufre 1 Herida en tu lugar.</li><li><strong>Vínculo profundo:</strong> proyectas el efecto de tus dones desde el lugar que ocupa el Gólem (de acuerdo con el Narrador).</li><li><strong>¡Ven a mí!:</strong> si no está en escena, llega por el atajo más rápido atravesando muros y obstáculos.</li></ol>"
+    }
+  },
+  {
+    "_id": "btTesoro00000006",
+    "name": "La Alfombra del Viento",
+    "type": "equipo",
+    "img": "systems/broken-tales/assets/treasures/alfombra-del-viento.webp",
+    "system": {
+      "categoria": "reliquia",
+      "cantidad": 1,
+      "descripcion": "<p><em>Inspirado en Las mil y una noches.</em></p><p>Incautada por la Orden tras pasar por muchas manos manchadas de sangre en tierras orientales, los eruditos descubrieron que esta alfombra vuela… pero únicamente mientras no la observe ninguna mirada escéptica.</p><p><strong>Palabras clave:</strong> Viento / Alfombra / Grande / Oriental / Escrituras extrañas / Polvo.</p><p><strong>Don — La Alfombra Voladora:</strong> Puede volar cargando hasta seis personas o grandes pesos a voluntad, pero su poder se disipa al instante si alguien que no cree en la magia (gente corriente; no criaturas mágicas, brujas ni la Iglesia) la observa unos instantes, provocando la caída. Además es mágicamente indestructible: una vez por escena otorga <strong>+2 Éxitos adicionales</strong> en una prueba de defensa a quienes se protejan tras ella (si no la miran escépticos).</p><p><strong>Efecto especial (Babayaga la Niña Bruja):</strong> la Alfombra es creación tuya; una vez por escena puedes gastar <strong>1 Soma</strong> para que su poder no se apague bajo la mirada de humanos incrédulos.</p>"
+    }
+  },
+  {
+    "_id": "btTesoro00000007",
+    "name": "El Abanico del Viento",
+    "type": "equipo",
+    "img": "systems/broken-tales/assets/treasures/abanico-del-viento.webp",
+    "system": {
+      "categoria": "reliquia",
+      "cantidad": 1,
+      "descripcion": "<p><em>Inspirado en Viaje al Oeste.</em></p><p>Un pequeño abanico metálico forjado en los albores del tiempo. Agítalo y el viento responderá obedeciendo la voluntad de su nuevo señor.</p><p><strong>Palabras clave:</strong> Metal / Antiguo / Viento / Aire / Abanico / Equilibrio.</p><p><strong>Don — Dominar el Viento:</strong> Agita el abanico y gasta de <strong>0 a 2 Soma</strong> (según la magnitud decidida por el Narrador) para crear un descriptor relacionado con el viento (como <em>Una fuerte brisa</em> o <em>Una poderosa corriente ascendente</em>). Además, obtienes <strong>+1 Éxito adicional</strong> en cada prueba de defensa en la que el viento pueda ayudarte.</p><p><strong>Efecto especial (Sun Wukong):</strong> la primera vez que liberas su poder en el escenario puedes activar tu <em>Ego Oscuro — Descendiente del Despertar del Vacío y la Vacuidad</em> sin sufrir la Herida requerida.</p>"
+    }
+  },
+  {
+    "_id": "btTesoro00000008",
+    "name": "La Aguja de las Sombras Vivientes",
+    "type": "equipo",
+    "img": "systems/broken-tales/assets/treasures/aguja-sombras-vivientes.webp",
+    "system": {
+      "categoria": "reliquia",
+      "cantidad": 1,
+      "descripcion": "<p><em>Inspirado en Peter Pan y Wendy.</em></p><p>Un artefacto capaz de «descoser» la sombra de un cuerpo para que actúe de forma independiente, aunque solo puede volver a coserse con la misma aguja; pasadas veinticuatro horas de separación, ni el dueño ni la sombra sobreviven.</p><p><strong>Palabras clave:</strong> Sombra / Oscuridad / Luz / Rencor / Imitar / Broma.</p><p><strong>Don — Sombra Traviesa:</strong> Una vez por escena puedes simular que descoses tu propia sombra. La sombra cobra vida llevándose consigo <strong>1 de tus Heridas</strong> y te permite actuar desde tu cuerpo o desde ella. Es sólida, puede ser herida y conserva todos tus dones, descriptores y equipo, pero no puede hablar. Al sufrir su única Herida regresa a ti; de lo contrario deberás simular que vuelves a coserla con la Aguja, aunque disfrutando de su libertad suele resistirse (requiriendo pruebas de posición).</p>"
+    }
+  },
+  {
+    "_id": "btTesoro00000009",
+    "name": "La Varita Mágica",
+    "type": "equipo",
+    "img": "systems/broken-tales/assets/treasures/varita-magica.webp",
+    "system": {
+      "categoria": "reliquia",
+      "cantidad": 1,
+      "descripcion": "<p><em>Inspirado en La Cenicienta.</em></p><p>Un catalizador de energía mística arrebatado a las brujas capturadas por la Orden, capaz de transmutar la materia inerte o despedazar carne viva con puro caos arcano.</p><p><strong>Palabras clave:</strong> Magia / Madera / Deseo / Varita / Fórmula / Luz.</p><p><strong>Don — Transmutación Mágica:</strong> Apunta a un objeto, pronuncia <em>«[Objeto] se convierte en [Nuevo objeto]»</em> y gasta <strong>0 a 2 Soma</strong> (decidido por el Narrador) para transformarlo durante la escena (mantenerlo cuesta 1 Soma por escena adicional). Usada contra un ser vivo no muta, sino que destruye la carne a gran distancia ignorando obstáculos y defensas normales: cuesta <strong>1 Soma</strong> por ataque, otorga <strong>+1 Éxito adicional</strong> y permite gastar un <strong>Incremento</strong> para infligir <strong>1 Herida adicional</strong>.</p><p><strong>Efecto especial (Babayaga, Marina y Morgana):</strong> la Varita rechaza tu aura de bruja; una vez por escenario el Narrador puede provocar una represalia al transmutar (<em>Mutación inversa</em>, <em>Explosión</em> de 1 Herida o <em>Rechazo</em> hasta el siguiente interludio).</p>"
+    }
+  },
+  {
+    "_id": "btTesoro00000010",
+    "name": "La Corona del Advenedizo",
+    "type": "equipo",
+    "img": "systems/broken-tales/assets/treasures/corona-del-advenedizo.webp",
+    "system": {
+      "categoria": "reliquia",
+      "cantidad": 1,
+      "descripcion": "<p><em>Inspirado en el mito artúrico.</em></p><p>Un pequeño cesto de mimbre manchado de sangre, único recuerdo del joven plebeyo con espada de madera que se lo puso como yelmo para derrotar a todos los caballeros de un rey corrupto antes de ser decapitado por su puro valor.</p><p><strong>Palabras clave:</strong> Pureza / Intento / Desafío / Torneo / Valor / Inesperado.</p><p><strong>Don — La Corona del Advenedizo:</strong> Al llevar este cesto como yelmo quedas imbuido de valor y pureza. Al afrontar una amenaza por primera vez ganas <strong>+1 Éxito adicional</strong> tanto en tu primera prueba de posición como en tu primera prueba de defensa. Una vez por escena, si actúas sin un descriptor relevante, comienzas igualmente con <strong>3 Éxitos básicos</strong>. Una vez por escena, cuando fracasas en una prueba de posición, recuperas <strong>1 Soma</strong>.</p>"
+    }
+  },
+  {
+    "_id": "btTesoro00000011",
+    "name": "La Cuerda de Cabello",
+    "type": "equipo",
+    "img": "systems/broken-tales/assets/treasures/cuerda-de-cabello.webp",
+    "system": {
+      "categoria": "reliquia",
+      "cantidad": 1,
+      "descripcion": "<p><em>Inspirado en Rapunzel.</em></p><p>Todo lo que quedó tras la absurda tragedia de la torre, donde una joven engañada estranguló con su propia trenza encantada a su amado antes de arrojarse al vacío sobre la bruja que la custodiaba. El cabello, aún animado por la magia, sigue respondiendo a una voluntad firme.</p><p><strong>Palabras clave:</strong> Cabello / Cuerda / Reptar / Látigo / Estrangular / Animar.</p><p><strong>Don — La Cuerda de Cabello:</strong> Gasta <strong>1 Soma</strong> para animar la trenza en sus 9 metros de longitud durante toda la escena; puede agarrar, arrastrar objetos, atarse a salientes o cumplir tus órdenes en cualquier momento. Una vez por escena puede estorbar a un peligro que te amenace, otorgándote <strong>+2 Éxitos adicionales</strong> en una prueba de defensa.</p>"
+    }
+  },
+  {
+    "_id": "btTesoro00000012",
+    "name": "La Vieja Espada",
+    "type": "equipo",
+    "img": "systems/broken-tales/assets/treasures/vieja-espada.webp",
+    "system": {
+      "categoria": "reliquia",
+      "cantidad": 1,
+      "descripcion": "<p><em>Inspirado en el mito artúrico.</em></p><p>La espada que Merlín fundió con la piedra para distraer a los mortales. Tras un siglo de intentos fallidos cargándose del deseo de miles de hombres, los Cazadores simplemente rompieron la roca alrededor y se la llevaron.</p><p><strong>Palabras clave:</strong> Arma / Empuñadura / Roca / Impacto / Vibración / Poder / Fuerza.</p><p><strong>Don — La Espada del Mito:</strong> Es un bloque de roca con empuñadura de poder inestable. Tira 1d6 cada vez que la uses (una vez por escena puedes gastar <strong>1 Soma</strong> antes de tirar para elegir el efecto):</p><ol><li><strong>Pesada como una roca:</strong> 1 Penalizador.</li><li><strong>La Nada:</strong> simple piedra sin poder.</li><li><strong>Chispa de poder:</strong> +1 Éxito adicional.</li><li><strong>Impacto:</strong> onda expansiva que lanza al objetivo varios metros si infliges 1 Herida.</li><li><strong>Devastación:</strong> +1 Herida adicional si infliges 1 Herida.</li><li><strong>La Verdadera Excálibur:</strong> +1 Herida adicional, corta incluso roca o metal y otorga +1 Éxito adicional en tu siguiente prueba de defensa.</li></ol><p><strong>Efecto especial (Viejo Merlín):</strong> Merlín odia esta arma; nunca te ayudará, pero recibes <strong>+2 Éxitos adicionales</strong> al defenderte de su magia.</p>"
+    }
+  },
+  {
+    "_id": "btTesoro00000013",
+    "name": "Las Tinajas de los Bandidos Muertos",
+    "type": "equipo",
+    "img": "systems/broken-tales/assets/treasures/tinajas-bandidos-muertos.webp",
+    "system": {
+      "categoria": "reliquia",
+      "cantidad": 5,
+      "descripcion": "<p><em>Inspirado en Las mil y una noches.</em></p><p>Fragmentos de las tinajas donde cuarenta bandidos fueron abrasados vivos entre maldiciones. Arrojar un añico al suelo invoca aún hoy a esos espíritus condenados.</p><p><strong>Palabras clave:</strong> Bandidos / No muertos / Roca / Sables / Arena / Turbantes.</p><p><strong>Don — Los Cuarenta Ladrones Inmortales:</strong> Recibes <strong>5 Contadores de tinaja</strong> al inicio del escenario. Al gastar 1 contador y arrojar un fragmento al suelo, tira 1d6 para invocar Bandidos Muertos: <strong>1–2:</strong> 1 Bandido · <strong>3–4:</strong> 2 Bandidos · <strong>5–6:</strong> 3 Bandidos (<strong>NO Fácil 3 · 1 Herida</strong> · <em>Descriptor:</em> Soy el cadáver animado de un bandido y obedezco a quien me invocó). Un bandido puede sacrificarse sufriendo 1 Herida para otorgarte <strong>+1 Éxito adicional</strong>.</p>"
+    }
+  },
+  {
+    "_id": "btTesoro00000014",
+    "name": "Las Máscaras de Carnaval",
+    "type": "equipo",
+    "img": "systems/broken-tales/assets/treasures/mascaras-de-carnaval.webp",
+    "system": {
+      "categoria": "reliquia",
+      "cantidad": 4,
+      "descripcion": "<p><em>Inspirado en la tradición italiana.</em></p><p>Nacidas de la fe popular en los arquetipos grotescos de la comedia, estas cuatro máscaras han cobrado conciencia propia.</p><p><strong>Palabras clave:</strong> Máscara / Voz / Carnaval / Risa / Teatro / Engaño.</p><p><strong>Don — Las Máscaras de Carnaval:</strong> Cada máscara puede usarse <strong>1 vez por escenario</strong> durante una escena y su descriptor adicional puede marcarse para ganar PX:</p><ul><li><strong>Pantaleón:</strong> <em>Soy un mercader experto y codicioso</em>; al observar un lugar o persona identificas lo más valioso (monetario, emocional o espiritual).</li><li><strong>Polichinela:</strong> <em>Soy un bribón escurridizo al que le encanta obrar mal</em>; puedes abandonar cualquier escena sin que nadie lo note hasta que termine.</li><li><strong>Colombina:</strong> <em>Soy una sirvienta hábil que ansía ser halagada</em>; una vez por escena añades <strong>+2 Éxitos adicionales</strong> a la acción de un aliado como acción extra.</li><li><strong>Rugantino:</strong> <em>Nadie puede plantarme cara en duelo y me enfurezco fácilmente</em>; en una pelea o duelo puedes convertir un Triunfo con coste en un <strong>Triunfo con incremento</strong>.</li></ul>"
+    }
+  },
+  {
+    "_id": "btTesoro00000015",
+    "name": "Los Zapatos de Cristal Afilados",
+    "type": "equipo",
+    "img": "systems/broken-tales/assets/treasures/zapatos-de-cristal.webp",
+    "system": {
+      "categoria": "reliquia",
+      "cantidad": 1,
+      "descripcion": "<p><em>Inspirado en La Cenicienta.</em></p><p>Un par de relucientes zapatos de cristal intactos entre las cenizas de la joven codiciosa que traicionó a su benefactora. Cada chasquido de sus tacones nubla las mentes cercanas.</p><p><strong>Palabras clave:</strong> Brillante / Preciso / Chasquido / Reflectante / Aturdido / Atención.</p><p><strong>Don — Tacones de Cristal:</strong> Al entrechocar los tacones generas una resonancia en 12 metros. Una vez por escena creas un descriptor que incluya <em>Centrado</em> o <em>Distraído</em> para manipular a los PNJ cercanos durante toda la escena, reduciendo su <strong>NO en 1</strong>. Una vez por escenario puedes romper los tacones para infligir <strong>1 Herida</strong> a todos los enemigos que oigan el estallido (quedan inutilizables hasta el próximo interludio).</p>"
+    }
+  },
+  {
+    "_id": "btTesoro00000016",
+    "name": "El Espejo de los Mil Deseos",
+    "type": "equipo",
+    "img": "systems/broken-tales/assets/treasures/espejo-mil-deseos.webp",
+    "system": {
+      "categoria": "reliquia",
+      "cantidad": 1,
+      "descripcion": "<p><em>Inspirado en Blancanieves.</em></p><p>Un espejo maldito que muestra el pasado o el futuro de cualquiera… pero nunca su presente, conduciendo a la obsesión y la locura a quienes se contemplan en él.</p><p><strong>Palabras clave:</strong> Reflejo / Borroso / Espejo / Vanidad / Cristal / Oro.</p><p><strong>Don — Espejito, Espejito:</strong> Gasta <strong>1 Soma</strong> para ver unos instantes del pasado cercano o del futuro inminente de alguien a quien hayas conocido (el Narrador tira en secreto 1d6: 1–3 pasado, 4–6 futuro; máx. 1 vez por sujeto y escena). Alternativamente, antes de una tarea concreta, mírate en el espejo gastando <strong>1 Soma</strong> y tira 1d6: con <strong>4+</strong> ves tu futuro inminente y obtienes <strong>+3 Éxitos adicionales</strong> en la primera acción de esa tarea.</p><p><strong>Efecto especial (Blancasangre / Bloodwhite):</strong> reflejarte en el Espejo cuenta siempre como Activador de tu Ego Oscuro.</p>"
+    }
+  },
+  {
+    "_id": "btTesoro00000017",
+    "name": "El Tetsubo del Oni",
+    "type": "equipo",
+    "img": "systems/broken-tales/assets/treasures/tetsubo-del-oni.webp",
+    "system": {
+      "categoria": "reliquia",
+      "cantidad": 1,
+      "descripcion": "<p><em>Inspirado en la mitología japonesa.</em></p><p>Un largo garrote con púas traído de Oriente que despierta la ira más brutal en quien lo empuña; la Orden teme que sea una llave para que los demonios Oni invadan nuestro mundo.</p><p><strong>Palabras clave:</strong> Maza / Poder / Furia / Aplastar / Relámpago / Acero.</p><p><strong>Don — Ira del Oni:</strong> Si logras un <strong>Triunfo con incremento</strong> atacando con el Tetsubo, puedes gastar el Incremento para infligir <strong>1 Herida adicional</strong>. Una vez por escena tras un ataque elige un efecto:</p><ol><li><strong>Aplastar:</strong> destrozas por completo un objeto o parte del entorno.</li><li><strong>Matar:</strong> incluso si el ataque es un Fracaso, el objetivo sufre 1 Herida por la energía desatada.</li><li><strong>Barrido:</strong> golpeas hasta a 3 objetivos al alcance (haciendo una prueba de posición por cada uno).</li></ol><p>Su furia te vuelve temerario: comienzas con <strong>1 Éxito básico menos</strong> en todas tus pruebas de defensa.</p>"
+    }
+  }
+]

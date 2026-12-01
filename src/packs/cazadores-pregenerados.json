@@ -1,0 +1,716 @@
+[
+  {
+    "_id": "btCazador0000001",
+    "name": "Jaime el Espadachín",
+    "img": "systems/broken-tales/assets/portraits/jaime-el-espadachin.webp",
+    "soma": 7,
+    "resumen": "<p>He sido muchas cosas en mi vida: capitán de barco, duelista de gran renombre y amante de las nobles más bellas. Tras años de éxitos y victorias, un misterioso niño me derrotó con engaños. Este despreciable muchacho me condujo a la guarida de una peligrosa bestia y, tras apresarme, me dejó para que me devorara el monstruo. Sobreviví, aunque perdí una mano... Tengo la certeza de que aquel a quien busco no es humano, y me uní a la Orden para dar caza al niño que odio por encima de todo y así vengarme.</p>",
+    "descriptores": [
+      {
+        "name": "Hábil espadachín de alta sociedad",
+        "descripcion": "<p>Soy un hábil espadachín y tengo buenos modales, por lo que la Orden me considera un excelente candidato para moverme entre la alta sociedad. Me encanta deleitarme con la buena comida y la compañía alegre.</p>"
+      },
+      {
+        "name": "Rastreado por la Bestia",
+        "descripcion": "<p>He aprendido a enfrentarme a monstruos y aberraciones sin dejarme intimidar. La Bestia me sigue el rastro porque, habiendo probado mi carne, ya no puede prescindir de ella...</p>"
+      },
+      {
+        "name": "Hombre de mundo infalible",
+        "descripcion": "<p>Soy un hombre de mundo y ya nada puede sorprenderme. Nunca me cuestiono a mí mismo. Al fin y al cabo, soy el mejor en lo que hago.</p>"
+      }
+    ],
+    "dones": [
+      {
+        "name": "Con una espada o una sonrisa",
+        "costeSoma": 0,
+        "costeSomaNota": "1/escena",
+        "descripcion": "<p>Una vez por escena, puedes realizar un movimiento de extrema precisión con tu arma, como quitarle un objeto a alguien o escribir algo en una superficie. La persona que observe tu habilidad quedará impresionada o intimidada, según decida el Narrador. Obtienes 1 Éxito adicional cuando utilizas en tu beneficio la emoción que has despertado.</p>"
+      },
+      {
+        "name": "Tic-tac, ya viene la bestia",
+        "costeSoma": 0,
+        "costeSomaNota": "Al aire libre",
+        "descripcion": "<p>Mientras estás al aire libre, puedes pedirle al Narrador que la Bestia venga en busca de tu carne. <strong>La Bestia</strong> es un PNJ monstruoso con las siguientes características: <strong>NO Difícil 7 – (4 Heridas)</strong>.</p><p><em>Descriptor:</em> soy una bestia grande y poderosa. Arrollo todo lo que encuentro en mi camino para poder atrapar a mi presa.</p><p><em>Don – Locura voraz:</em> la Bestia tiene un ansia enfermiza por tu carne, y desatará su furia sobre cualquiera que se interponga en su camino. Con su titánica fuerza, puede derribar árboles y muros, y lanzar a un hombre por los aires con un solo golpe de sus enormes patas. También es un poco boba y abandonará la escena en cuanto te pierda de vista. Obtienes 2 Éxitos adicionales en cualquier prueba de Defensa contra ella. Si la Bestia sufre la cuarta Herida, se disolverá. No obstante, se regenerará y podrá utilizarse en la siguiente escena.</p>"
+      }
+    ],
+    "egoOscuro": {
+      "name": "Tendré mi recompensa",
+      "activador": "Desafías a un enemigo o dejas claro de algún otro modo quién eres y el nivel de tus habilidades.",
+      "descripcion": "<p>Cuando eliges a un oponente, ya no tiene escapatoria. Una vez por escena, puedes realizar una acción adicional contra el objetivo de tu desafío (incluso si ya habías actuado durante este intercambio) para anticiparte a su movimiento y detener su acción con la tuya. Si un oponente te inflige una Herida, disfrutas del sabor del desafío y obtienes 1 Éxito adicional en las pruebas que realices contra ese oponente durante el resto de la escena.</p>"
+    },
+    "equipo": [
+      "Una excelente espada de duelo",
+      "Una pistola de pólvora negra",
+      "Un garfio finamente elaborado",
+      "Una capa de color rojo púrpura",
+      "Botas de viaje",
+      "Unos preciosos prismáticos",
+      "Anillos valiosos"
+    ],
+    "contadores": []
+  },
+  {
+    "_id": "btCazador0000002",
+    "name": "Garou el Viejo Lobo",
+    "img": "systems/broken-tales/assets/portraits/garou-el-viejo-lobo.webp",
+    "soma": 6,
+    "resumen": "<p>Soy un lobo de montaña, mucho más astuto que los estúpidos aldeanos que tiemblan solo con verme. He vivido orgulloso a la cabeza de mi manada, liderando mil incursiones y comiendo suculentos y tiernos bocados de carne humana. Pero no soy tan viejo como para no poder enfrentarme a los que más me odian, aunque me den caza y me vilipendien. Ahora que formo parte de la Orden, uso mi fuerza para defender a los débiles cazadores que son mis compañeros, sabiendo que con un solo mordisco podría acabar con sus insignificantes vidas.</p>",
+    "descriptores": [
+      {
+        "name": "Sentidos infalibles",
+        "descripcion": "<p>Mis sentidos son infalibles. Nada puede escapar a mi olfato y por eso la Orden me utiliza como guardián. Odio los olores y los ruidos fuertes porque son como hierros candentes para mis agudos sentidos.</p>"
+      },
+      {
+        "name": "Depredador disfrazado de cordero",
+        "descripcion": "<p>Un verdadero depredador sabe mostrarse como el más indefenso de los corderos. Yo sé cómo disfrazarme. Mi confianza es ilimitada y a menudo tiendo a subestimar el peligro, dispuesto a arriesgarme a todo por un sabroso bocado.</p>"
+      },
+      {
+        "name": "Orgulloso espíritu de lobo",
+        "descripcion": "<p>Soy más feroz y poderoso que cualquier humano y mis colmillos pueden atravesar incluso el metal. Mi orgulloso espíritu de lobo lo es todo para mí.</p>"
+      }
+    ],
+    "dones": [
+      {
+        "name": "Encontrarlos para siempre",
+        "costeSoma": 1,
+        "costeSomaNota": "1 Soma",
+        "descripcion": "<p>Cuando percibes el olor de alguien, nunca lo olvidas. Durante una escena, puedes gastar 1 Soma para memorizar el olor de una persona con la que estés interactuando. La reconocerás siempre y te será fácil seguir su rastro incluso después de algún tiempo. Si te concentras, puedes oír un ruido incluso a grandes distancias. Cuando alguien se te acerque, el Narrador te avisará mucho antes de que cualquiera en la escena se dé cuenta.</p>"
+      },
+      {
+        "name": "Lobo entre los corderos",
+        "costeSoma": 1,
+        "costeSomaNota": "1 Soma",
+        "descripcion": "<p>Puedes gastar 1 Soma para adoptar la forma de un humano común. Crea un descriptor que te represente y que incluya al menos una de estas palabras: <em>Viejo, Indefenso, Débil</em>. En tu forma humana puedes hablar y actuar sin problemas, pero, en cuanto utilices tu Ego Oscuro, perderás inmediatamente el efecto de Lobo entre los corderos. Obtienes 1 Éxito adicional cuando utilizas el descriptor que has creado para engañar a alguien y pillarle desprevenido.</p>"
+      }
+    ],
+    "egoOscuro": {
+      "name": "El gran lobo feroz",
+      "activador": "Adoptas la forma de un lobo o te revelas como lo que realmente eres, asustando a los humanos débiles.",
+      "descripcion": "<p>Llevas toda una vida en las grandes montañas y tu destreza solo es comparable a tu valentía. Cuando desates tu furia, crea un descriptor para ella que incluya al menos una de estas palabras: <em>Fuerte, Feroz, Imparable</em>. Puedes emplear la fuerza de tres hombres, roer la piedra con la misma facilidad que la carne o derribar cualquier barrera. Cuando actúas usando este descriptor especial para pruebas de posición, obtienes 1 Éxito adicional. Una vez por escena, puedes desatar tu furia y obtener 3 Éxitos adicionales en lugar de 1.</p>"
+    },
+    "equipo": [
+      "Un collar de piedras y madera que llevo en una pata, recuerdo del único humano al que no considero comida",
+      "Baratijas, llaves y otros desperdicios que a veces vomito de mi gran estómago"
+    ],
+    "contadores": []
+  },
+  {
+    "_id": "btCazador0000003",
+    "name": "El Asombroso Flautista sin Nombre",
+    "img": "systems/broken-tales/assets/portraits/flautista-sin-nombre.webp",
+    "soma": 5,
+    "resumen": "<p>Siempre he hecho de mi arte mi razón de vivir. Puedo tocar con tanta destreza que es como si fuera magia. He aprendido a utilizar el poder de la música para llegar al alma de los seres humanos y de los animales. Por desgracia, he perdido la cuenta de las veces que he realizado actos deshonrosos mientras perseguía la melodía perfecta. Tras haber sido culpable de varios crímenes y haberme vengado de quienes se burlaban de mi sincero amor por la música, esperé serenamente mi ejecución. La Orden me liberó a cambio de la promesa de servirles y poner mis habilidades al servicio de la lucha contra la Oscuridad. Fue en los momentos más oscuros cuando vislumbré la melodía perfecta, así que quizá, como Cazador, pueda encontrarla y hacerla mía.</p>",
+    "descriptores": [
+      {
+        "name": "Melodía del corazón",
+        "descripcion": "<p>Con mi flauta puedo tocar cualquier melodía y llegar al corazón de los seres vivos. El arte necesita tiempo para expresarse.</p>"
+      },
+      {
+        "name": "Acróbata y músico incomparable",
+        "descripcion": "<p>Soy acróbata y músico. Mi talento es incomparable y la Orden me ha elegido por mi capacidad para captar la atención de la gente y estimular sus emociones. Cuando me invade la inspiración artística, me alejo totalmente de la realidad.</p>"
+      },
+      {
+        "name": "Artista viajero hambriento de mitos",
+        "descripcion": "<p>Como artista he viajado a muchos lugares y conozco infinidad de mitos y leyendas. Tengo hambre de conocimiento y me fascina todo lo que ignoro.</p>"
+      }
+    ],
+    "dones": [
+      {
+        "name": "Música del alma",
+        "costeSoma": 1,
+        "costeSomaNota": "1 Soma",
+        "descripcion": "<p>Cuando tocas la flauta, puedes gastar 1 Soma para interpretar una melodía especial. Elige entre:</p><ol><li><strong>Transmitir una emoción:</strong> crea un descriptor que represente el estado emocional que quieres transmitir. Todos los presentes recibirán ese descriptor para la escena actual. Puede que tengas que hacer una prueba de Posición para afectar a los oponentes.</li><li><strong>Encantar animales:</strong> puedes dar órdenes sencillas a los animales que escuchen tu melodía. Si muestran una actitud agresiva, tienes que superar una prueba de posición para que tu melodía surta efecto. Mientras estés tocando, puedes pedir a los animales que realicen acciones sencillas como moverse o seguir una orden básica.</li></ol>"
+      },
+      {
+        "name": "Acróbata experto",
+        "costeSoma": 1,
+        "costeSomaNota": "1 Soma",
+        "descripcion": "<p>Cuando cantas, bailas o te mueves con gracia, siempre das un gran espectáculo. Como acción adicional, puedes gastar 1 Soma y decidir uno de los siguientes efectos:</p><ol><li>Puedes dar un salto increíble, de varios metros de altura, sin que nadie pueda detenerte.</li><li>Puedes apoderarte de un objeto, aunque lo lleve un enemigo.</li><li>Puedes realizar una acción menor con una acrobacia, como abrir una puerta o accionar una palanca, y luego volver exactamente al punto de partida.</li></ol>"
+      }
+    ],
+    "egoOscuro": {
+      "name": "El poder de la música",
+      "activador": "Demostrar tu arte en toda su extensión, con un espectáculo que no se puede pasar por alto.",
+      "descripcion": "<p>Una vez por escena, puedes emitir un sonido que percibe quien tú quieras, incluso a gran distancia. Todo el que lo oye sufre 1 Herida, los objetos frágiles se rompen y los animales asustados huyen. Alternativamente, puedes tocar una suave melodía y el propio viento te obedecerá, llevando tu mensaje a quien tú quieras, esté donde esté. Al usar El poder de la música, también puedes activar un efecto de Música del alma en uno o más objetivos de tu elección.</p>"
+    },
+    "equipo": [
+      "Una preciosa flauta de la mejor factura",
+      "Una máscara de teatro",
+      "Una capa de muchos colores",
+      "Tizas y polvos multicolores",
+      "Una vieja ocarina, el primer instrumento que toqué",
+      "Hamelín, mi fiel ratón amaestrado"
+    ],
+    "contadores": []
+  },
+  {
+    "_id": "btCazador0000004",
+    "name": "Babayaga la Niña Bruja",
+    "img": "systems/broken-tales/assets/portraits/babayaga-la-nina-bruja.webp",
+    "soma": 5,
+    "resumen": "<p>Soy una niña bruja, y mi poder solo es equiparable a mi ambición. No tuve infancia, pues nací ya consciente de mis capacidades. A la mayoría les parezco cínica y cruel. Eso es porque no comprenden que son peones, piezas insignificantes en los sangrientos juegos que juegan brujas y brujos. La Orden no me desprecia por mi edad, por eso me ha dado el liderazgo que merezco.</p>",
+    "descriptores": [
+      {
+        "name": "Hechicera ambiciosa",
+        "descripcion": "<p>Soy una hechicera y mis poderes mágicos me permiten hacer lo que quiera. Necesito el tiempo adecuado para lanzar mis hechizos.</p>"
+      },
+      {
+        "name": "Líder manipuladora",
+        "descripcion": "<p>Soy muy hábil analizando a la gente, por eso la Orden me ha elegido como líder de los Cazadores. Me encanta manipular a la gente y a menudo lo hago solo para divertirme.</p>"
+      },
+      {
+        "name": "Aspecto infantil y bolsa de bruja",
+        "descripcion": "<p>Como cualquier hechicera respetable, llevo mi fiel bolsa llena de hierbas, venenos y todo tipo de herramientas mágicas. Mi aspecto infantil suele ser útil, pero a veces hace que los demás me subestimen. Odio eso.</p>"
+      }
+    ],
+    "dones": [
+      {
+        "name": "Magia",
+        "costeSoma": 0,
+        "costeSomaNota": "0–2 Soma",
+        "descripcion": "<p>Cuando quieras conseguir algo, puedes utilizar la brujería. Elige lo que quieres con una frase como: <em>quiero volar con esa vieja escoba</em>, o <em>quiero parecer un demonio ante esos necios</em>. Tu hechizo debe centrarse en un objeto que tengas, como una escoba para volar o una máscara que puedas usar para parecer un demonio. Paga un coste de 0 a 2 de Soma, decidido por el Narrador, para activar el hechizo durante una escena. Recuerda que no puedes pedir la muerte fulminante de alguien, pero sí infligir Heridas con tus acciones a través de la magia.</p>"
+      },
+      {
+        "name": "Escucha mis palabras",
+        "costeSoma": 0,
+        "costeSomaNota": "1/escena",
+        "descripcion": "<p>Una vez por escena, cuando hables con alguien, puedes hacer una pregunta al Narrador sobre esa persona. La pregunta debe referirse a su comportamiento, como sus vicios o sus deseos. Obtienes 1 Éxito adicional en cualquier acción en la que explotes lo que has descubierto.</p>"
+      }
+    ],
+    "egoOscuro": {
+      "name": "La bruja malvada",
+      "activador": "Asustar a la gente corriente o imponer castigos a través de tu magia.",
+      "descripcion": "<p>Obtienes 1 Éxito adicional en cualquier prueba cuando utilices uno de tus hechizos, ya sea a través del don Magia o introduciéndolo en tu narración a través de los descriptores. Además, puedes desatar tu aura maligna para obtener uno o más de los siguientes efectos:</p><ol><li>Los animales y la gente corriente se sienten atormentados por tu presencia y huirán despavoridos.</li><li>Obtienes 1 Éxito adicional si utilizas tu magia para castigar a alguien por romper una promesa o un acuerdo alcanzado anteriormente.</li><li>En el área que te rodea, puedes convocar la luz del día o la oscuridad.</li></ol>"
+    },
+    "equipo": [
+      "Una vieja y gastada capa negra",
+      "Una bolsa de ingredientes mágicos",
+      "Una pequeña daga curva",
+      "Una muñeca de trapo",
+      "El anillo de la Orden",
+      "Una rama de saúco de la suerte",
+      "Las llaves de una extraña cabaña en un árbol, que siempre está en mis cercanías"
+    ],
+    "contadores": []
+  },
+  {
+    "_id": "btCazador0000005",
+    "name": "Regina la Ladrona de Corazones",
+    "img": "systems/broken-tales/assets/portraits/regina-la-ladrona-de-corazones.webp",
+    "soma": 6,
+    "resumen": "<p>Nací para ser líder y siempre me he rodeado de fieles seguidores dispuestos a satisfacer todos mis caprichos. Al carecer del beneficio de la nobleza de nacimiento, el poder que ostentaba lo arrebataba de las manos de quienes menos merecían ejercerlo, sin importar el coste. Goberné ejércitos de matones y rompí los corazones de hombres y mujeres. Tras cada conquista, partía en busca de un desafío mayor. Como todavía hay mucho ahí fuera que debería ser mío por derecho, siempre quiero más. La Orden me ha dado un nuevo propósito, una nueva perspectiva y nuevas criaturas a las que esclavizar.</p>",
+    "descriptores": [
+      {
+        "name": "Determinación implacable",
+        "descripcion": "<p>Estoy decidida a conseguir lo que quiero, y nada se interpondrá en mi camino. Mataré, humillaré o conquistaré a cualquiera o cualquier cosa que se interponga entre mi objetivo y yo. Como puedes imaginar, ¡odio sinceramente que me digan que no!</p>"
+      },
+      {
+        "name": "Imperio de contactos y seguidores",
+        "descripcion": "<p>Gracias a mis contactos y a mi carisma, siempre tengo un as en la manga: seguidores dispuestos a ayudarme y aliados que me deben favores. Mantener un imperio de conexiones beneficiosas requiere compromiso y recursos.</p>"
+      },
+      {
+        "name": "Encanto imposible de ignorar",
+        "descripcion": "<p>Tengo un encanto envidiable y me encanta arreglarme para encajar en el papel que he elegido. Incluso cuando intento contenerme, nunca paso desapercibida.</p>"
+      }
+    ],
+    "dones": [
+      {
+        "name": "¡Lo quiero!",
+        "costeSoma": 0,
+        "costeSomaNota": "1/sesión",
+        "descripcion": "<p>Cuando actúas con una intención clara y directa para lograr un objetivo, obtienes 1 Éxito adicional en todas las pruebas de posición. Una vez por sesión, puedes convertir un fracaso en un triunfo con un incremento. Describe cómo haces rechinar los dientes y luchas para conseguir lo que quieres.</p>"
+      },
+      {
+        "name": "La Reina",
+        "costeSoma": 0,
+        "costeSomaNota": "Por escena",
+        "descripcion": "<p>Durante una escena siempre tienes un par de sirvientes de confianza contigo, listos para ejecutar tus órdenes. Crea un descriptor para cada uno, representando la habilidad por la que los tienes a tu servicio. Harán todo lo posible para satisfacer tus deseos. Decide cómo pagarles. El Narrador, cuando y si lo considera necesario, te pedirá que honres sus servicios para no perder el uso de este don durante el resto de la escena. Puedes realizar varias pruebas con este descriptor para obtener PX.</p>"
+      }
+    ],
+    "egoOscuro": {
+      "name": "¡Como yo lo mando!",
+      "activador": "Tomar el control de una situación e imponer tus decisiones llamando la atención de forma espectacular.",
+      "descripcion": "<p>Sabes que tu camino es el único correcto para hacer las cosas. Durante la escena, como acción adicional, puedes elegir a otro personaje al que le darás una orden. En el caso de un aliado, si hace exactamente lo que le dices, recibirá 1 Éxito adicional para su acción o aumentará su Nivel de Oposición en 1. Si das una orden imperativa para atrapar a un enemigo, bajará su Nivel de Oposición en 1 o, si ya lo has visto en acción, puedes impedir que use uno de sus dones. Una vez por escena, puedes gritar, atrayendo la atención de todos hacia ti. Durante unos instantes, harán una pausa para escuchar lo que tienes que decir.</p>"
+    },
+    "equipo": [
+      "Un largo látigo de cuero con tachuelas y pinchos metálicos",
+      "Un hermoso abanico tras el que ocultar el rostro",
+      "Vestidos para toda ocasión",
+      "Una larga capa de color burdeos",
+      "Oro y joyas, regalos de mis innumerables pretendientes",
+      "Un afilado estilete que utilizo como horquilla"
+    ],
+    "contadores": []
+  },
+  {
+    "_id": "btCazador0000006",
+    "name": "Babai el Juez",
+    "img": "systems/broken-tales/assets/portraits/babai-el-juez.webp",
+    "soma": 6,
+    "resumen": "<p>Tras años de honorable servicio como inquisidor de estado de la República de Venecia, mi cuerpo y mi espíritu han sufrido una rara mutación y ahora el miedo me es desconocido. La gente siempre me ha llamado el hombre del saco, temiendo la justicia que representaba. Quizá mi propia carencia de miedo me hacía aún más aterrador a los ojos de los mortales. La Orden me ha encomendado una nueva misión porque, incluso en la lucha contra la oscuridad, alguien tiene que estar preparado para juzgar lo que está bien y lo que está mal.</p>",
+    "descriptores": [
+      {
+        "name": "Juez frío y metódico",
+        "descripcion": "<p>Se me da bien comprender, evaluar y captar todos los detalles ocultos, razón por la que la Orden me quería como juez. Soy frío, metódico y no soporto que los planes cambien bruscamente.</p>"
+      },
+      {
+        "name": "Cuerpo de pura sombra",
+        "descripcion": "<p>Mi cuerpo está hecho de pura sombra y puedo volverme intangible durante breves instantes. Odio la luz del sol y no puedo concentrarme bien cuando no estoy rodeado de una sombra reconfortante.</p>"
+      },
+      {
+        "name": "Presencia aterradora",
+        "descripcion": "<p>Mi presencia intimida a la gente, rozando el miedo que habita en lo más profundo de su corazón. La presencia de los niños y su inocente forma de ver el mundo me inquieta.</p>"
+      }
+    ],
+    "dones": [
+      {
+        "name": "La mirada del juez",
+        "costeSoma": 0,
+        "costeSomaNota": "1/escena",
+        "descripcion": "<p>Una vez por escena, cuando te encuentres con un grupo de PNJ entenderás inmediatamente quién es el más y el menos capaz de ellos. Además, el Narrador también te revelará si existen relaciones de amor, odio o fidelidad entre dos PNJ de tu elección. Obtienes 1 Éxito adicional cuando utilices la información que has descubierto para intimidar o interrogar a alguien.</p>"
+      },
+      {
+        "name": "Como una sombra",
+        "costeSoma": 1,
+        "costeSomaNota": "1 Soma",
+        "descripcion": "<p>Puedes gastar 1 Soma para manipular las sombras a tu favor, elige entre:</p><ol><li>Te apropias de un objeto pequeño, aunque lo sostenga alguien, siempre que puedas verlo.</li><li>Haces que se caiga un objeto cercano.</li><li>Estiras una sombra y manipulas su forma para darle un aspecto diferente.</li></ol><p>Además, siempre obtienes 1 Éxito adicional en cualquier prueba de defensa que hagas mientras estés en una zona de sombra. Si obtienes un triunfo, como efecto adicional puedes moverte de una sombra a otra sin que nadie pueda impedírtelo.</p>"
+      }
+    ],
+    "egoOscuro": {
+      "name": "¡Si no paras, llamaré al hombre del saco!",
+      "activador": "Entra o sal de una sombra manifestando tu verdadera naturaleza y asustando a alguien.",
+      "descripcion": "<p>Eres como una sombra serpenteante capaz de desplazarse a cualquier sitio. Durante una escena, puedes llegar a un lugar cubriendo cualquier distancia y superando cualquier obstáculo si uno de tus aliados o un PNJ te llama por tu nombre. Cuando manifiestes tu verdadera naturaleza, todos los que lo presencien se asustarán y no actuarán contra ti a menos que los amenaces primero. El Narrador puede pedirte una prueba de posición para asustar a personajes especialmente poderosos. Obtienes 1 Éxito adicional en todas las pruebas de defensa que hagas contra las acciones de alguien que esté asustado.</p>"
+    },
+    "equipo": [
+      "Un precioso y elegante vestido negro",
+      "Una capa y un sombrero de copa",
+      "Un robusto bastón con una hoja oculta",
+      "Un monóculo",
+      "Una Larva (máscara típica del carnaval de Venecia) exquisitamente elaborada",
+      "Un preciso reloj de bolsillo"
+    ],
+    "contadores": []
+  },
+  {
+    "_id": "btCazador0000007",
+    "name": "La Dama de los Bosques",
+    "img": "systems/broken-tales/assets/portraits/la-dama-de-los-bosques.webp",
+    "soma": 6,
+    "resumen": "<p>He perdido la memoria. Lo primero que recuerdo es a la Orden encontrándome, vagando por el bosque desnuda y cubierta de sangre. Tengo una fuerza extraordinaria y un instinto salvaje, tanto que cualquier sociedad civilizada debería encadenarme como a un monstruo. Sé que en mi pasado hay un pecado tan grande, que mi memoria no podría soportar su peso. Pero quiero recordar y quizá sirviendo a la Orden pueda hacerlo. Tengo una debilidad natural por los niños y no soporto ver cómo les hacen daño. La Orden me utiliza como arma en los asuntos más graves, cuando es necesario actuar con decisión y demostrar que un Cazador es una fuerza a tener en cuenta.</p>",
+    "descriptores": [
+      {
+        "name": "Fuerza descomunal",
+        "descripcion": "<p>Soy increíblemente fuerte. A pesar de mi aspecto menudo, soy más dura que el más robusto de los hombres. Me cuesta controlar mi fuerza y a menudo acabo destrozando cosas sin querer.</p>"
+      },
+      {
+        "name": "Herencia del bosque",
+        "descripcion": "<p>A veces manifiesto extrañas aptitudes, herencia de un pasado que ya no recuerdo. Pero, cuando lo necesito, el mundo que me rodea se amolda para protegerme y cobijarme. Odio salir a la luz y ser el centro de atención.</p>"
+      },
+      {
+        "name": "Apetito por la carne humana",
+        "descripcion": "<p>Me encanta la carne humana y puedo hacerme una idea de las personas solo con mirarlas. Me atraen sin remedio quienes tienen un rasgo físico particular que estimula mi apetito, como buen olor o piel aterciopelada.</p>"
+      }
+    ],
+    "dones": [
+      {
+        "name": "La Dama de los Bosques",
+        "costeSoma": 0,
+        "costeSomaNota": "Pasivo",
+        "descripcion": "<p>Obtienes 1 Éxito adicional a cualquier prueba de posición que requiera que recurras a tu fuerza. Si eliminas a un ser vivo causándole una Herida, puedes hacerlo de una forma extremadamente perturbadora. Cualquiera que lo presencie, a discreción del Narrador, bajará su Nivel de Oposición en 1 para la siguiente acción.</p>"
+      },
+      {
+        "name": "Hogar dulce hogar",
+        "costeSoma": 1,
+        "costeSomaNota": "1 Soma",
+        "descripcion": "<p>Puedes gastar 1 Soma para recurrir a los extraños poderes de la bruja que una vez fuiste. Cuando lo hagas, elige uno de los siguientes efectos:</p><ol><li>Crea un refugio para una persona, perfectamente camuflado en el entorno. Es muy difícil descubrir este refugio, aunque los PNJ se acerquen. A discreción del Narrador, puede efectuarse una prueba de Defensa para ver si lo descubren.</li><li>Cambias una planta de forma. Puedes, por ejemplo, crear una escalera con las ramas de un árbol o tejer ramas para que actúen como escudo.</li><li>Conviertes algo repugnante o podrido en comestible, dándole un aspecto dulce y tentador. Cualquiera que consuma tu dulce golosina recupera 1 Herida.</li></ol>"
+      }
+    ],
+    "egoOscuro": {
+      "name": "Carne blanda y suculenta",
+      "activador": "Manifiestas descaradamente tu deseo de devorar carne humana, sin que te importen las consecuencias.",
+      "descripcion": "<p>La verdad es que ansías la carne humana, especialmente cruda y tomada de gente maligna. Cuando infliges una Herida mediante una acción violenta a alguien que consideras maligno, y si consigues un triunfo con un Incremento, puedes infligir 1 Herida adicional. Una vez por escena, cuando consumes carne humana, recuperas 1 Herida y el Narrador revelará algunos recuerdos de la víctima, dándote información contextualizada sobre lo que estás buscando.</p>"
+    },
+    "equipo": [
+      "Una muñeca y un soldadito de madera, los únicos objetos que llevaba conmigo cuando me encontraron",
+      "Un vestido de viaje gris y gastado, en el que se ven manchas de sangre",
+      "Un afilado cuchillo de carnicero",
+      "Una cinta para el pelo, regalo de un Cazador de la Orden",
+      "Un libro de cocina con recetas de pasteles y dulces"
+    ],
+    "contadores": []
+  },
+  {
+    "_id": "btCazador0000008",
+    "name": "El Inmortal",
+    "img": "systems/broken-tales/assets/portraits/el-inmortal.webp",
+    "soma": 7,
+    "resumen": "<p>Soy un hechicero que ha encontrado la clave de la inmortalidad. La larga vida no ha hecho más que despertar mi apetito de poder y, en su búsqueda, me he manchado con todos los pecados. El secreto que se oculta tras mi interminable existencia es que he escondido mi alma, separándola de mi cuerpo. Por desgracia, la Orden encontró su escondite y ahora está retenida fuera de mi alcance en una iglesia fortificada, sin dejarme otra opción que someterme a sus órdenes. Culpable de mil y un crímenes, la Orden exige que compense cada uno con mil y un actos de virtud. Según esos necios predicadores, me están guiando por el camino de la redención. En realidad, la Orden me trata como a un sirviente, dándome solo las tareas más ingratas, sabiendo que no puedo ser sometido por la muerte. Permanezco humilde y en silencio, esperando el día en que descubra dónde han escondido mi alma. Entonces desataré mi venganza y aniquilaré a todo el Papado...</p>",
+    "descriptores": [
+      {
+        "name": "Sabiduría de siglos",
+        "descripcion": "<p>Poseo conocimientos y sabiduría extraídos de siglos de existencia, que puedo evocar cuando es necesario. A menudo me pierdo en los recuerdos de mis glorias pasadas, olvidándome del mundo que me rodea.</p>"
+      },
+      {
+        "name": "Sirviente de la Orden",
+        "descripcion": "<p>La Orden utiliza mis poderes para sus propios fines y, como resultado, he tenido que volverme hábil para comprender y apoyar las necesidades de mis aliados. Aunque odio admitirlo, con el tiempo he empezado a sentir cierto placer al hacer buenas obras.</p>"
+      },
+      {
+        "name": "Cuerpo sin dolor ni fatiga",
+        "descripcion": "<p>Mi cuerpo no es más que una herramienta que puedo manipular a voluntad, mucho más allá de los límites humanos ordinarios. A pesar de mi aspecto viejo y demacrado, no siento ni fatiga ni dolor. Como los asuntos de la carne ya no me preocupan, valoro las cosas bellas y las obras de arte por encima de cualquier otra cosa.</p>"
+      }
+    ],
+    "dones": [
+      {
+        "name": "Recuerdos de una vida infinita",
+        "costeSoma": 0,
+        "costeSomaNota": "1/escena",
+        "descripcion": "<p>Has estado vivo durante un tiempo indefinido y lo sabes casi todo. Una vez por escena, puedes pedir información sobre el pasado o sobre un tema o lugar concreto, que solo está disponible para ti debido a tu larga historia. El Narrador te proporcionará detalles relevantes y útiles que pueden estar a tu alcance debido a tus experiencias. Una vez por escena, puedes cambiar el descriptor asociado a este don (pero no la desventaja) por otro que represente una habilidad que hayas conjurado en tu mente inmortal. Este nuevo descriptor es tuyo hasta el final de la escena y obtienes 1 Éxito adicional la primera vez que lo uses para una prueba.</p>"
+      },
+      {
+        "name": "El sirviente",
+        "costeSoma": 0,
+        "costeSomaNota": "1/escena",
+        "descripcion": "<p>Una vez por escena, como acción adicional, puedes conceder 1 Éxito adicional a la acción de un aliado si puedes apoyarlo narrativamente. Además, siempre puedes gastar Soma para pagar el coste de activación de los dones de tus aliados.</p>"
+      }
+    ],
+    "egoOscuro": {
+      "name": "El Inmortal",
+      "activador": "Utilizar tu indiferencia ante el dolor o la muerte en tu beneficio, revelando tu verdadera naturaleza para que cualquiera la vea.",
+      "costeSoma": 1,
+      "descripcion": "<p>Cuando sufres 1 Herida, puedes gastar inmediatamente 1 Soma para permanecer consciente, lo que te permite sufrir muchas Heridas sin morir. Tienes pleno control de tu cuerpo, incluso de las partes que te han cortado. Puedes ver a través de un ojo arrancado o seguir utilizando una mano amputada, así que no escatimes esfuerzos a la hora de describir una Herida cuando la sufras. Al final de la escena en la que activaste tu Ego Oscuro, recuperas todas las Heridas sufridas excepto la primera. Tu cuerpo se regenera y las partes amputadas se vuelven a unir en un horrible espectáculo que pocos tienen estómago para contemplar.</p>"
+    },
+    "equipo": [
+      "Ropa pobre",
+      "Una hoz gastada, recuerdo de tiempos pasados",
+      "Una pequeña bolsa con algunos objetos preciosos que has recogido en tus aventuras",
+      "Una llave que abre la puerta de uno de tus muchos refugios secretos",
+      "Un anillo papal, símbolo de tu compromiso con la Iglesia",
+      "Un pequeño juguete, que te regaló quien ayudaste con tu primera buena acción"
+    ],
+    "contadores": []
+  },
+  {
+    "_id": "btCazador0000009",
+    "name": "Marina la Exploradora del Mar",
+    "img": "systems/broken-tales/assets/portraits/marina-la-exploradora-del-mar.webp",
+    "soma": 6,
+    "resumen": "<p>Soy una viajera y, a lo largo de los años, he visitado todos los lugares conocidos por el hombre. Ser una mercader ambulante me ha permitido ocultar fácilmente de miradas indiscretas mi talento como bruja. Año tras año, he acumulado todo tipo de riquezas mágicas y mundanas. Pero la Orden me encontró y me obligó a firmar el contrato más unilateral de toda mi carrera como comerciante. Ahora debo poner mis habilidades y mi carisma al servicio de la Orden, intentando ganar lo máximo posible para redimir la enorme deuda que me han hecho contraer con engaños.</p>",
+    "descriptores": [
+      {
+        "name": "Bruja del mar",
+        "descripcion": "<p>Soy una bruja del mar y, como tal, tengo el poder de moldear el agua y moverla a voluntad. Odio los lugares cerrados, aislados de la presencia de mi amado mar.</p>"
+      },
+      {
+        "name": "Apariencia de eterna juventud",
+        "descripcion": "<p>Nadie conoce mi verdadera forma, que oculto bajo una apariencia de eterna juventud. Puedo cambiar de forma hasta cierto punto, sin dejar de ser humana. Me atraen irremediablemente todas las formas de belleza y a menudo me pierdo en su contemplación.</p>"
+      },
+      {
+        "name": "Coleccionista de reliquias y tesoros",
+        "descripcion": "<p>Tengo una enorme colección de reliquias y tesoros mágicos. Soy muy tacaña con mi colección y busco constantemente aumentar mi riqueza para poder recuperar mi libertad.</p>"
+      }
+    ],
+    "dones": [
+      {
+        "name": "Magia del mar",
+        "costeSoma": 0,
+        "costeSomaNota": "0 (mar) / 1 Soma (dulce)",
+        "descripcion": "<p>Puedes dar rienda suelta a tus poderes de bruja y controlar el agua de mar, manipulándola como si fuera sólida. Puedes utilizarla como arma o como objeto para respaldar tus acciones, dándole la consistencia de un látigo que puede alcanzar hasta 9 metros. Cuando actúas, puedes realizar una segunda acción de apoyo, como recoger algo, mover a alguien a quien quieras defender o dificultar el movimiento de un enemigo gracias al agua que manipulas. También puedes utilizar este don con agua dulce, pero para ello tendrás que gastar 1 Soma.</p>"
+      },
+      {
+        "name": "Apariencia mutable",
+        "costeSoma": 1,
+        "costeSomaNota": "1/escena (1 Soma copiar persona)",
+        "descripcion": "<p>Puedes cambiar tu apariencia una vez por escena. Crea un descriptor que represente tu nuevo aspecto. Nadie puede traspasar tu engaño, excepto a través de medios mágicos o dones que permitan descubrir la verdad. Además, puedes gastar 1 Soma para adoptar la apariencia específica de una persona a la que ya hayas conocido, imitando también su voz y sus modales. Puedes mantener tu nueva apariencia hasta que termine la escena.</p>"
+      }
+    ],
+    "egoOscuro": {
+      "name": "Tesoros del mar",
+      "activador": "Convertir una petición de ayuda o una conversación en una negociación, dejando claro lo increíbles que son tus tesoros.",
+      "costeSoma": 1,
+      "descripcion": "<p>Al principio del escenario, obtienes 2 Contadores de tesoro. Cuando muestres tus tesoros, gasta 1 Contador de tesoro y 1 Soma, y crea un descriptor que lo represente, como por ejemplo <em>Daga matalobos</em> o <em>Lente de la verdad</em>. Obtén 1 Éxito adicional en cualquier prueba en la que tu tesoro pueda ser útil. Alternativamente, gasta 1 Contador para sacar una Poción de tu bolsa y dársela a alguien. Crea un descriptor para representar su efecto mágico, por ejemplo <em>Ver en la oscuridad</em> o <em>Fuerza extraordinaria</em>. Quien la beba obtendrá el descriptor que has creado durante 1 escena, más 1 Éxito adicional en la primera acción en la que utilice la ventaja otorgada por la poción. Cuando obtengas un nuevo tesoro o cierres un trato favorable, recibirás 1 Contador de tesoro.</p>"
+    },
+    "equipo": [
+      "Vestidos exóticos y coloridos",
+      "Una bolsa grande llena de tesoros",
+      "Una bolsa de viaje",
+      "Anillos y joyas refinadas de conchas marinas",
+      "Un frasco de agua de mar",
+      "Cosméticos y perfumes"
+    ],
+    "contadores": [
+      {
+        "name": "Contadores de tesoro",
+        "valor": 2,
+        "inicial": 2,
+        "max": 0,
+        "descripcion": "<p>Empiezas cada escenario con 2 Contadores de tesoro. Gana +1 al obtener un nuevo tesoro o cerrar un trato favorable.</p>"
+      }
+    ]
+  },
+  {
+    "_id": "btCazador0000010",
+    "name": "Niklaus von Krampus",
+    "img": "systems/broken-tales/assets/portraits/niklaus-von-krampus.webp",
+    "soma": 6,
+    "resumen": "<p>Soy un clérigo devoto que siempre ha dedicado su vida a ayudar a los demás. Con los años me he convertido en un exorcista de talento y esta vocación mía me llevó al remoto pueblo de Borgo Maleanime. Allí luché contra un demonio especialmente insidioso, que se ocultaba entre las filas de una pandilla de jóvenes matones que solo fingían ser demonios para asustar a la gente. Fue un combate duro, pero finalmente conseguí vencer al demonio. O eso creía. Algo en el exorcismo no salió como esperaba y ahora el demonio habita en mi interior, sembrando el miedo y el dolor cada vez que reaparece. La Orden me acogió en sus filas como exorcista y acepté de buen grado este papel, con la esperanza de que las misiones que me encomendaran me permitieran encontrar la forma de librarme, de una vez por todas, de aquello que se esconde en mi interior.</p>",
+    "descriptores": [
+      {
+        "name": "Experto exorcista",
+        "descripcion": "<p>Soy un experto exorcista. Sé identificar y combatir el mal mediante la oración y las artes sagradas. A pesar de lo que soy, odio los lugares sagrados y las manifestaciones de fe y religión, ya que hacen que se agite el demonio que llevo dentro.</p>"
+      },
+      {
+        "name": "Empatía y lado oscuro",
+        "descripcion": "<p>Se me da bien comprender a la gente y ayudarla. Ahora, gracias al demonio que habita en mí, puedo incluso percibir el lado oscuro de las personas. Sin embargo, de vez en cuando, el demonio se apodera de mí y me hace comportarme de forma extraña ante la gente corriente.</p>"
+      },
+      {
+        "name": "Ferocidad demoníaca contenida",
+        "descripcion": "<p>El demonio que hay en mí me otorga su poder, permitiéndome actuar con una fuerza y velocidad salvajes. No es fácil contener esta ferocidad y, a menudo, acabo hiriendo a alguien o destrozando cosas cuando no era mi intención.</p>"
+      }
+    ],
+    "dones": [
+      {
+        "name": "Exorcista",
+        "costeSoma": 1,
+        "costeSomaNota": "1 Soma (anular don)",
+        "descripcion": "<p>Cuando te enfrentas a un ser claramente sobrenatural, obtienes 1 Éxito adicional en todas las pruebas. También puedes invocar rituales sagrados y plegarias para perturbar el mal al que te enfrentas. Si un sujeto, artefacto o manifestación sobrenatural utiliza un don que conoces o ya has visto en acción, puedes gastar 1 Soma para impedir su uso. Cada vez que actives este don, tira 1 dado. Si sacas un 5 o un 6, obtienes 1 Contador de diablo.</p>"
+      },
+      {
+        "name": "El demonio interior",
+        "costeSoma": 0,
+        "costeSomaNota": "1/escena (+1 Contador de diablo)",
+        "descripcion": "<p>Una vez por escena, puedes liberar al demonio interior, ya sea tuyo o de otra persona. En tu caso, crea un descriptor que represente una emoción que incluya la palabra <em>Ira, Envidia</em> o <em>Perversidad</em>. Obtienes 2 Éxitos adicionales la primera vez que usas este descriptor para una prueba de posición. Si desatas el demonio interior de otra persona, el Narrador creará un descriptor para ella que muestre su lado oscuro oculto. Cuando utilices este don con personas especialmente poderosas, el Narrador puede pedirte que realices una prueba de posición para tener éxito. Cada vez que uses este don, recibirás 1 Contador de diablo.</p>"
+      }
+    ],
+    "egoOscuro": {
+      "name": "El demonio revelado",
+      "activador": "Dar rienda suelta a tu lado demoníaco o escuchar el sonido de campanas o cencerros durante al menos un minuto.",
+      "descripcion": "<p>Aunque generalmente mantienes el control, de vez en cuando tienes que permitir que el demonio se manifieste y desate su ira. Crea un descriptor que represente tu forma demoníaca y que incluya al menos una de estas palabras: <em>Monstruoso, Feroz, Bestial</em>. Tus características físicas van mucho más allá de las de un simple mortal, pero te comportarás como un demonio, disfrutando de la maldad y el miedo que inspiras. Cuando actúas usando este descriptor especial, obtienes 1 Éxito adicional. Puedes gastar 1 Contador de diablo para infligir 1 Herida adicional o para gastar como Soma en una prueba. Una vez por escenario, el Narrador puede usar 1 Contador de diablo para activar este don contra tu voluntad.</p>"
+    },
+    "equipo": [
+      "Una vieja sotana, desgastada por muchos viajes",
+      "Ornamentos y herramientas de exorcismo",
+      "Una vieja bolsa donde se encuentran cosas que el demonio toma cuando está en control",
+      "Un cayado curvo de pastor de madera y hierro para golpear al demonio",
+      "Reliquias preciosas y pequeñas recibidas como ofrendas",
+      "Una biblia vieja y desgastada por el tiempo"
+    ],
+    "contadores": [
+      {
+        "name": "Contadores de diablo",
+        "valor": 0,
+        "inicial": 0,
+        "max": 0,
+        "descripcion": "<p>Se acumulan al usar Exorcista (5-6 en 1d6) o El demonio interior. Pueden gastarse con el Ego Oscuro como Soma o para infligir +1 Herida.</p>"
+      }
+    ]
+  },
+  {
+    "_id": "btCazador0000011",
+    "name": "San Jorge el matadragones",
+    "img": "systems/broken-tales/assets/portraits/san-jorge-el-matadragones.webp",
+    "soma": 6,
+    "resumen": "<p>Soy el agente más hábil y de mayor confianza del Papado y, como tal, es mi responsabilidad asegurarme de que la lucha contra la oscuridad nunca decaiga. De niño, me caí a un río y casi me ahogo, pero me salvó una criatura que más tarde descubrí que era un dragón. Cuando crecí, hice los votos sagrados y me uní a la Iglesia. Al hacerlo, descubrí que el que creía mi salvador era en realidad una criatura de las tinieblas, dispuesta a robarme el alma. Juré luchar contra las tinieblas, reprimiendo el sentimiento de gratitud hacia el dragón que me salvó, que siempre me ha atormentado. Semejante debilidad representa una grieta por la que podría colarse el mal. No hay piedad para los monstruos, ni perdón para los que se unen y sirven a las fuerzas del mal.</p>",
+    "descriptores": [
+      {
+        "name": "Cazador de monstruos disciplinado",
+        "descripcion": "<p>He dedicado mi vida a matar monstruos y aberraciones, perfeccionando mi cuerpo y mi habilidad para ello. Mi estricta disciplina hace que rara vez me sienta inclinado a perdonar los errores de los demás.</p>"
+      },
+      {
+        "name": "Mirada inquisitiva contra el mal",
+        "descripcion": "<p>He jurado erradicar todo el mal de este mundo y nada puede escapar a mi mirada inquisitiva. Odio todos los secretos, pues sé que la semilla del mal puede crecer dentro de cualquiera.</p>"
+      },
+      {
+        "name": "Palabra de la Iglesia",
+        "descripcion": "<p>Soy un santo a los ojos de la gente corriente y ninguna puerta permanece cerrada para mí. Mi palabra es la de la propia Iglesia. Lo que digo no se pone en duda.</p>"
+      }
+    ],
+    "dones": [
+      {
+        "name": "El matadragones",
+        "costeSoma": 0,
+        "costeSomaNota": "Usa Contadores de fervor",
+        "descripcion": "<p>Eres experto en matar monstruos y criaturas demoníacas en nombre de la fe. Empiezas cada escenario con 1 Contador de fervor. Cuando te enfrentas a un enemigo que es obviamente monstruoso, si obtienes un triunfo en una prueba de posición, puedes usar 1 Contador de fervor para infligir 1 Herida adicional. Cuando un enemigo de este tipo intente abrumarte usando uno de sus dones, puedes usar 1 Contador de fervor para obtener 2 Éxitos adicionales en tu prueba de defensa. Cuando sufres 1 Herida, obtienes 1 Contador de fervor.</p>"
+      },
+      {
+        "name": "Agente del papado",
+        "costeSoma": 0,
+        "costeSomaNota": "1 Contador de fervor",
+        "descripcion": "<p>Cuando hablas a una multitud puedes infundir en su corazón la luz de la fe. Usa 1 Contador de fervor y crea un descriptor que represente un sentimiento de fe, ira y deseo de justicia contra el mal. Como alternativa, crea un descriptor que represente confianza y sumisión en dicha fe. La multitud actuará en consecuencia durante el resto de la escena, pero los PNJ especialmente poderosos pueden ser inmunes a tus palabras. Obtienes 1 Éxito adicional en cualquier prueba que hagas usando el sentimiento que inspiraste. Cuando expones públicamente el mal, obtienes 1 Contador de fervor.</p>"
+      }
+    ],
+    "egoOscuro": {
+      "name": "El santo",
+      "activador": "Invocar el santo poder divino, reprendiendo a todos los pecadores y dando ejemplo de pureza y rectitud.",
+      "descripcion": "<p>Cuando canalizas el poder divino sagrado, todo el mundo inclina la cabeza. La gente corriente te muestra reverencia, mientras que los PNJ enemigos más débiles (a discreción del Narrador) no te atacan a menos que seas la única opción disponible, ni intentan interponerse en tu camino. En tu presencia, cualquiera que tenga poderes relacionados con lo sobrenatural reduce su Nivel de Oposición en 1. Tu aura sagrada emite una luz intensa que puede iluminar toda la zona que te rodea a tu voluntad.</p>"
+    },
+    "equipo": [
+      "Mi armadura sagrada",
+      "Una espada y una lanza bendecidas por el propio Papa",
+      "Mi orgulloso destrero",
+      "Una cruz con las Llaves de San Pedro grabadas, como símbolo universal de poder",
+      "Aldebrand, mi fiel escudero y sirviente",
+      "Papeles y sellos papales",
+      "Una capa de fina factura"
+    ],
+    "contadores": [
+      {
+        "name": "Contadores de fervor",
+        "valor": 1,
+        "inicial": 1,
+        "max": 0,
+        "descripcion": "<p>Empiezas cada escenario con 1 Contador de fervor. Gana +1 al sufrir 1 Herida o al exponer públicamente el mal.</p>"
+      }
+    ]
+  },
+  {
+    "_id": "btCazador0000012",
+    "name": "Sun Wukong el Mono Asombroso",
+    "img": "systems/broken-tales/assets/portraits/sun-wukong-el-mono-asombroso.webp",
+    "soma": 6,
+    "resumen": "<p>No tengo recuerdos de mi vida anterior a mi cautiverio, aunque a menudo sueño con los bosques y las cumbres nevadas de mi querida China. Crecí como un animal de circo en el Royal Circus de Londres, pero, en lo más profundo de mi ser, tengo la convicción de que estoy destinado a algo más. Me rebelé matando a todos mis captores, huyendo a través de una vasta y laberíntica ciudad. Cuando la Orden me alcanzó, pensé que era el fin, pero los Cazadores me llevaron con ellos como su guardián y defensor. Cuanto más vivo como Cazador, más me acerco a la trascendencia. Ahora soy consciente de que, algún día, descubriré quién soy en realidad.</p>",
+    "descriptores": [
+      {
+        "name": "Guardián experto y sumiso",
+        "descripcion": "<p>Soy un guardián experto. Mi cuerpo es fuerte y robusto, mis sentidos agudos y alerta. Años de cautiverio me han vuelto sumiso, y lucho por no seguir todas las órdenes que me dan.</p>"
+      },
+      {
+        "name": "Luchador incansable",
+        "descripcion": "<p>Soy más fuerte y más rápido que cualquier humano y soy un luchador muy hábil. No rehúyo los retos porque siempre creo que puedo ganar.</p>"
+      },
+      {
+        "name": "Esencia mágica imponente",
+        "descripcion": "<p>Mi esencia es mágica, y esto me hace resistente a los encantamientos que podrían apresar a los estúpidos humanos. Mi presencia espiritual es imponente, y me cuesta ocultar lo que soy, sobre todo a los ojos de quienes están acostumbrados a la magia.</p>"
+      }
+    ],
+    "dones": [
+      {
+        "name": "Discípulo guardián",
+        "costeSoma": 1,
+        "costeSomaNota": "1 Soma",
+        "descripcion": "<p>Puedes interceptar un peligro antes de que abrume a tu aliado. Puedes gastar 1 Soma para interponerte entre un aliado y un peligro poniéndote en su lugar. Obtienes 1 Éxito adicional a cualquier prueba de defensa que tengas que llevar a cabo en la acción. Una vez por escenario, puedes ignorar 1 Herida que sufras.</p>"
+      },
+      {
+        "name": "Rey mono",
+        "costeSoma": 1,
+        "costeSomaNota": "1 Soma",
+        "descripcion": "<p>Eres capaz de realizar proezas atléticas impensables para un simple mortal. Puedes gastar 1 Soma y elegir un efecto:</p><ol><li>Puedes saltar increíblemente lejos, hasta 9 metros. Además, eres capaz de cargar a otra persona sobre tus hombros. También ignoras cualquier daño relacionado con una caída.</li><li>Usar la cola para manipular un objeto y realizar una acción adicional.</li><li>Ignorar cualquier impedimento físico para el movimiento utilizando tus impresionantes habilidades.</li></ol>"
+      }
+    ],
+    "egoOscuro": {
+      "name": "Descendiente del Despertar del Vacío y la Vacuidad",
+      "activador": "Actuar con pasión y fuerza, mostrando a todo el mundo el increíble poder que encierra tu cuerpo.",
+      "costeSoma": 1,
+      "descripcion": "<p>Cuando liberas tu verdadero poder, tu cuerpo emite una luz divina y nadie puede detenerte. Puedes sufrir 1 Herida adicional para obtener 2 Éxitos adicionales a cualquier prueba física que tengas que realizar. Durante el resto de la escena, los hechizos tienen poco efecto sobre ti y obtienes 2 Éxitos adicionales a cualquier prueba de defensa que realices para protegerte de los efectos arcanos. Cuando golpeas a alguien, puedes gastar 1 Soma para infligirle 1 Herida adicional. Los efectos de este don terminan si te comportas de forma serena y obediente, como dicta tu papel de guardián.</p>"
+    },
+    "equipo": [
+      "Un palo de circo con tres segmentos que puedo extender",
+      "Ropa de circo vieja y gastada",
+      "Una vieja diadema dorada tan ajustada a mi frente que no se puede quitar",
+      "Una sábana con el dibujo de un paisaje chino, regalo de un niño que vio uno de mis espectáculos"
+    ],
+    "contadores": []
+  },
+  {
+    "_id": "btCazador0000013",
+    "name": "Verdoux Barba Azul",
+    "img": "systems/broken-tales/assets/portraits/verdoux-barba-azul.webp",
+    "soma": 6,
+    "resumen": "<p>Soy un aristócrata francés, al que mi soberano llama para gestionar los asuntos más retorcidos y de peor reputación. He vivido una vida poco convencional, entre la realización de tareas imposibles y el mantenimiento de secretos inconfesables, que me ha abierto los ojos al mundo más allá de los prosaicos límites a los que la mayoría está acostumbrada. En un esfuerzo por escapar de mi vida aventurera, más de una vez he intentado formar una familia. Sin embargo, mis esfuerzos siempre han acabado en ruina, un precio que debo pagar por los secretos que guardo. He perdido a seis amantes, todas asesinadas por enemigos y peligros que ingenuamente esperaba poder alejar de mi vida. Por eso me alisté voluntario en la Orden, hice un juramento para eliminar la oscuridad de este mundo y busqué venganza por las vidas que me robaron.</p>",
+    "descriptores": [
+      {
+        "name": "Resolutor metódico de problemas",
+        "descripcion": "<p>Mi especialidad es la resolución de problemas y tengo talento para analizar cualquier situación, lo que me permite encontrar recursos y descubrir pistas. Gestionar el peligro requiere calma y concentración, por lo que detesto actuar precipitadamente.</p>"
+      },
+      {
+        "name": "Hombre culto sediento de secretos",
+        "descripcion": "<p>Soy un hombre culto que ha estudiado las artes y las ciencias. Utilizo estos conocimientos para descubrir verdades y desvelar misterios. Odio los secretos, pero solo cuando no los conozco.</p>"
+      },
+      {
+        "name": "Caballero sin escrúpulos",
+        "descripcion": "<p>Bajo la fachada de un hombre respetable escondo a un hábil solucionador de problemas sin escrúpulos. Sé cómo matar y cómo actuar con decisión. Todo el mundo ha hecho algo de lo que no se siente orgulloso y no soporto ver a los hipócritas que fingen ser moralmente superiores a los demás.</p>"
+      }
+    ],
+    "dones": [
+      {
+        "name": "Solucionador de problemas",
+        "costeSoma": 1,
+        "costeSomaNota": "1 Soma / 1 por escena",
+        "descripcion": "<p>Si lo has visto una vez, eres capaz de hacerlo tú mismo aún mejor. Puedes gastar 1 Soma para replicar el efecto de un don de un Cazador o PNJ que hayas visto durante el escenario. Los dones particulares pueden estar fuera de los límites o solo producir una parte de su efecto, a discreción del Narrador. No puedes replicar más de un don a la vez. Una vez por escena, puedes pedir al Narrador que te revele un don de un PNJ que hayas tenido tiempo de estudiar.</p>"
+      },
+      {
+        "name": "La llave para todas las puertas",
+        "costeSoma": 0,
+        "costeSomaNota": "1/escena",
+        "descripcion": "<p>Una vez por escena, puedes utilizar una de las llaves mágicas que tienes. Elige un efecto:</p><ol><li>Abrir una puerta cerrada, sin importar cuántas cerraduras o defensas tenga.</li><li>Si un sujeto toca la llave, descubres la sensación más fuerte que está experimentando.</li><li>Cerrar y bloquear una puerta para que ningún método convencional pueda abrirla.</li><li>Si pones una llave en la boca de un muerto, ves algunos de sus recuerdos. El Narrador te los describirá, centrándose en tus áreas de interés.</li></ol>"
+      }
+    ],
+    "egoOscuro": {
+      "name": "El asesino sin escrúpulos",
+      "activador": "Revelar tu lado oscuro hiriendo a alguien o actuando con agresividad a pesar de tu apariencia exterior tranquila y formal.",
+      "descripcion": "<p>Puedes parecer un caballero civilizado, pero las apariencias engañan. Cuando sea necesario, no dudarás en matar. Si eliminas a un PNJ infligiéndole la Herida final, también puedes eliminar inmediatamente a un segundo PNJ menor. Cuando te defiendes con éxito de una acción violenta, puedes eliminar inmediatamente a un PNJ menor como respuesta. En cualquier caso, el objetivo debe estar dentro del alcance de tu ira. Después de infligir 1 Herida a alguien, puedes moverte libremente como acción adicional, lo que te permite alcanzar a tu verdadero objetivo sin que nadie pueda impedírtelo.</p>"
+    },
+    "equipo": [
+      "Ropas de noble",
+      "Una larga capa negra",
+      "Un gran manojo de llaves",
+      "Una fina espada de duelo",
+      "Rapé de excelente calidad",
+      "Unas cuantas dosis de mortal agua tofana",
+      "Una gran cantidad de monedas y baratijas preciosas",
+      "Un medallón en forma de corazón que cuelga de una cadena de oro, con los nombres de mis amores perdidos"
+    ],
+    "contadores": []
+  },
+  {
+    "_id": "btCazador0000014",
+    "name": "Yukie Onn la Artista Viajera",
+    "img": "systems/broken-tales/assets/portraits/yukie-onn-la-artista-viajera.webp",
+    "soma": 6,
+    "resumen": "<p>Soy una artista viajera que ha conocido la fama y el honor en mi tierra natal, Japón. Sin embargo, ese prestigio no significó nada cuando encontré el amor verdadero con Akihiro, hijo de una poderosa familia noble. Cuando le prohibieron verme, huimos juntos a la remota región de Ezo. Ni siquiera allí estuvimos fuera del alcance de la familia de Akihiro y nos persiguieron hasta las altas montañas nevadas. Escapamos de todos los asesinos, pero no pudimos burlar la tormenta de nieve que nos atrapó. Yo sobreviví, pero solo porque Akihiro sacrificó el calor de su vida para salvar la mía. Pero el frío me ha cambiado. Se ha convertido en parte de mí y ahora lo único que puede hacerme sentir calor es la sangre caliente de los demás. Tras vengarme de todos los que me arrebataron a Akihiro, hui lejos, utilizando mi talento para el arte para obtener prestigio y la protección de ricos nobles occidentales. Ahora, al servicio de la Orden, evito que otros sufran la injusticia que yo he padecido, castigando el egoísmo y la maldad.</p>",
+    "descriptores": [
+      {
+        "name": "Artista de encanto cautivador",
+        "descripcion": "<p>Soy una artista muy hábil. La música, la danza y la pintura no tienen misterios para mí. Mi encanto de otro mundo cautiva a la gente corriente, llamando siempre la atención sobre mí.</p>"
+      },
+      {
+        "name": "Insensible al dolor y sedienta de calor",
+        "descripcion": "<p>No puedo sentir dolor y mi frágil apariencia oculta sorprendentes aptitudes físicas. La sangre es lo único que puede proporcionarme calor y su aroma hace que me estremezca.</p>"
+      },
+      {
+        "name": "Cuerpo de hielo puro",
+        "descripcion": "<p>Mi cuerpo es hielo puro y, por eso, puedo manipular el hielo a mi antojo. Sin embargo, odio manifestar mi poder porque es peligroso para quienes me rodean y, como artista, mi propósito es hacer sonreír a la gente.</p>"
+      }
+    ],
+    "dones": [
+      {
+        "name": "Encanto de otro mundo",
+        "costeSoma": 0,
+        "costeSomaNota": "Incremento especial",
+        "incrementoEspecial": "Puedes declarar que un sujeto que te ha visto se ha enamorado de ti. El Narrador creará un objetivo específico para ese sujeto que le hará buscar tu atención.",
+        "descripcion": "<p>Cuando actúes o hagas alarde de tu talento, todas las miradas estarán puestas en ti. Obtienes 1 Éxito adicional por cada prueba de posición que realices para atraer la atención o cautivar a alguien. Si obtienes un triunfo con un incremento, puedes declarar que un sujeto que te ha visto se ha enamorado de ti. El Narrador creará un objetivo específico para ese sujeto que le hará buscar tu atención.</p>"
+      },
+      {
+        "name": "Sangre caliente",
+        "costeSoma": 0,
+        "costeSomaNota": "1/escena",
+        "descripcion": "<p>Una vez por escena, puedes consumir la sangre de una persona al infligirle una Herida no mortal. Recuperas 1 Herida, 1 Soma y recibes alguna información sobre tu víctima, como un recuerdo, una emoción o un deseo de su corazón. Cuando bebes sangre, tiras un dado: si sacas un 1, pierdes el control y matas a la víctima absorbiendo su sangre, a menos que alguien te lo impida.</p>"
+      }
+    ],
+    "egoOscuro": {
+      "name": "Fría como el hielo",
+      "activador": "Deshacerte de tu disfraz de artista sencillo y revelar tu verdadera forma, amargamente fría, o reaccionar con pasión cuando el miedo y la intimidación se utilicen por motivos egoístas.",
+      "costeSoma": 1,
+      "descripcion": "<p>Tienes control sobre la temperatura de tu cuerpo y, en consecuencia, puedes congelar el entorno o los objetos que se encuentren a tu alrededor. Cuando manipules hielo, elige un efecto creando un descriptor que lo represente, como por ejemplo: <em>Puerta congelada</em> o <em>Aura de escarcha</em> y gastar 1 Soma para manifestarlo durante toda la Escena. Como efecto adicional, tu escarcha puede infligir 1 Herida a quienes interactúen con ella o hacer que lo que congeles sea increíblemente frágil o increíblemente duro. Quien explote los efectos de la escarcha a su favor obtiene 1 Éxito adicional para su acción. Tu escarcha no tiene efecto directo sobre los seres vivos.</p>"
+    },
+    "equipo": [
+      "Un kimono de viaje",
+      "Kimono de escenario, maquillaje y efectos escénicos",
+      "Una pequeña esfera de hielo que nunca se derrite",
+      "Una pinza para el pelo con forma de mariposa, recuerdo de mi amor perdido Akihiro",
+      "Un shamisen finamente elaborado, un instrumento de cuerda tradicional",
+      "Varias dagas ocultas en el kimono",
+      "Un par de abanicos de calidad"
+    ],
+    "contadores": []
+  }
+]

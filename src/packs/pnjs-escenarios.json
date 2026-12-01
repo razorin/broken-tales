@@ -1,0 +1,1357 @@
+[
+  {
+    "_id": "btPnj01Mtyrya000",
+    "name": "Mtyrya, el Hada del Caldero",
+    "img": "systems/broken-tales/assets/npcs/mtyrya.webp",
+    "categoria": "principal",
+    "nivelOposicion": 7,
+    "heridasMax": 2,
+    "cuentoOrigen": "The Broken Ones — Escenario de Londres (Peter Pan)",
+    "objetivo": "Impedir que los humanos cubran mi amada tierra con fábricas sucias y malolientes / Salvar a Pietrik del castigo que planeo infligir a Londres.",
+    "biografia": "<p>Hada ancestral ligada a la naturaleza que habita una red de cuevas cubiertas de vegetación bajo los Jardines de Kensington. Odia la industrialización moderna y ha otorgado a Pietrik y a los Chicos Perdidos sus Sellos de Incredulidad.</p>",
+    "descriptores": [
+      {
+        "name": "Hada ancestral de la incredulidad",
+        "descripcion": "Soy un hada antigua ligada a la naturaleza. Odio a los humanos y la modernidad. Gracias a mi poder, todo lo que los demás creen imposible puedo volverlo posible."
+      }
+    ],
+    "dones": [
+      {
+        "name": "La magia de la incredulidad",
+        "descripcion": "Como acción, formula una frase mágica con el fragmento «No creo» y hace concreto su efecto (p. ej. «No creo en la gravedad» para volar o «No creo que existan los Cazadores de la Orden» para dañarlos). Los efectos no ofensivos duran toda la escena; los ofensivos infligen 1 Herida sin posibilidad de prueba de defensa. Quienes usen magia pueden contrarrestarlo, e impedir que Mtyrya hable anula el don automáticamente."
+      },
+      {
+        "name": "Hada ancestral",
+        "descripcion": "Inmortal mientras prosperen sus plantas bajo Kensington Gardens. Comienza el escenario con 3 Fichas de poder y puede gastar 1 para volver de la muerte curando todas sus Heridas. Gana 1 Ficha cada vez que se destruye una fábrica. Puede gastar 4 Fichas de poder para aplicar La magia de la incredulidad a todo Londres."
+      }
+    ],
+    "contadores": [
+      {
+        "name": "Fichas de poder",
+        "valor": 3,
+        "max": 4,
+        "inicial": 3,
+        "descripcion": "Gasta 1 para resucitar curando todas sus Heridas; gasta 4 para desatar la Magia de la Incredulidad sobre todo Londres."
+      }
+    ]
+  },
+  {
+    "_id": "btPnj02Pietrik00",
+    "name": "Pietrik",
+    "img": "systems/broken-tales/assets/npcs/pietrik.webp",
+    "categoria": "principal",
+    "nivelOposicion": 5,
+    "heridasMax": 3,
+    "cuentoOrigen": "The Broken Ones — Escenario de Londres (Peter Pan)",
+    "objetivo": "Destruir todas las fábricas para vengar la muerte de mi hermana / Convencer a Gwendolyn de que se una a mi banda porque me he enamorado de ella.",
+    "biografia": "<p>Joven líder rebelde de la Banda de los Chicos Perdidos en los suburbios de Londres. Armado con la Aguja de Sombras Vivientes y un Sello personal otorgado por el Hada del Caldero, sabotea fábricas mientras retiene a Gwendolyn Carnarvon.</p>",
+    "descriptores": [
+      {
+        "name": "Joven rebelde de Londres",
+        "descripcion": "Soy un joven rebelde y combato con todas mis fuerzas la imparable industrialización de Londres."
+      }
+    ],
+    "dones": [
+      {
+        "name": "La aguja de sombras vivientes",
+        "descripcion": "Gracias al poder de la aguja mágica que le dio el Hada del Caldero, una vez por escena Pietrik puede separar su sombra del cuerpo y hacer que actúe como un PNJ independiente con 1 Herida capaz de deslizarse por cualquier grieta."
+      },
+      {
+        "name": "Sello personal",
+        "descripcion": "Lleva tatuado el Sello de la Incredulidad en la palma de la mano: una vez por escena puede activar el don La magia de la incredulidad y puede activar cualquier Sello repartido por Londres."
+      }
+    ]
+  },
+  {
+    "_id": "btPnj03ChicosPer",
+    "name": "La Banda de los Chicos Perdidos",
+    "img": "systems/broken-tales/assets/icons/pnj.svg",
+    "categoria": "menor",
+    "nivelOposicion": 3,
+    "heridasMax": 1,
+    "cuentoOrigen": "The Broken Ones — Escenario de Londres (Peter Pan)",
+    "objetivo": "Ayudar a Pietrik en su plan para destruir Londres.",
+    "biografia": "<p>Muchachos desposeídos de los suburbios londinenses que siguen ciegamente a Pietrik y portan bayas explosivas y el sello ocular de la banda.</p>",
+    "descriptores": [
+      {
+        "name": "Jóvenes rebeldes sin nada que perder",
+        "descripcion": "Somos jóvenes rebeldes que lo hemos perdido todo y estamos dispuestos a morir por nuestro líder Pietrik."
+      }
+    ],
+    "dones": [
+      {
+        "name": "Sello de la banda",
+        "descripcion": "Cada miembro lleva un ojo tatuado en la mano derecha que le permite ver y usar los Sellos del Hada del Caldero repartidos por Londres."
+      },
+      {
+        "name": "Alborotador",
+        "descripcion": "Cada miembro aumenta su NO en 1 cuando actúa apoyado por al menos un compañero. Cada uno posee una baya mágica que explota al lanzarla, infligiendo 1 Herida a todos los objetivos cercanos (prueba de defensa para saltar fuera de la explosión)."
+      }
+    ]
+  },
+  {
+    "_id": "btPnj04Gwendolyn",
+    "name": "Gwendolyn Carnarvon",
+    "img": "systems/broken-tales/assets/npcs/gwendolyn.webp",
+    "categoria": "menor",
+    "nivelOposicion": 3,
+    "heridasMax": 1,
+    "cuentoOrigen": "The Broken Ones — Escenario de Londres (Peter Pan)",
+    "objetivo": "Convencer a Pietrik de desistir de su venganza. Comprendo cuánto dolor guarda en su corazón y quiero acogerlo en mi familia para darle otro futuro.",
+    "biografia": "<p>Joven heredera de la familia Carnarvon retenida por Pietrik en una vieja casa de jardineros en Kensington Gardens, aunque no intenta huir porque espera salvarlo de su odio.</p>",
+    "descriptores": [
+      {
+        "name": "Heredera soñadora y narradora",
+        "descripcion": "Soy la joven heredera de la familia Carnarvon, pero sueño con una vida de viajes y libertad explorando el mundo. Se me da bien contar historias y así fue como me acerqué a Pietrik."
+      }
+    ],
+    "dones": []
+  },
+  {
+    "_id": "btPnj05Grete0000",
+    "name": "Gréte",
+    "img": "systems/broken-tales/assets/npcs/grete.webp",
+    "categoria": "principal",
+    "nivelOposicion": 5,
+    "heridasMax": 4,
+    "cuentoOrigen": "The Broken Ones — Escenario de Islandia (Hansel y Gretel)",
+    "objetivo": "Seguir capturando nuevos humanos para asegurar el futuro de la prole de las Fauces. A diferencia de mi hermano Hanse, aún conservo un ápice de humanidad y no quiero devorar a nadie indiscriminadamente / Convencer a mi amiga Ina de convertirse en una Fauce.",
+    "biografia": "<p>Primogénita de las Fauces mutantes en la desierta Vík í Mýrdal, transformada por la piedra caída del cielo junto a su hermano Hanse.</p>",
+    "descriptores": [
+      {
+        "name": "Encarnación de la Gran Fauce",
+        "descripcion": "Soy la encarnación del poder de la Gran Fauce. Mi cuerpo se regenera gracias a la carne que como; mi fuerza y mi velocidad son increíbles."
+      }
+    ],
+    "dones": [
+      {
+        "name": "Fauce mutante",
+        "descripcion": "En reposo parece una niña corriente; al desatar su poder, su boca se ensancha con una hilera de dientes afilados y se considera de una categoría de NO superior en acciones de fuerza, velocidad o ferocidad. Esconderse de su olfato recibe 1 Penalizador. Una vez por escena, al infligir 1 Herida devorando carne fresca, recupera 1 Herida."
+      },
+      {
+        "name": "Primera Fauce (Gréte)",
+        "descripcion": "Puede autoinfligirse 1 Herida para elegir: 1. Fuerza sobrehumana (lanza a un objetivo herido a 4,5 metros, +1 Herida contra obstáculo u otro enemigo); 2. Velocidad sobrehumana (salto de más de 9 metros llevando a otro sujeto); 3. Renacimiento (finge morir para regenerarse completamente en la siguiente escena)."
+      }
+    ]
+  },
+  {
+    "_id": "btPnj06Hanse0000",
+    "name": "Hanse",
+    "img": "systems/broken-tales/assets/npcs/hanse.webp",
+    "categoria": "principal",
+    "nivelOposicion": 5,
+    "heridasMax": 4,
+    "cuentoOrigen": "The Broken Ones — Escenario de Islandia (Hansel y Gretel)",
+    "objetivo": "Seguir capturando nuevos humanos para asegurar el futuro de la prole de las Fauces. A diferencia de mi hermana Gréte, no tengo piedad por los humanos y solo quiero proteger la piedra caída del cielo.",
+    "biografia": "<p>Hermano de Gréte y primogénito despiadado de las Fauces. Custodia la piedra caída del cielo en Islandia y canaliza su energía alienígena.</p>",
+    "descriptores": [
+      {
+        "name": "Encarnación despiadada de la Gran Fauce",
+        "descripcion": "Soy la encarnación del poder de la Gran Fauce. Mi cuerpo se regenera gracias a la carne que como; mi fuerza y mi velocidad son increíbles."
+      }
+    ],
+    "dones": [
+      {
+        "name": "Fauce mutante",
+        "descripcion": "Parece un niño corriente hasta desatar su poder, ensanchando su boca llena de colmillos. Se considera de una categoría de NO superior en fuerza, velocidad o ferocidad. Esconderse de su olfato sufre 1 Penalizador. Una vez por escena, al infligir 1 Herida devorando carne fresca, recupera 1 Herida."
+      },
+      {
+        "name": "Primera Fauce (Hanse)",
+        "descripcion": "Puede autoinfligirse 1 Herida para elegir: 1. Fuerza sobrehumana (arroja a 4,5 metros, +1 Herida al impactar); 2. Velocidad sobrehumana (salto de más de 9 metros); 3. Poder de la piedra caída del cielo (una vez por escena, todos los humanos presentes pierden 2 Soma o resisten sufriendo 1 Herida no letal que deja inconsciente)."
+      }
+    ]
+  },
+  {
+    "_id": "btPnj07LasFauces",
+    "name": "Las Fauces",
+    "img": "systems/broken-tales/assets/icons/pnj.svg",
+    "categoria": "menor",
+    "nivelOposicion": 3,
+    "heridasMax": 2,
+    "cuentoOrigen": "The Broken Ones — Escenario de Islandia (Hansel y Gretel)",
+    "objetivo": "Obedecer a Gréte y Hanse, los primogénitos / Saciar nuestra hambre infinita incluso a costa de desobedecerlos.",
+    "biografia": "<p>Niños mutados por el poder de la piedra caída del cielo que acechan las ruinas del puerto de Vík í Mýrdal en manadas hambrientas.</p>",
+    "descriptores": [
+      {
+        "name": "Hijos de la Gran Fauce",
+        "descripcion": "Somos un nuevo pueblo, hijos de la Gran Fauce. Nuestros cuerpos se regeneran con la carne que comemos y nuestra fuerza y velocidad son increíbles."
+      }
+    ],
+    "dones": [
+      {
+        "name": "Fauce mutante",
+        "descripcion": "Aparentan ser niños corrientes hasta abrir sus enormes mandíbulas. Categoría de NO superior en acciones físicas de velocidad, fuerza o ferocidad; esconderse de su olfato recibe 1 Penalizador. Una vez por escena, al infligir 1 Herida devorando carne fresca, recuperan 1 Herida."
+      }
+    ]
+  },
+  {
+    "_id": "btPnj08Svenn0000",
+    "name": "Svenn, el Hábil Cazador",
+    "img": "systems/broken-tales/assets/icons/pnj.svg",
+    "categoria": "principal",
+    "nivelOposicion": 5,
+    "heridasMax": 3,
+    "cuentoOrigen": "The Broken Ones — Escenario de Lohr (Blancanieves)",
+    "objetivo": "Hacer que Bruna cargue con la culpa para desviar la atención de Bianca / Fingir ayudar a los Cazadores para cerrar el caso cuanto antes.",
+    "biografia": "<p>Veterano cazador sin escrúpulos contratado para encubrir la maldición de Bianca Karenmann en la aldea de Lohr, junto a la Selva Negra. Ocultó pruebas falsas bajo la cama de la vieja Bruna.</p>",
+    "descriptores": [
+      {
+        "name": "Cazador sin escrúpulos",
+        "descripcion": "Soy un hábil montero y me jacto de todas las presas que he cobrado en mi larga carrera. Soy un hombre de mundo acostumbrado a resolver cualquier situación sin demasiados escrúpulos."
+      }
+    ],
+    "dones": [
+      {
+        "name": "El solucionador",
+        "descripcion": "Svenn se encarga de arreglar los problemas de quienes lo contratan. Contra cualquier intento de control mental, obtención de información o intimidación, el NO de Svenn pasa a ser Difícil 7."
+      }
+    ]
+  },
+  {
+    "_id": "btPnj09Bruna0000",
+    "name": "Bruna, la Pobre Bruja",
+    "img": "systems/broken-tales/assets/npcs/bruna.webp",
+    "categoria": "menor",
+    "nivelOposicion": 3,
+    "heridasMax": 1,
+    "cuentoOrigen": "The Broken Ones — Escenario de Lohr (Blancanieves)",
+    "objetivo": "Vivir en paz buscando la aceptación de los habitantes de Lohr.",
+    "biografia": "<p>Anciana herbolaria viuda y chivo expiatorio perfecto para Svenn. Posee poderes mágicos latentes que nunca estudió y teme acabar en la hoguera.</p>",
+    "descriptores": [
+      {
+        "name": "Anciana de poder latente",
+        "descripcion": "Soy una pobre anciana a la que la vida solo le ha ofrecido sufrimiento. A veces manifiesto extraños poderes, pero siempre los oculté por miedo a acabar en la hoguera."
+      }
+    ],
+    "dones": [
+      {
+        "name": "Bruja latente",
+        "descripcion": "Si se ve amenazada, los objetos cercanos flotan y caen sin control, imponiendo 2 Penalizadores a toda acción en el área. Si la matan, maldice a su asesino con 1 Penalizador en cada prueba de defensa durante el resto del escenario (un practicante de magia o médium puede aplacar su alma con una prueba de posición contra NO Difícil 7)."
+      }
+    ]
+  },
+  {
+    "_id": "btPnj10Bianca000",
+    "name": "Bianca Karenmann",
+    "img": "systems/broken-tales/assets/npcs/bianca-karenmann.webp",
+    "categoria": "principal",
+    "nivelOposicion": 3,
+    "heridasMax": 3,
+    "cuentoOrigen": "The Broken Ones — Escenario de Lohr (Blancanieves)",
+    "objetivo": "Quiero lo mejor para toda la aldea de Lohr, aunque eso signifique sacrificarme.",
+    "biografia": "<p>Dulce muchacha afligida por la Maldición de Sangreblanca, un poder aterrador que la regenera incluso tras la muerte y hace estallar desde dentro a los seres vivos.</p>",
+    "descriptores": [
+      {
+        "name": "Portadora de la Maldición de Sangreblanca",
+        "descripcion": "Soy una joven dulce que solo quiere vivir en paz. El poder de la maldición me hace fuerte y resistente, y me otorga la capacidad de hacer estallar a los seres vivos desde su interior."
+      }
+    ],
+    "dones": [
+      {
+        "name": "La maldición de Sangreblanca",
+        "descripcion": "Al final de cada escena recupera 1 Herida, lo que incluso le permite volver de la muerte. Una vez por intercambio, su acción puede detonar el cuerpo de un ser vivo e infligir 1 Herida automática sin posibilidad de prueba de defensa."
+      }
+    ]
+  },
+  {
+    "_id": "btPnj11Bellina00",
+    "name": "Bellina Cantalupo, llamada Bella",
+    "img": "systems/broken-tales/assets/npcs/bellina-bella.webp",
+    "categoria": "principal",
+    "nivelOposicion": 5,
+    "heridasMax": 3,
+    "cuentoOrigen": "The Broken Ones — La Casa de las Rosas (La Bella y la Bestia)",
+    "objetivo": "Aumentar la influencia de la Casa de las Rosas a cualquier precio / Librarme de Dioniso sin destruir la Casa de las Rosas.",
+    "biografia": "<p>Astuta reina y manipuladora de la opulenta mansión conocida como la Casa de las Rosas. Usa el amor obsesivo del maldito Dioniso para proteger su imperio, pero busca el modo de deshacerse de él.</p>",
+    "descriptores": [
+      {
+        "name": "Reina de la Casa de las Rosas",
+        "descripcion": "Soy una manipuladora astuta y la única reina de la Casa de las Rosas. Aprovecho el poder que ostento siempre que tengo ocasión."
+      }
+    ],
+    "dones": [
+      {
+        "name": "Manipuladora",
+        "descripcion": "Si tiene tiempo suficiente para hablar con un sujeto durante una escena, descubre un secreto suyo (como un Descriptor o un Don). Es inmune a cualquier manipulación mental o miedo."
+      },
+      {
+        "name": "Mi Bestia",
+        "descripcion": "Si Bella está en peligro, Dioniso acudirá en su rescate en 1 intercambio, liberándose de cualquier impedimento físico o mental y derribando puertas y muros si hace falta."
+      }
+    ]
+  },
+  {
+    "_id": "btPnj12Dioniso00",
+    "name": "Dioniso Gonsalva, llamado la Bestia",
+    "img": "systems/broken-tales/assets/npcs/dioniso-la-bestia.webp",
+    "categoria": "principal",
+    "nivelOposicion": 5,
+    "heridasMax": 4,
+    "cuentoOrigen": "The Broken Ones — La Casa de las Rosas (La Bella y la Bestia)",
+    "objetivo": "Vivir a solas con Bella en este paraíso; solo tolero la Casa de las Rosas por amor a ella / Desahogar mi frustración con sus doncellas hasta que se entregue a mí.",
+    "biografia": "<p>Joven maldito y transformado en una bestia feroz que habita los sótanos de la Casa de las Rosas. Solo el aroma de Bella contiene su furia salvaje.</p>",
+    "descriptores": [
+      {
+        "name": "Bestia maldita por amor",
+        "descripcion": "Soy un joven afligido por una maldición que me convirtió en una bestia feroz. Solo el perfume de Bella mantiene a raya mi increíble ferocidad."
+      }
+    ],
+    "dones": [
+      {
+        "name": "La Bestia",
+        "descripcion": "Dioniso puede actuar dos veces durante un intercambio. Al moverse puede saltar hasta nueve metros y destruir fácilmente cualquier obstáculo. Cuando actúa para salvar a Bella, aumenta su Nivel de Oposición en 1."
+      }
+    ]
+  },
+  {
+    "_id": "btPnj13Accursio0",
+    "name": "Accursio De Celeste",
+    "img": "systems/broken-tales/assets/icons/pnj.svg",
+    "categoria": "principal",
+    "nivelOposicion": 5,
+    "heridasMax": 3,
+    "cuentoOrigen": "The Broken Ones — Castillo de Stegeborg (La Bella Durmiente)",
+    "objetivo": "Escapar de Stegeborg guardando el secreto de lo que hice y conservando el tesoro que encontré / Aprovechar la llegada de los Cazadores para aplacar la furia de Talia.",
+    "biografia": "<p>Mercenario y buscador de tesoros de gran fama, atrapado en la tercera planta de la Torre Maestra de Stegeborg por las zarzas vivientes de Talia tras traicionarla. Posee una de las dos llaves de las Mazmorras.</p>",
+    "descriptores": [
+      {
+        "name": "Aventurero y cazatesoros sin escrúpulos",
+        "descripcion": "Soy un hábil aventurero y cazador de tesoros, y no tengo reparos en hacer lo que haga falta para conseguir lo que quiero."
+      }
+    ],
+    "dones": [
+      {
+        "name": "Experto en fugas",
+        "descripcion": "Aumenta su NO en 1 en todas las acciones para huir o esquivar una amenaza. Una vez por escena puede desaparecer del lugar sin que nadie lo vea ni lo detenga, siempre que ocurra algo que distraiga la atención."
+      }
+    ]
+  },
+  {
+    "_id": "btPnj14Alexandra",
+    "name": "Alexandra, la Madre",
+    "img": "systems/broken-tales/assets/icons/pnj.svg",
+    "categoria": "principal",
+    "nivelOposicion": 5,
+    "heridasMax": 5,
+    "cuentoOrigen": "The Broken Ones — Castillo de Stegeborg (La Bella Durmiente)",
+    "objetivo": "Tras más de cincuenta años de existencia maldita, comprendo el daño de mis pecados. Incapaz de pedir perdón con palabras, demuestro mi arrepentimiento haciendo todo lo que mi hija Talia me pide.",
+    "biografia": "<p>Habita las bodegas del castillo de Stegeborg y custodia la otra llave de las Mazmorras. Al morir, su cuerpo monstruoso recupera la forma de una hermosa mujer de mediana edad.</p>",
+    "descriptores": [
+      {
+        "name": "Madre deformada por la maldición",
+        "descripcion": "Soy un monstruo deformado en cuerpo y mente. La maldición que me mantiene viva me impide olvidar lo que hice y mi boca deforme solo emite gruñidos y gemidos."
+      }
+    ],
+    "dones": [
+      {
+        "name": "Ogro deforme",
+        "descripcion": "Monstruo descomunal de fuerza hercúlea. Puede actuar dos veces durante un intercambio (no de forma consecutiva). La maldición la hace resistente a la magia: toda acción mágica que la involucre sufre 1 Penalizador."
+      }
+    ]
+  },
+  {
+    "_id": "btPnj15Talia0000",
+    "name": "Talia, la Durmiente",
+    "img": "systems/broken-tales/assets/npcs/talia-la-durmiente.webp",
+    "categoria": "principal",
+    "nivelOposicion": 5,
+    "heridasMax": 3,
+    "cuentoOrigen": "The Broken Ones — Castillo de Stegeborg (La Bella Durmiente)",
+    "objetivo": "Vengarme de Accursio, que traicionó mi confianza como tantos otros / Encontrar paz en la muerte o asimilarlo todo con mi poder.",
+    "biografia": "<p>Joven sumida en un sueño eterno por la magia de Carabosse en las profundidades del castillo de Stegeborg. Controla cada piedra, puerta y zarza del castillo, y escribe su diario moviendo una pluma con su cabello.</p>",
+    "descriptores": [
+      {
+        "name": "Espíritu durmiente del castillo",
+        "descripcion": "Soy una joven dormida para la eternidad por la magia de Carabosse. Todo el castillo responde a mi voluntad y, gracias a mis poderes, puedo verlo y oírlo todo."
+      }
+    ],
+    "dones": [
+      {
+        "name": "Espíritu durmiente",
+        "descripcion": "Manipula todo el castillo realizando hasta 3 acciones por intercambio: 1. Manipular (mover o remodelar objetos, incluso componer mensajes); 2. Atacar (arrojar objetos infligiendo 1 Herida); 3. Rechazar (bloquear puertas o pasillos). Puede concentrar las 3 acciones en una devastadora (derrumbar un ala o abrir un pozo) que saca de escena a quien falle prueba de defensa."
+      }
+    ]
+  },
+  {
+    "_id": "btPnj16Ceniza000",
+    "name": "Ceniza (Princesca de Vigo)",
+    "img": "systems/broken-tales/assets/npcs/ceniza-princesca.webp",
+    "categoria": "principal",
+    "nivelOposicion": 5,
+    "heridasMax": 3,
+    "cuentoOrigen": "The Broken Ones — Escenario de Vigo (La Cenicienta)",
+    "objetivo": "Acumular riqueza y poder manipulando a mi estúpido marido / Resolver el misterio del nuevo asesino que actúa exactamente como yo hace diez años.",
+    "biografia": "<p>Oculta tras la falsa identidad de la condesa Princesca de Vigo gracias a la magia robada a la Madre Bondadosa (a quien cortó la lengua), gobierna la ciudad en la sombra mientras debe renovar su hechizo cada medianoche.</p>",
+    "descriptores": [
+      {
+        "name": "Falsa condesa hechicera",
+        "descripcion": "Soy Ceniza y, gracias a la magia, finjo ser la atractiva y bondadosa Princesca. Con el poder de la Madre Bondadosa controlo toda la ciudad; soy fría, decidida y no dejo que nadie se interponga."
+      }
+    ],
+    "dones": [
+      {
+        "name": "Magia bondadosa",
+        "descripcion": "Como acción puede lanzar: 1. Siervos animales (hasta 6 animales obedecen ciegamente, incluso en actos suicidas; sus dos Palomas están esclavizadas así); 2. Transmutación (muta un objeto o parte del entorno durante la escena); 3. Deseo (otro sujeto formula un deseo que se cumple hasta medianoche: nuevo descriptor, curar Heridas u obtener un Don; no resucita muertos)."
+      },
+      {
+        "name": "Deseo de belleza",
+        "descripcion": "Puede adoptar cualquier apariencia deseada hasta medianoche; habitualmente mantiene el aspecto de Princesca."
+      }
+    ]
+  },
+  {
+    "_id": "btPnj17Palomas00",
+    "name": "Las Palomas",
+    "img": "systems/broken-tales/assets/icons/pnj.svg",
+    "categoria": "menor",
+    "nivelOposicion": 5,
+    "heridasMax": 1,
+    "cuentoOrigen": "The Broken Ones — Escenario de Vigo (La Cenicienta)",
+    "objetivo": "Defender a nuestra señora Ceniza de todo peligro.",
+    "biografia": "<p>Dos palomas con la voluntad quebrada permanentemente por los hechizos de Ceniza, capaces de atacar con brutal precisión los ojos de sus enemigos.</p>",
+    "descriptores": [
+      {
+        "name": "Palomas esclavizadas",
+        "descripcion": "Somos dos palomas esclavizadas por el poder de Ceniza. La magia ha quebrado permanentemente nuestra voluntad y defendemos a nuestra señora de cualquier peligro."
+      }
+    ],
+    "dones": [
+      {
+        "name": "Ir a los ojos",
+        "descripcion": "Cuando una Paloma logra infligir una Herida, inflige 1 Herida adicional. Una vez por escena, incluso si la víctima obtiene un resultado positivo en su prueba de defensa, el ataque inflige igualmente 1 Herida (máximo una vez por objetivo en el escenario)."
+      }
+    ]
+  },
+  {
+    "_id": "btPnj18MadreBond",
+    "name": "La Madre Bondadosa (la Vieja Hilandera)",
+    "img": "systems/broken-tales/assets/icons/pnj.svg",
+    "categoria": "principal",
+    "nivelOposicion": 5,
+    "heridasMax": 1,
+    "cuentoOrigen": "The Broken Ones — Escenario de Vigo (La Cenicienta)",
+    "objetivo": "Poner a Ceniza contra las cuerdas para que me pida ayuda, hacer que use Deseo para devolverme la lengua y luego vengarme con mi magia.",
+    "biografia": "<p>Vieja bruja del puerto de Vigo a la que Ceniza cortó la lengua hace diez años para robarle sus secretos. Privada de su voz, conspira con pociones, reliquias y los zapatos de cristal entregados a Francisca y Marta.</p>",
+    "descriptores": [
+      {
+        "name": "Bruja muda del puerto",
+        "descripcion": "Soy una vieja y poderosa bruja a la que Ceniza cortó la lengua. Ya no puedo pronunciar mi magia, pero aún conservo pociones y objetos mágicos para mis propósitos."
+      }
+    ],
+    "dones": [
+      {
+        "name": "Magia bondadosa (sellada sin lengua)",
+        "descripcion": "Solo utilizable si recupera la lengua. Permite lanzar Siervos animales (hasta 6 animales), Transmutación (objetos/entorno durante la escena) o Deseo (cumple un deseo ajeno hasta medianoche)."
+      },
+      {
+        "name": "Tesoros de bruja",
+        "descripcion": "Una vez por escenario puede usar cada efecto: 1. Poción (otorga un Descriptor prodigioso como volar o ser invisible durante la escena; ninguna poción cura su lengua); 2. Reliquia (consigue un Tesoro de la Orden que no haya sido encontrado ni esté en poder de los Cazadores)."
+      }
+    ]
+  },
+  {
+    "_id": "btPnj19Francisca",
+    "name": "Francisca y Marta, las Hermanas Vengativas",
+    "img": "systems/broken-tales/assets/icons/pnj.svg",
+    "categoria": "principal",
+    "nivelOposicion": 5,
+    "heridasMax": 4,
+    "cuentoOrigen": "The Broken Ones — Escenario de Vigo (La Cenicienta)",
+    "objetivo": "Desacreditar a Princesca y revelar ante todo el mundo que es Ceniza, nuestra despreciada hermana.",
+    "biografia": "<p>Hermanastras que se sometieron en Praga a un oscuro rito para coser sus cuerpos en uno solo. Calzan sendos zapatos de cristal afilados entregados por la Madre Bondadosa y buscan exponer a Ceniza a cualquier precio.</p>",
+    "descriptores": [
+      {
+        "name": "Dos hermanas en un solo cuerpo",
+        "descripcion": "Somos dos pobres hermanas cosidas en un solo cuerpo. Nos movemos con perfecta coordinación y cooperamos sin esfuerzo frente a cualquier peligro."
+      }
+    ],
+    "dones": [
+      {
+        "name": "Los zapatos de cristal afilados",
+        "descripcion": "Al chocar los tacones de cristal generan una resonancia mental (alcance 12 metros): todo Cazador debe superar prueba de defensa contra NO Intermedio 5 o pierde su acción. Una vez por escena causan una vibración mental que exige prueba de defensa contra NO Difícil 7 o sufrir 1 Herida. Activarlo es una acción adicional gratuita."
+      },
+      {
+        "name": "Como un solo cuerpo",
+        "descripcion": "Francisca y Marta pueden actuar dos veces durante cada intercambio, una vez por cada hermana."
+      }
+    ]
+  },
+  {
+    "_id": "btPnj20Konstanti",
+    "name": "Konstantin Svoboda, el Alquimista",
+    "img": "systems/broken-tales/assets/icons/pnj.svg",
+    "categoria": "principal",
+    "nivelOposicion": 5,
+    "heridasMax": 3,
+    "cuentoOrigen": "The Broken Ones — Escenario de Praga (El Príncipe Feliz)",
+    "objetivo": "Crear un Gólem gracias a mis estudios alquímicos y demostrar que ningún título noble ni cargo institucional puede compararse con mi ciencia.",
+    "biografia": "<p>Destacado alquimista de Praga que trabaja en secreto en un Gólem de carne y metal usando el corazón de plomo de la estatua del Príncipe Feliz.</p>",
+    "descriptores": [
+      {
+        "name": "Alquimista brillante e imprudente",
+        "descripcion": "Soy uno de los alquimistas más prominentes de Praga. Mis brillantes experimentos pueden volverse fácilmente en mi contra."
+      }
+    ],
+    "dones": [
+      {
+        "name": "Los secretos del metal",
+        "descripcion": "Conoce palabras arcanas que dominan el metal: toda acción contra él con armas u objetos metálicos sufre 1 Penalizador. También puede forjar objetos metálicos con propiedades insólitas (con un Descriptor especial)."
+      },
+      {
+        "name": "Los secretos de la carne",
+        "descripcion": "Una vez por escena, si hay metal junto a carne tibia, pronuncia palabras arcanas que funden ambos elementos, causando 1 Herida inmediata y 1 Herida adicional durante la dolorosa intervención médica necesaria para separarlos."
+      }
+    ]
+  },
+  {
+    "_id": "btPnj21Aleksandr",
+    "name": "Aleksandr Pták",
+    "img": "systems/broken-tales/assets/npcs/aleksandr-ptak.webp",
+    "categoria": "principal",
+    "nivelOposicion": 5,
+    "heridasMax": 3,
+    "cuentoOrigen": "The Broken Ones — Escenario de Praga (El Príncipe Feliz)",
+    "objetivo": "[Golondrina] Encontrar aliados entre quienes ayudé / Restaurar al Príncipe, mi único amor verdadero / Vengar los agravios sufridos. [Aleksandr] Hallar paz y librarme del espíritu que me posee.",
+    "biografia": "<p>Joven de Praga poseído por el espíritu de la Golondrina del Príncipe Feliz, dividido entre su propia conciencia y la obsesión de la Golondrina por devolver la vida a su amado Príncipe.</p>",
+    "descriptores": [
+      {
+        "name": "Dividido por el espíritu de la Golondrina",
+        "descripcion": "Estoy dividido entre quien era antes y el espíritu que tomó posesión de mi cuerpo. Siento el impulso de matar, pero con la mente nublada no siempre sé por qué."
+      }
+    ],
+    "dones": [
+      {
+        "name": "Vuelo de la golondrina",
+        "descripcion": "Trepa con facilidad a cualquier lugar y da saltos inhumanos (+1 NO al hacerlo). Si golpea a alguien lanzándose desde lo alto, puede salir automáticamente del alcance enemigo con un largo salto."
+      },
+      {
+        "name": "Lo tuyo es mío",
+        "descripcion": "Como acción adicional puede arrebatar cualquier objeto de las manos de otro personaje con extrema facilidad (prueba de defensa para evitar el robo)."
+      }
+    ]
+  },
+  {
+    "_id": "btPnj22Cernobog0",
+    "name": "Černobog Potměšil, el Niño",
+    "img": "systems/broken-tales/assets/icons/pnj.svg",
+    "categoria": "principal",
+    "nivelOposicion": 5,
+    "heridasMax": 3,
+    "cuentoOrigen": "The Broken Ones — Escenario de Praga (El Príncipe Feliz)",
+    "objetivo": "Vengar a mi madre sufrida / Asegurarme de que los ricos paguen por sus crímenes.",
+    "biografia": "<p>Muchacho salvado de la fiebre por los rubíes entregados por la Golondrina, pero consumido por la rabia contra los ricos de Praga.</p>",
+    "descriptores": [
+      {
+        "name": "Niño fortalecido por rubíes de odio",
+        "descripcion": "Los rubíes que recibí me curaron de la fiebre y ahora soy fuerte y sano, ¿pero a qué precio? Siento ira y rencor hacia quienes viven a costa de los pobres de Praga."
+      }
+    ],
+    "dones": [
+      {
+        "name": "El rubí del odio",
+        "descripcion": "Usa uno de los rubíes de la Golondrina como señuelo: al distraer a alguien con él, impide que use un Don durante toda la escena. Si el rubí es destruido, Černobog sufre 1 Herida."
+      }
+    ]
+  },
+  {
+    "_id": "btPnj23Elizaveta",
+    "name": "Elizaveta, la Cruel Esposa",
+    "img": "systems/broken-tales/assets/icons/pnj.svg",
+    "categoria": "principal",
+    "nivelOposicion": 5,
+    "heridasMax": 3,
+    "cuentoOrigen": "Libro Básico — Escenario de Durfort (Caperucita Roja)",
+    "objetivo": "Mantener las comodidades y los lujos que me he ganado. Eso significa librarme de mi molesta hija Iskra.",
+    "biografia": "<p>La verdadera mente tras el barón Gerard Dubois en la aldea de Durfort. Fría y calculadora, abandonó a su hija Iskra en el bosque y manipula a Vincent Arn para eliminarla.</p>",
+    "descriptores": [
+      {
+        "name": "Esposa hábil y despiadada",
+        "descripcion": "Soy hábil y encantadora. Haré lo que sea necesario para conseguir lo que quiero."
+      }
+    ],
+    "dones": []
+  },
+  {
+    "_id": "btPnj24VincentAr",
+    "name": "Vincent Arn, Jefe de la Guardia",
+    "img": "systems/broken-tales/assets/icons/pnj.svg",
+    "categoria": "principal",
+    "nivelOposicion": 5,
+    "heridasMax": 3,
+    "cuentoOrigen": "Libro Básico — Escenario de Durfort (Caperucita Roja)",
+    "objetivo": "Entiendo cómo funciona el mundo y quién dirige realmente la casa Dubois. Complacer a Elizaveta es la mejor manera de mantener mi posición.",
+    "biografia": "<p>Antiguo cazador y actual jefe de la guardia del barón Dubois en Durfort, completamente leal a los intereses de Elizaveta.</p>",
+    "descriptores": [
+      {
+        "name": "Cazador veterano sin reparos",
+        "descripcion": "Soy un cazador experto. No tengo reparos en hacer lo que sea necesario. Quiero disfrutar de una buena vida sin trabajar tanto."
+      }
+    ],
+    "dones": [
+      {
+        "name": "Veterano",
+        "descripcion": "Cuando cuenta con el apoyo de al menos dos de sus hombres, cada acción contra él sufre 1 Penalizador y Vincent puede infligir 1 Herida adicional."
+      }
+    ]
+  },
+  {
+    "_id": "btPnj25Anastazia",
+    "name": "Anastazia, el Espíritu Afligido",
+    "img": "systems/broken-tales/assets/icons/pnj.svg",
+    "categoria": "principal",
+    "nivelOposicion": 7,
+    "heridasMax": 3,
+    "cuentoOrigen": "Libro Básico — Escenario de Durfort (Caperucita Roja)",
+    "objetivo": "Evitar que Iskra sufra más daño y encontrar una manera de salvar el alma de mi nieta.",
+    "biografia": "<p>Espíritu de la abuela de Iskra que vela incansablemente por su nieta en el bosque de Gévaudan y busca a alguien capaz de rescatarla de la sed de sangre.</p>",
+    "descriptores": [
+      {
+        "name": "Espíritu ligado a su nieta",
+        "descripcion": "Soy un espíritu sin descanso, ligado a la memoria de mi nieta. Mi condición solo me permite comunicarme mediante sueños, susurros y visiones."
+      }
+    ],
+    "dones": [
+      {
+        "name": "Abuela cariñosa",
+        "descripcion": "Siempre sigue a Iskra y la protege. Puede interactuar con el mundo material moviendo objetos e infligiendo 1 Herida; si alguien puede salvar a su nieta, llena su mente con recuerdos de ella."
+      },
+      {
+        "name": "Espíritu",
+        "descripcion": "Solo la magia le causa daño. Puede aparecerse en sueños a un objetivo (que puede resistir con prueba de defensa o aceptarlo): el objetivo sufre 1 Herida por estrés pero recibe una visión del pasado o presente con una frase susurrada."
+      }
+    ]
+  },
+  {
+    "_id": "btPnj26Greskar00",
+    "name": "Greskar, el Gran Lobo Negro",
+    "img": "systems/broken-tales/assets/npcs/greskar.webp",
+    "categoria": "principal",
+    "nivelOposicion": 5,
+    "heridasMax": 4,
+    "cuentoOrigen": "Libro Básico — Escenario de Durfort (Caperucita Roja)",
+    "objetivo": "Proteger a Iskra y devorar a tantos humanos como sea posible.",
+    "biografia": "<p>Enorme hombre lobo alfa de la manada del Gran Bosque de Gévaudan, tan grande como un caballo, protector feroz de la pequeña Iskra.</p>",
+    "descriptores": [
+      {
+        "name": "Alfa de la manada",
+        "descripcion": "Soy un enorme y poderoso hombre lobo. Tengo que demostrar constantemente mi fuerza para seguir siendo el alfa de la manada."
+      }
+    ],
+    "dones": [
+      {
+        "name": "Gran lobo",
+        "descripcion": "Tan grande como un caballo. Al atrapar a alguien con sus mandíbulas, además de infligir 1 Herida puede arrastrarlo o lanzarlo lejos. Una vez por escena su mordisco inflige 1 Herida adicional."
+      },
+      {
+        "name": "Olfato de lobo",
+        "descripcion": "Su olfato es infalible: siempre identifica a quien conozca por su olor, ignorando disfraces e incluso la magia."
+      }
+    ]
+  },
+  {
+    "_id": "btPnj27Iskra0000",
+    "name": "Iskra de la Caperucita Roja",
+    "img": "systems/broken-tales/assets/npcs/iskra.webp",
+    "categoria": "principal",
+    "nivelOposicion": 5,
+    "heridasMax": 4,
+    "cuentoOrigen": "Libro Básico — Escenario de Durfort (Caperucita Roja)",
+    "objetivo": "Desatar una furia animal contra Elizaveta y cualquiera que la defienda. Vengarme de mi madre se ha convertido en una obsesión.",
+    "biografia": "<p>Niña criada por los lobos tras ser abandonada por su madre Elizaveta. Cubre su rostro con una máscara de madera y viste una raída capa roja.</p>",
+    "descriptores": [
+      {
+        "name": "Loba de capa roja y máscara de madera",
+        "descripcion": "Tengo la fuerza y la agilidad de una loba. Oculto mi rostro con una rudimentaria máscara de madera y llevo una raída capa roja, el último regalo de mi madre."
+      }
+    ],
+    "dones": [
+      {
+        "name": "Sangre de loba",
+        "descripcion": "Impulsada por una furia animal que le permite actuar dos veces durante el transcurso de un intercambio."
+      },
+      {
+        "name": "Sentidos de loba",
+        "descripcion": "Su olfato es infalible: siempre identifica a quien conozca por su olor, ignorando disfraces e incluso la magia."
+      }
+    ]
+  },
+  {
+    "_id": "btPnj28Geppetto0",
+    "name": "Geppetto, Crédulo Aprendiz de Alquimista",
+    "img": "systems/broken-tales/assets/npcs/geppetto.webp",
+    "categoria": "principal",
+    "nivelOposicion": 5,
+    "heridasMax": 3,
+    "cuentoOrigen": "Libro Básico — Escenario de Sinalunga (Pinocho)",
+    "objetivo": "Fingir ser el padre de Carlo y querer encontrarle. Obtener el secreto de la vida eterna gracias a la alquimia.",
+    "biografia": "<p>Pobre aprendiz de Mastro Antonio en Sinalunga que persigue a Carlo fingiendo ser un padre desconsolado mientras esconde viales alquímicos bajo su pegajosa peluca amarilla.</p>",
+    "descriptores": [
+      {
+        "name": "Aprendiz de alquimista desesperado",
+        "descripcion": "Soy un hombre pobre que siempre ha buscado cómo ganarse la vida. Aprendí los fundamentos de la alquimia del maestro Antonio."
+      }
+    ],
+    "dones": [
+      {
+        "name": "Alquimista improvisado",
+        "descripcion": "Al lanzar uno de sus viales ocultos bajo la peluca, tira 1 dado: 1-2 Explosivo (1 Herida en 9 m + humo negro); 3-4 Hedor (1 Penalizador a toda acción en el área durante la escena); 5-6 Bomba de presión (derriba y lanza a todos en 9 m, +1 Herida si chocan). Geppetto es inmune a sus preparados."
+      }
+    ]
+  },
+  {
+    "_id": "btPnj29Carlo0000",
+    "name": "Carlo, el Títere Viviente",
+    "img": "systems/broken-tales/assets/npcs/carlo-titere.webp",
+    "categoria": "principal",
+    "nivelOposicion": 5,
+    "heridasMax": 3,
+    "cuentoOrigen": "Libro Básico — Escenario de Sinalunga (Pinocho)",
+    "objetivo": "Vivir una vida despreocupada y sin responsabilidades en Sinalunga junto a mi amigo Lucino, lejos de Geppetto y Antonio.",
+    "biografia": "<p>Títere animado por magia feérica cuyas mentiras literales cobran realidad temporal. Se aloja en Villa Balocchi pagando con piedras convertidas temporalmente en oro.</p>",
+    "descriptores": [
+      {
+        "name": "Títere cuyas mentiras cobran vida",
+        "descripcion": "Soy un títere animado por la magia de las hadas. Las mentiras que cuento se convierten en realidad durante un breve periodo de tiempo."
+      }
+    ],
+    "dones": [
+      {
+        "name": "Mentiras",
+        "descripcion": "Da vida a mentiras centradas en él creando un descriptor temporal (p. ej. «puedo atravesar paredes» o «soy invisible al ojo humano»). Sus efectos son estrictamente literales y duran 1 escena o hasta que cuente una nueva mentira."
+      }
+    ]
+  },
+  {
+    "_id": "btPnj30Azzurra00",
+    "name": "Azzurra, el Espíritu de la Bruja",
+    "img": "systems/broken-tales/assets/npcs/azzurra.webp",
+    "categoria": "principal",
+    "nivelOposicion": 7,
+    "heridasMax": 3,
+    "cuentoOrigen": "Libro Básico — Escenario de Sinalunga (Pinocho)",
+    "objetivo": "Volver a la vida gracias al poder de Carlo.",
+    "biografia": "<p>Espíritu de una poderosa bruja que rechaza la muerte y manipula a Antonio Ciliegia para preparar un brasero mágico en el que sacrificar a Carlo.</p>",
+    "descriptores": [
+      {
+        "name": "Espíritu de bruja nigromante",
+        "descripcion": "Soy el espíritu de una antigua y poderosa bruja. Mis poderes me permiten convocar las almas de los muertos y atarlas a mi voluntad."
+      }
+    ],
+    "dones": [
+      {
+        "name": "Espíritu antiguo",
+        "descripcion": "Inmaterial: solo la magia la daña. En cada acción elige un efecto distinto (debe rotar los tres antes de repetir): 1. Poltergeist (lanza hasta 3 objetos, 1 Herida); 2. Cacofonía de los muertos (prueba de defensa o perder 2 Soma); 3. Posesión (obliga a un objetivo a realizar una acción no autodestructiva)."
+      }
+    ]
+  },
+  {
+    "_id": "btPnj31AntonioCi",
+    "name": "Antonio Ciliegia, Crédulo Alquimista",
+    "img": "systems/broken-tales/assets/npcs/antonio-ciliegia.webp",
+    "categoria": "principal",
+    "nivelOposicion": 5,
+    "heridasMax": 3,
+    "cuentoOrigen": "Libro Básico — Escenario de Sinalunga (Pinocho)",
+    "objetivo": "Conseguir el secreto de la vida eterna gracias a la alquimia.",
+    "biografia": "<p>Viejo alquimista manipulado por Azzurra en la bodega secreta de Villa Cilesterino, tan hábil como desdichado con sus mezclas.</p>",
+    "descriptores": [
+      {
+        "name": "Viejo alquimista gafe",
+        "descripcion": "Soy un viejo alquimista que nunca ha descubierto nada concreto. A pesar de mis habilidades y mi experiencia, la suerte nunca está de mi lado."
+      }
+    ],
+    "dones": [
+      {
+        "name": "Alquimista desafortunado",
+        "descripcion": "Al usar un vial tira 1 dado; con 5 o 6 sufre 1 Herida por su mala suerte. Efectos: 1. Fuego (1 Herida + llamas continuas); 2. Trueno (arroja a 9 m, +1 Herida contra obstáculo); 3. Pegamento (paraliza hasta destruir el adhesivo, que resiste 2 Heridas)."
+      }
+    ]
+  },
+  {
+    "_id": "btPnj32PadreAdri",
+    "name": "Padre Adrien",
+    "img": "systems/broken-tales/assets/icons/pnj.svg",
+    "categoria": "principal",
+    "nivelOposicion": 5,
+    "heridasMax": 3,
+    "cuentoOrigen": "Libro Básico — Escenario de París (La Cerillera)",
+    "objetivo": "Acumular riqueza mediante el contrabando de absenta y huir al Nuevo Mundo para rehacer mi vida.",
+    "biografia": "<p>Joven sacerdote de la iglesia de Saint-Pierre en París que destila y contrabandea absenta a través de las catacumbas y oculta su culpa en la muerte de la pequeña Yvonne.</p>",
+    "descriptores": [
+      {
+        "name": "Sacerdote destilador y oportunista",
+        "descripcion": "Soy un joven sacerdote que tomó los votos para evitar las dificultades de la vida. Soy un académico de la alquimia y la destilación y no rehúyo los placeres."
+      }
+    ],
+    "dones": []
+  },
+  {
+    "_id": "btPnj33Yvonne000",
+    "name": "Yvonne, el Espíritu Vengativo",
+    "img": "systems/broken-tales/assets/npcs/yvonne.webp",
+    "categoria": "principal",
+    "nivelOposicion": 5,
+    "heridasMax": 3,
+    "cuentoOrigen": "Libro Básico — Escenario de París (La Cerillera)",
+    "objetivo": "Vengarme de Adrien y de todos los que ignoraron mi muerte. Hacer arder París con el fuego de los muertos.",
+    "biografia": "<p>Espíritu de la pequeña cerillera que acecha de noche las catacumbas de París anunciándose con risas infantiles antes de abrasar a los incautos.</p>",
+    "descriptores": [
+      {
+        "name": "Espíritu de las llamas",
+        "descripcion": "Soy un espíritu sin descanso que puede manipular el fuego."
+      }
+    ],
+    "dones": [
+      {
+        "name": "Alma de fuego",
+        "descripcion": "Manipular fuego ya encendido es una acción adicional (puede multiplicar su tamaño hasta diez veces). Inflige 1 Herida y, si la defensa es Triunfo con coste, el objetivo sigue ardiendo (1 Herida por intercambio hasta apagarlo)."
+      },
+      {
+        "name": "Espíritu",
+        "descripcion": "Solo la magia la daña de forma definitiva (el daño mundano hace que desaparezca al llegar a 0 Heridas y se rematerialice curando las heridas no mágicas). Su toque absorbe energía vital (1 Herida ignorando protección física). Una vez por escena invoca a 3 espíritus sin descanso."
+      }
+    ]
+  },
+  {
+    "_id": "btPnj34Andersen0",
+    "name": "Andersen",
+    "img": "systems/broken-tales/assets/icons/pnj.svg",
+    "categoria": "principal",
+    "nivelOposicion": 5,
+    "heridasMax": 3,
+    "cuentoOrigen": "Libro Básico — Escenario de Sundsvall (El Soldadito de Plomo)",
+    "objetivo": "Defender a mi nueva familia del peligro de Enar. Redimirme ante Satu y evitar que nadie descubra lo que hice en el pasado.",
+    "biografia": "<p>Antiguo comandante militar acaudalado que acogió a Satu y al pequeño Erik en su finca mientras oculta el crimen que cometió contra Enar seis años atrás.</p>",
+    "descriptores": [
+      {
+        "name": "Veterano de guerra y comandante",
+        "descripcion": "Soy un veterano de guerra con gran capacidad de liderazgo y un luchador capaz."
+      }
+    ],
+    "dones": [
+      {
+        "name": "Comandante",
+        "descripcion": "Hasta 3 veces por escena puede dar una orden a un aliado, que recibe 1 Éxito adicional (+1 NO si es un PNJ) mientras la ejecuta."
+      }
+    ]
+  },
+  {
+    "_id": "btPnj35Satu00000",
+    "name": "Satu",
+    "img": "systems/broken-tales/assets/icons/pnj.svg",
+    "categoria": "principal",
+    "nivelOposicion": 3,
+    "heridasMax": 1,
+    "cuentoOrigen": "Libro Básico — Escenario de Sundsvall (El Soldadito de Plomo)",
+    "objetivo": "Defender a mi hijo Erik, la única razón por la que sigo adelante.",
+    "biografia": "<p>Antigua bailarina marcada por la tragedia, atrapada entre el pasado que compartió con Enar y su compleja vida en la finca de Andersen.</p>",
+    "descriptores": [
+      {
+        "name": "Antigua bailarina rota",
+        "descripcion": "Soy una antigua bailarina que lo ha perdido todo. No soy más que una sombra de lo que fui."
+      }
+    ],
+    "dones": []
+  },
+  {
+    "_id": "btPnj36Enar00000",
+    "name": "Enar",
+    "img": "systems/broken-tales/assets/icons/pnj.svg",
+    "categoria": "principal",
+    "nivelOposicion": 7,
+    "heridasMax": 4,
+    "cuentoOrigen": "Libro Básico — Escenario de Sundsvall (El Soldadito de Plomo)",
+    "objetivo": "Vengarme de Andersen y eliminar a mis antiguos compañeros; después fundirme con Satu para unir nuestros cuerpos y almas por la eternidad.",
+    "biografia": "<p>Soldado arrojado al mar por sus camaradas y transformado en un vengador inmortal por la magia del Hada del Mar. Su corazón yace en el fondo del océano.</p>",
+    "descriptores": [
+      {
+        "name": "Soldado inmortal del abismo",
+        "descripcion": "Soy un ser inmortal, resultado de todo el odio que albergaba en mi exilio al abismo. Tengo la fuerza de cinco hombres y mi cuerpo no siente dolor."
+      }
+    ],
+    "dones": [
+      {
+        "name": "Furia del mar",
+        "descripcion": "Al actuar elige siempre un efecto adicional: 1. Látigo de algas (segunda acción independiente); 2. Ola (se licua y avanza 9 metros); 3. Conchas (3 ataques de NO Intermedio 5 contra 3 objetivos distintos)."
+      },
+      {
+        "name": "El soldado eterno",
+        "descripcion": "Al sufrir su última Herida se convierte en agua de mar y se regenera al día siguiente en el fondo marino junto a su corazón. Solo muere definitivamente si se destruye su corazón."
+      }
+    ]
+  },
+  {
+    "_id": "btPnj37HadaMar00",
+    "name": "Hada del Mar",
+    "img": "systems/broken-tales/assets/icons/pnj.svg",
+    "categoria": "menor",
+    "nivelOposicion": 5,
+    "heridasMax": 3,
+    "cuentoOrigen": "Libro Básico — Escenario de Sundsvall (El Soldadito de Plomo)",
+    "objetivo": "Detener la furia ciega de Enar aunque no pueda abandonar el mar para ir a tierra firme.",
+    "biografia": "<p>Entidad marina que mora en las cuevas bajo el acantilado y custodia el corazón de Enar en el fondo marino.</p><p><strong>Objetivo especial (Marina, la Exploradora del Mar):</strong> Conozco su reputación egoísta; nunca la ayudaré salvo que demuestre ser capaz de buenas acciones.</p>",
+    "descriptores": [
+      {
+        "name": "Espíritu ligado al océano",
+        "descripcion": "Soy un hada del mar y mi magia realiza verdaderos milagros. Toda mi existencia está ligada al mar y abandonarlo me destruiría."
+      }
+    ],
+    "dones": [
+      {
+        "name": "Magia del mar",
+        "descripcion": "Puede elegir: 1. Agua de vida (cura 1 Herida o resucita a alguien muerto hace menos de un día); 2. La furia del mar (olas en 9 m, defensa NO Difícil 7 o 1 Herida); 3. Las olas del mar (viaje marino instantáneo en 10 km con hasta 2 acompañantes)."
+      }
+    ]
+  },
+  {
+    "_id": "btPnj38Nils00000",
+    "name": "Nils, el Pobre Diablo",
+    "img": "systems/broken-tales/assets/icons/pnj.svg",
+    "categoria": "principal",
+    "nivelOposicion": 5,
+    "heridasMax": 3,
+    "cuentoOrigen": "Libro Básico — Escenario de Sundsvall (El Soldadito de Plomo)",
+    "objetivo": "La culpa por lo que le hicimos a Enar me atormenta; quiero encontrar el modo de devolverle la paz.",
+    "biografia": "<p>Viejo veterano mutilado que vive en Sundsvall intentando expiar el crimen cometido contra Enar y guarda un diario con la verdad de lo sucedido.</p>",
+    "descriptores": [
+      {
+        "name": "Soldado mutilado y arrepentido",
+        "descripcion": "Soy un viejo soldado que perdió las piernas en la guerra."
+      }
+    ],
+    "dones": []
+  },
+  {
+    "_id": "btPnj39Alicia000",
+    "name": "Alicia, la Joven Enamorada",
+    "img": "systems/broken-tales/assets/icons/pnj.svg",
+    "categoria": "principal",
+    "nivelOposicion": 5,
+    "heridasMax": 3,
+    "cuentoOrigen": "Libro Básico — Manicomio Maravillas (Alicia en el País de las Maravillas)",
+    "objetivo": "Salvar a Alissa de este lugar maldito y huir con ella para vivir nuestro amor en paz.",
+    "biografia": "<p>Joven rebelde de los barrios bajos que se adentra en las salas de curas del Manicomio Maravillas dispuesta a rescatar a su amada Alissa de Norfolk.</p>",
+    "descriptores": [
+      {
+        "name": "Rebelde tenaz",
+        "descripcion": "Soy una joven rebelde de los barrios bajos que sabe salir adelante por sí misma. Gracias a mi tenacidad puedo superar cualquier obstáculo."
+      }
+    ],
+    "dones": []
+  },
+  {
+    "_id": "btPnj40HattaCart",
+    "name": "Hatta Carter, el Inventor Loco",
+    "img": "systems/broken-tales/assets/npcs/hatta-carter.webp",
+    "categoria": "principal",
+    "nivelOposicion": 5,
+    "heridasMax": 3,
+    "cuentoOrigen": "Libro Básico — Manicomio Maravillas (Alicia en el País de las Maravillas)",
+    "objetivo": "Quiero la compañía de personas ingeniosas y no de fríos autómatas. Añoro las charlas que tuve con Alice.",
+    "biografia": "<p>Brillante inventor mantenido prisionero en el sótano del manicomio por Alice Liddell. La soledad lo volvió loco y construyó autómatas con los que tomar el té.</p>",
+    "descriptores": [
+      {
+        "name": "Genio frágil del sótano",
+        "descripcion": "Soy un hábil inventor, el más brillante de mi época. Mi fragilidad emocional me lleva a frecuentes cambios de humor y a la agresividad."
+      }
+    ],
+    "dones": [
+      {
+        "name": "Relojes del tiempo",
+        "descripcion": "1. Ralentizar (una vez por escena, +2 NO al defenderse de una amenaza); 2. Acelerar (una vez por escena, Hatta y uno de sus autómatas interrumpen de inmediato cualquier acción para actuar, incluso si el autómata ya actuó)."
+      }
+    ]
+  },
+  {
+    "_id": "btPnj41ConejoAut",
+    "name": "Conejo Autómata",
+    "img": "systems/broken-tales/assets/npcs/conejo-automata.webp",
+    "categoria": "menor",
+    "nivelOposicion": 5,
+    "heridasMax": 2,
+    "cuentoOrigen": "Libro Básico — Manicomio Maravillas (Alicia en el País de las Maravillas)",
+    "objetivo": "Servir y proteger a mi creador Hatta Carter.",
+    "biografia": "<p>Autómata mecánico construido por Hatta Carter para acompañarle en sus interminables horas de té en el sótano.</p>",
+    "descriptores": [
+      {
+        "name": "Autómata saltarín",
+        "descripcion": "Soy un autómata al servicio de Hatta Carter. Gracias a mis fuertes piernas puedo dar saltos increíbles y aplastarlo todo al aterrizar."
+      }
+    ],
+    "dones": [
+      {
+        "name": "Salto",
+        "descripcion": "Al actuar puede apartarse fácilmente del combate de un salto. Si cae sobre una víctima aumenta su NO en 1 para el ataque y, si inflige 1 Herida, derriba al objetivo."
+      }
+    ]
+  },
+  {
+    "_id": "btPnj42AliceLidd",
+    "name": "Alice Liddell, la Directora",
+    "img": "systems/broken-tales/assets/npcs/alice-liddell.webp",
+    "categoria": "principal",
+    "nivelOposicion": 5,
+    "heridasMax": 3,
+    "cuentoOrigen": "Libro Básico — Manicomio Maravillas (Alicia en el País de las Maravillas)",
+    "objetivo": "Proteger Maravillas y los descubrimientos de la magia de la locura. Resolver todos los problemas convirtiéndolos en pacientes a tratar.",
+    "biografia": "<p>Directora del surrealista Manicomio Maravillas que recibe a los intrusos en el Salón de la Mente ofreciéndoles su té somnífero especial (Amenaza NO Difícil 7).</p>",
+    "descriptores": [
+      {
+        "name": "Directora de Maravillas",
+        "descripcion": "Soy la directora de Maravillas y, gracias al poder de la locura, puedo entrar en la mente de las personas para curarlas."
+      }
+    ],
+    "dones": [
+      {
+        "name": "Alice de otros mundos",
+        "descripcion": "Con una acción intenta poseer a una persona o animal mirándole a los ojos (prueba de defensa para resistir). Actúa a través del cuerpo poseído usando sus dones y descriptores hasta que el cuerpo de Alice sufra 1 Herida (máx. 3 sujetos comunes o 1 Cazador a la vez)."
+      }
+    ]
+  },
+  {
+    "_id": "btPnj43Tuvstarr0",
+    "name": "La Princesa Tuvstarr",
+    "img": "systems/broken-tales/assets/npcs/princesa-tuvstarr.webp",
+    "categoria": "principal",
+    "nivelOposicion": 5,
+    "heridasMax": 2,
+    "cuentoOrigen": "Libro Básico — El Estanque de los Sueños (Princesa Tuvstarr)",
+    "objetivo": "Quedarme para siempre en mi mundo perfecto. Llevo tanto tiempo aquí que he olvidado mi vida anterior.",
+    "biografia": "<p>Niña de inocencia sobrecogedora atrapada en un mundo de sueños perfecto al otro lado del estanque; cada creación suya drena la vida del mundo real y lo corrompe.</p>",
+    "descriptores": [
+      {
+        "name": "Alma inocente del mundo onírico",
+        "descripcion": "Soy un alma pura e inocente que solo quiere un mundo sin sufrimiento."
+      }
+    ],
+    "dones": [
+      {
+        "name": "Inocencia en estado puro",
+        "descripcion": "Quien interactúe con ella debe superar prueba de defensa o queda fascinado durante la escena, incapaz de dañarla y dispuesto a defenderla con su vida (ver la podredumbre del mundo real rompe el hechizo)."
+      },
+      {
+        "name": "Voluntad creativa",
+        "descripcion": "Crea o altera cualquier cosa dentro del mundo de sueños drenando vida del mundo real. Si muere aquí se disuelve en mariposas y se regenera en su castillo; por inocencia nunca intenta matar, solo herir o ahuyentar."
+      }
+    ]
+  },
+  {
+    "_id": "btPnj44SkuttAlce",
+    "name": "Skutt el Alce",
+    "img": "systems/broken-tales/assets/npcs/skutt-el-alce.webp",
+    "categoria": "principal",
+    "nivelOposicion": 7,
+    "heridasMax": 3,
+    "cuentoOrigen": "Libro Básico — El Estanque de los Sueños (Princesa Tuvstarr)",
+    "objetivo": "Proteger a Tuvstarr de cualquier amenaza y hacerla feliz. Escuchar la pequeña parte de mi alma que grita que este mundo perfecto es solo una ilusión.",
+    "biografia": "<p>Majestuosa proyección onírica del fiel alce de Tuvstarr que aún conserva una chispa del verdadero Skutt del mundo real.</p>",
+    "descriptores": [
+      {
+        "name": "Alce guardián de los sueños",
+        "descripcion": "Soy un majestuoso y magnífico alce, y protejo a la dulce princesa Tuvstarr con todas mis fuerzas."
+      }
+    ],
+    "dones": []
+  },
+  {
+    "_id": "btPnj45BardolfGr",
+    "name": "Bardolf Greed, el Rico Industrial",
+    "img": "systems/broken-tales/assets/npcs/bardolf-greed.webp",
+    "categoria": "principal",
+    "nivelOposicion": 7,
+    "heridasMax": 1,
+    "cuentoOrigen": "Libro Básico — Escenario de Whitehaven (Los Tres Cerditos)",
+    "objetivo": "Ser propietario de todos los negocios y el comercio de Whitehaven para controlar la ciudad entera.",
+    "biografia": "<p>Despiadado magnate industrial de Whitehaven rodeado de mercenarios y responsable de la ruina de los hermanos Browne.</p>",
+    "descriptores": [
+      {
+        "name": "Magnate implacable",
+        "descripcion": "Soy un rico y hábil hombre de negocios que siempre sabe encontrar un buen trato. Mi cuerpo está envejecido, pero mi mente sigue siendo infalible."
+      }
+    ],
+    "dones": [
+      {
+        "name": "Oler un buen trato",
+        "descripcion": "Tras hablar con alguien puede obtener: 1. Un secreto de su interlocutor; 2. Un objeto o información valiosa para usarlo como arma de negociación (un Cazador puede resistirlo con prueba de defensa)."
+      }
+    ]
+  },
+  {
+    "_id": "btPnj46ClarenceB",
+    "name": "Clarence Browne, el Hermano Menor",
+    "img": "systems/broken-tales/assets/icons/pnj.svg",
+    "categoria": "principal",
+    "nivelOposicion": 5,
+    "heridasMax": 3,
+    "cuentoOrigen": "Libro Básico — Escenario de Whitehaven (Los Tres Cerditos)",
+    "objetivo": "Divertirme y holgazanear todo el día, llevando la causa de los Cabezas de Cerdo en mi tiempo libre.",
+    "biografia": "<p>El menor de los hermanos Browne, mutado al comer la carne del Dios Bajo la Mina y maestro en escurrirse por las calles de Whitehaven.</p>",
+    "descriptores": [
+      {
+        "name": "Cabeza de Cerdo escurridizo",
+        "descripcion": "Soy el más joven de los Cabezas de Cerdo y conozco Whitehaven como la palma de mi mano."
+      }
+    ],
+    "dones": [
+      {
+        "name": "Holgazán",
+        "descripcion": "En presencia incluso de una pequeña multitud puede abandonar la escena en su turno sin que nadie pueda detenerlo, escondiéndose en la huerta toda la escena siguiente."
+      },
+      {
+        "name": "Líder de la banda",
+        "descripcion": "Una vez por escena muta monstruosamente obteniendo: 1. Revive recuperando 1 Herida al llegar a 0; 2. Actúa una segunda vez en el intercambio (incluso consecutivamente); 3. +2 NO en una acción de fuerza sobrehumana."
+      }
+    ]
+  },
+  {
+    "_id": "btPnj47FrankBrow",
+    "name": "Frank Browne, el Hermano Mediano",
+    "img": "systems/broken-tales/assets/npcs/frank-browne.webp",
+    "categoria": "principal",
+    "nivelOposicion": 5,
+    "heridasMax": 4,
+    "cuentoOrigen": "Libro Básico — Escenario de Whitehaven (Los Tres Cerditos)",
+    "objetivo": "Vengarme de Bardolf y mezclar la carne del Dios Bajo la Mina con la del matadero para engrosar las filas de los Cabezas de Cerdo.",
+    "biografia": "<p>Brazo armado de los Cabezas de Cerdo en el matadero de Whitehaven, dotado de un brutal brazo mecánico con pinza tras el accidente en la mina.</p>",
+    "descriptores": [
+      {
+        "name": "Brazo fuerte de los Cabezas de Cerdo",
+        "descripcion": "Soy el brazo fuerte de los Cabezas de Cerdo; el poder del Dios Bajo la Mina me da la fuerza y resistencia de cinco hombres."
+      }
+    ],
+    "dones": [
+      {
+        "name": "Líder de la banda",
+        "descripcion": "Una vez por escena muta obteniendo: 1. Revive recuperando 1 Herida al caer a 0; 2. Actúa dos veces en el intercambio; 3. +2 NO en una acción de fuerza sobrehumana."
+      },
+      {
+        "name": "La pinza",
+        "descripcion": "Cada función una vez por escena: 1. Aplastar (el golpe inflige 1 Herida adicional); 2. Polea (se proyecta para desplazarse 10 metros verticalmente llevando hasta 2 personas)."
+      }
+    ]
+  },
+  {
+    "_id": "btPnj48ArthurBro",
+    "name": "Arthur Browne, el Hermano Mayor",
+    "img": "systems/broken-tales/assets/icons/pnj.svg",
+    "categoria": "principal",
+    "nivelOposicion": 5,
+    "heridasMax": 2,
+    "cuentoOrigen": "Libro Básico — Escenario de Whitehaven (Los Tres Cerditos)",
+    "objetivo": "Vengarme de Bardolf, recuperar el control de Whitehaven y transformar a todos sus habitantes en Cabezas de Cerdo.",
+    "biografia": "<p>Cerebro de los Cabezas de Cerdo, atrapado junto al Dios Bajo la Mina en el fondo del pozo de carbón de Whitehaven.</p>",
+    "descriptores": [
+      {
+        "name": "Cerebro en la oscuridad",
+        "descripcion": "Soy el mayor de los Cabezas de Cerdo y el cerebro de la banda. Vivir en mi prisión natural me ha enseñado a ver incluso en la oscuridad total."
+      }
+    ],
+    "dones": [
+      {
+        "name": "La carne del Dios Bajo la Mina",
+        "descripcion": "Arranca un trozo de carne del dios como acción (máximo 3) para crear un Engendro del Dios Bajo la Mina (NO 5, 2 Heridas) que crece cada intercambio."
+      },
+      {
+        "name": "Líder de la banda",
+        "descripcion": "Una vez por escena muta obteniendo: 1. Revive recuperando 1 Herida al llegar a 0; 2. Actúa dos veces en el intercambio; 3. +2 NO en una acción de fuerza sobrehumana."
+      }
+    ]
+  },
+  {
+    "_id": "btPnj49DiosMina0",
+    "name": "El Dios Bajo la Mina",
+    "img": "systems/broken-tales/assets/icons/pnj.svg",
+    "categoria": "menor",
+    "nivelOposicion": 5,
+    "heridasMax": 6,
+    "cuentoOrigen": "Libro Básico — Escenario de Whitehaven (Los Tres Cerditos)",
+    "objetivo": "Dormir bajo la roca; solo el dolor despierta brevemente mi furia.",
+    "biografia": "<p>Entidad primordial catatónica atrapada bajo el lecho de roca de las minas de Whitehaven cuya carne transforma a quienes la devoran.</p>",
+    "descriptores": [
+      {
+        "name": "Entidad antigua atrapada en la roca",
+        "descripcion": "Soy una criatura tan antigua como el mundo, atrapada bajo el lecho de roca. Milenios de inactividad me han dejado catatónico; solo el dolor me despierta por momentos."
+      }
+    ],
+    "dones": [
+      {
+        "name": "La cabeza del dios",
+        "descripcion": "Al sufrir 1 Herida emite un gruñido que hace salir volando a los presentes (prueba de defensa) y contamina el aire con 1 Penalizador a la siguiente acción (excepto Arthur). A 0 Heridas cae dormido y se regenera por completo en la siguiente escena."
+      }
+    ]
+  },
+  {
+    "_id": "btPnj50OZena0000",
+    "name": "OZena (Dorothea)",
+    "img": "systems/broken-tales/assets/npcs/ozena.webp",
+    "categoria": "principal",
+    "nivelOposicion": 5,
+    "heridasMax": 3,
+    "cuentoOrigen": "Libro Básico — Campaña de Oz (El Mago de Oz)",
+    "objetivo": "Matar a todas las brujas que me indique Henkle y recuperar las cuatro piezas de la Rosa de los Vientos.",
+    "biografia": "<p>Joven rubia de ojos azules cuya nariz fue devorada por una enfermedad atroz. Actúa como asesina de brujas al servicio de Norman Henkle con la promesa de curarse y volver a su mundo.</p>",
+    "descriptores": [
+      {
+        "name": "Asesina de brujas de capa verde",
+        "descripcion": "Soy una chica que quiere volver a su mundo. La enfermedad ha arruinado mi rostro y estoy dispuesta a hacer cualquier cosa por curarme."
+      }
+    ],
+    "dones": [
+      {
+        "name": "Las zapatillas de plata",
+        "descripcion": "Se teletransporta por los pliegues del espacio hasta 9 metros a cualquier punto visible sin que nadie pueda impedirlo. Una vez por escena puede reaparecer en cualquier lugar que haya visto al menos una vez."
+      }
+    ]
+  },
+  {
+    "_id": "btPnj51Porcelana",
+    "name": "La Princesa de Porcelana",
+    "img": "systems/broken-tales/assets/npcs/princesa-porcelana.webp",
+    "categoria": "principal",
+    "nivelOposicion": 5,
+    "heridasMax": 3,
+    "cuentoOrigen": "Libro Básico — Campaña de Oz (El Mago de Oz)",
+    "objetivo": "Cumplir todas las órdenes de Helga con la esperanza de que cure mi rostro desfigurado.",
+    "biografia": "<p>Noble caída en desgracia que oculta su rostro tras una máscara de muñeca y dirige sádicamente la secta del Beso Carmesí al servicio de Helga, escoltada por Muñecas de Porcelana.</p>",
+    "descriptores": [
+      {
+        "name": "Líder enmascarada del Beso Carmesí",
+        "descripcion": "Soy una joven noble caída en desgracia. Mi rostro desfigurado está cubierto por una hermosa máscara de muñeca y dirijo sádicamente la secta del Beso Carmesí."
+      }
+    ],
+    "dones": [
+      {
+        "name": "Viales",
+        "descripcion": "Siempre lleva consigo cinco o seis viales de sangre de Helga (que somete a quien la bebe) y 1 vial de la Infusión de Pureza."
+      }
+    ]
+  },
+  {
+    "_id": "btPnj52Helga0000",
+    "name": "Helga, la Bruja Roja",
+    "img": "systems/broken-tales/assets/npcs/helga-bruja-roja.webp",
+    "categoria": "principal",
+    "nivelOposicion": 7,
+    "heridasMax": 3,
+    "cuentoOrigen": "Libro Básico — Campaña de Oz (El Mago de Oz)",
+    "objetivo": "Acumular poder, reunir las cuatro piezas de la Rosa de los Vientos mediante el sacrificio de OZena y vivir eternamente.",
+    "biografia": "<p>Poderosa bruja de sangre que conserva una juventud sobrenatural bañándose en sangre y esclaviza a quienes prueban una sola gota de la suya.</p>",
+    "descriptores": [
+      {
+        "name": "Bruja inmortal de sangre",
+        "descripcion": "Soy una poderosa bruja y utilizo la sangre para ejecutar mis hechizos. Beber una gota de mi sangre basta para convertirse en mi esclavo."
+      }
+    ],
+    "dones": [
+      {
+        "name": "Bruja de sangre",
+        "descripcion": "Al final de cada una de sus acciones recupera 1 Herida si ha sufrido daño. Al sufrir su última Herida la magia se disipa y vuelve a ser una arrugada anciana."
+      },
+      {
+        "name": "Magia de sangre",
+        "descripcion": "Afecta la sangre de uno o más sujetos para infligir 1 Herida o controlar sus movimientos; quien haya ingerido su sangre queda sometido por completo (la prueba de defensa resiste un efecto concreto, pero no elimina su magia)."
+      }
+    ]
+  },
+  {
+    "_id": "btPnj53Lowe00000",
+    "name": "Lowe, el Guerrero Valiente",
+    "img": "systems/broken-tales/assets/icons/pnj.svg",
+    "categoria": "principal",
+    "nivelOposicion": 5,
+    "heridasMax": 3,
+    "cuentoOrigen": "Libro Básico — Campaña de Oz (El Mago de Oz)",
+    "objetivo": "Detener a los invasores y proteger la aldea de Smaragd, que me ha elegido como su héroe.",
+    "biografia": "<p>Campeón valiente al servicio de Norman Henkle que desafía a los Cazadores en campo abierto para defender la aldea de Smaragd.</p>",
+    "descriptores": [
+      {
+        "name": "Héroe orgulloso de Smaragd",
+        "descripcion": "Me he convertido en un guerrero orgulloso y he descubierto mi potencial heroico. Nunca me arredro y soy un ejemplo para mis camaradas."
+      }
+    ],
+    "dones": [
+      {
+        "name": "Héroe",
+        "descripcion": "Inmune a toda forma de miedo y control mágico. Después de actuar, sus aliados obtienen +1 a su NO inspirados por su valor."
+      }
+    ]
+  },
+  {
+    "_id": "btPnj54Hirnlose0",
+    "name": "Hirnloser, el Genio",
+    "img": "systems/broken-tales/assets/icons/pnj.svg",
+    "categoria": "principal",
+    "nivelOposicion": 5,
+    "heridasMax": 3,
+    "cuentoOrigen": "Libro Básico — Campaña de Oz (El Mago de Oz)",
+    "objetivo": "Resolver cualquier problema potencial que aqueje a mi benefactor, Norman Henkle.",
+    "biografia": "<p>Estratega de intelecto infalible al servicio de Henkle, capaz de calcular cualquier variable y desbaratar los dones enemigos.</p>",
+    "descriptores": [
+      {
+        "name": "Mente estratega infalible",
+        "descripcion": "Mi mente se ha vuelto infalible y puedo calcular y probar cualquier variable en segundos. Tengo una estrategia para cada situación."
+      }
+    ],
+    "dones": [
+      {
+        "name": "Genio",
+        "descripcion": "Cuando alguien usa un don, Hirnloser puede impedir que se active desplegando una contramedida (hasta 3 veces por escena, máximo 1 por intercambio)."
+      }
+    ]
+  },
+  {
+    "_id": "btPnj55Dose00000",
+    "name": "Dose, el Gigante Enamorado",
+    "img": "systems/broken-tales/assets/npcs/dose.webp",
+    "categoria": "principal",
+    "nivelOposicion": 5,
+    "heridasMax": 3,
+    "cuentoOrigen": "Libro Básico — Campaña de Oz (El Mago de Oz)",
+    "objetivo": "Estoy enamorado de OZena y quiero salvarla para que vuelva a servir a Henkle, lo quiera ella o no.",
+    "biografia": "<p>Coloso de metal puro perdidamente enamorado de Dorothea (OZena); solo el latido de su corazón apasionado puede devolverle temporalmente la vulnerabilidad de la carne.</p>",
+    "descriptores": [
+      {
+        "name": "Coloso de acero enamorado",
+        "descripcion": "Mi cuerpo se ha convertido en puro metal y solo el poder del amor puede devolverme la carne y la sangre. Destruyo todo lo que amenace a mi dulce OZena."
+      }
+    ],
+    "dones": [
+      {
+        "name": "De acero y amor",
+        "descripcion": "Formado completamente de metal, no puede sufrir Heridas físicas. Solo vuelve a ser de carne y hueso durante un intercambio cuando su corazón late de amor al ver a OZena en peligro o bien dispuesta hacia él."
+      }
+    ]
+  },
+  {
+    "_id": "btPnj56Henkle000",
+    "name": "Norman Henkle, el Poderoso Mago",
+    "img": "systems/broken-tales/assets/npcs/norman-henkle.webp",
+    "categoria": "principal",
+    "nivelOposicion": 5,
+    "heridasMax": 2,
+    "cuentoOrigen": "Libro Básico — Campaña de Oz (El Mago de Oz)",
+    "objetivo": "Volver a mi época en solitario y convertirme en una celebridad gracias al poder de la magia.",
+    "biografia": "<p>Carismático manipulador de la aldea de Smaragd que construye un globo aerostático para activar la Rosa de los Vientos y regresar a su mundo.</p>",
+    "descriptores": [
+      {
+        "name": "Orador encantador y mago de deseos",
+        "descripcion": "Soy un poderoso mago y lo que deseo se convierte en realidad. Mi habilidad como orador encanta a todo el mundo."
+      }
+    ],
+    "dones": [
+      {
+        "name": "Globo aerostático",
+        "descripcion": "Acumula Contadores de tiempo según las acciones de los Cazadores; al alcanzar el tercer Contador de tiempo, el globo está listo para despegar y activar la Rosa de los Vientos."
+      }
+    ],
+    "contadores": [
+      {
+        "name": "Contadores de tiempo (Globo)",
+        "valor": 0,
+        "max": 3,
+        "inicial": 0,
+        "descripcion": "Al llegar a 3, el globo aerostático de Henkle está listo para despegar."
+      }
+    ]
+  }
+]

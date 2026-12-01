@@ -1,0 +1,248 @@
+{
+  "TYPES": {
+    "Actor": {
+      "cazador": "Hunter",
+      "aldeano": "Villager (The Village)",
+      "pnj": "NPC / Dark Presence"
+    },
+    "Item": {
+      "descriptor": "Descriptor",
+      "don": "Gift",
+      "egoOscuro": "Dark Ego",
+      "equipo": "Equipment / Item",
+      "herida": "Wound",
+      "contador": "Counter"
+    }
+  },
+  "BROKEN_TALES": {
+    "SystemTitle": "Broken Tales",
+    "Sheet": {
+      "Cazador": "Hunter Sheet",
+      "Aldeano": "Villager Sheet",
+      "Pnj": "NPC / Dark Presence Sheet",
+      "Item": "Item Sheet",
+      "Jugador": "Player",
+      "CazadorPlaceholder": "Hunter Name",
+      "JugadorPlaceholder": "Player Name",
+      "Tabs": {
+        "Hoja": "Hunter Sheet",
+        "HojaAldeano": "Villager Sheet",
+        "PuntoLibro": "Bookmark",
+        "Biografia": "Biography"
+      }
+    },
+    "Aldeano": {
+      "NombrePlaceholder": "Villager Name",
+      "Rol": "Role",
+      "Edad": "Age",
+      "WizardBtn": "Create Villager",
+      "WizardHint": "Guided Villager creation wizard with all official tables from The Village (Age, 21 Roles, Contact, Features, Bond, Possessions, and Gifts).",
+      "OrigenTitle": "Identity & Bond",
+      "ContactoCuentos": "Your contact with the Broken Tales",
+      "RasgosDistintivos": "Distinguishing Features",
+      "Vinculo": "Your Bond",
+      "Posesiones": "Possessions",
+      "DescripcionTitle": "Villager Description",
+      "HorrorTitle": "The Horror of the Broken Tales",
+      "HorrorShort": "+1 OL against NPCs or Threats tied to the Broken Tales until you inflict 1 Wound or overcome them.",
+      "HorrorDesc": "Any Position or Defense Check against an NPC or Threat clearly linked to the Broken Tales has its Opposition Level increased by 1 until you inflict 1 Wound or overcome it.",
+      "Muerto": "DEAD / OUT OF SCENARIO",
+      "MuertoHint": "The Villager suffered their last Wound. The Player may immediately create a new Villager using a Bond."
+    },
+    "Resources": {
+      "Soma": "Soma",
+      "SomaHint": "Inner strength. Spending 1 Soma grants +1 guaranteed Success or activates certain Gifts.",
+      "PX": "XP",
+      "PXHint": "Experience Points earned during Interludes from marked Descriptors.",
+      "Heridas": "Wounds",
+      "HeridaAdicional": "Extra Wound",
+      "HeridaAdicionalHint": "Enable extra Wound slot",
+      "FueraDeJuego": "OUT OF PLAY / DEAD",
+      "FueraDeJuegoHint": "The Hunter has reached their Wound limit. The Narrator reveals their fate."
+    },
+    "Sections": {
+      "Descriptores": "Descriptors",
+      "DescriptoresAdicionales": "Additional Descriptors",
+      "Dones": "Gifts",
+      "DonesEscenario": "Scenario Gifts",
+      "EgoOscuro": "Dark Ego",
+      "Equipo": "Equipment",
+      "Heridas": "Wounds",
+      "Contadores": "Counters",
+      "Notas": "Session Notes",
+      "HistoriaBreve": "Hunter's Tale",
+      "Biografia": "Background, Bonds & Journal",
+      "PuntoLibroTitle": "Once Upon a Time...",
+      "PuntoLibroSubtitle": "Additional descriptors, scenario gifts, and player notes"
+    },
+    "Descriptor": {
+      "Categoria": "Descriptor Type",
+      "Principal": "Primary",
+      "Adicional": "Additional (Scenario)",
+      "Especial": "Special (Gift / Dark Ego)",
+      "Marcado": "Once Upon a Time... (Flaw)",
+      "MarcadoHint": "Check this circle when you get into trouble using this descriptor's flaw (+1 XP at the next Interlude).",
+      "Especializacion": "Specialization",
+      "EspecializacionHint": "Bought for 1 XP during an Interlude: grants +1 bonus Success the first time used per scene.",
+      "EspecializacionUsada": "Used this scene",
+      "Empty": "No descriptors yet. Add one or drag it here."
+    },
+    "Don": {
+      "Categoria": "Gift Type",
+      "Estandar": "Hunter Gift",
+      "Escenario": "Scenario Gift",
+      "Pnj": "NPC / Threat Gift",
+      "CosteSoma": "Soma Cost",
+      "CosteSomaNota": "Cost Note",
+      "IncrementoEspecial": "Special Boost (OL + 2)",
+      "GastarSoma": "Spend Soma",
+      "Empty": "No gifts yet. Add one or drag it here."
+    },
+    "EgoOscuro": {
+      "Activador": "Trigger",
+      "Activo": "Active in Scene",
+      "Inactivo": "Dormant",
+      "Activar": "Activate Dark Ego",
+      "Desactivar": "End Dark Ego",
+      "Autoinfligir": "Self-inflict 1 Wound & Activate",
+      "AutoinfligirHint": "A player may voluntarily inflict 1 Wound on their Hunter to immediately activate their Dark Ego.",
+      "Empty": "No Dark Ego assigned. Add one or drag it here."
+    },
+    "Equipo": {
+      "Categoria": "Category",
+      "Equipo": "Equipment",
+      "Objeto": "Item",
+      "Reliquia": "Relic / Treasure",
+      "Consumible": "Consumable",
+      "Cantidad": "Quantity",
+      "Empty": "No equipment listed."
+    },
+    "Herida": {
+      "Tipo": "Slot",
+      "Normal": "Wound (1–3)",
+      "Adicional": "Extra Wound",
+      "Agravada": "Aggravated / Poisoned",
+      "AgravadaHint": "Aggravated wounds cannot be healed normally in an Interlude without a specific antidote.",
+      "Curar": "Heal Wound",
+      "Empty": "Unharmed"
+    },
+    "Contador": {
+      "Valor": "Current",
+      "Max": "Max (0 = unlimited)",
+      "Inicial": "Scenario Start",
+      "Empty": "No active counters."
+    },
+    "Pnj": {
+      "Categoria": "Category",
+      "Menor": "Minor NPC",
+      "Principal": "Major NPC",
+      "PresenciaOscura": "Dark Presence",
+      "Amenaza": "Threat",
+      "NivelOposicion": "Opposition Level (OL)",
+      "HeridasMax": "Max Wounds",
+      "Objetivo": "Goal",
+      "CuentoOrigen": "Origin Tale",
+      "PalabrasClave": "Keywords",
+      "PerturbacionPuntal": "Environmental Effect (Disruption / Anchor)"
+    },
+    "Actions": {
+      "RealizarPrueba": "Make Test",
+      "Interludio": "Interlude",
+      "Anadir": "Add",
+      "Editar": "Edit",
+      "Eliminar": "Delete",
+      "EnviarChat": "Send to Chat",
+      "Sumar": "Increase",
+      "Restar": "Decrease"
+    },
+    "Opposition": {
+      "Facil": "Easy (3)",
+      "Intermedio": "Medium (5)",
+      "Dificil": "Hard (7)",
+      "Personalizado": "Custom"
+    },
+    "TestType": {
+      "Posicion": "Position Test",
+      "Defensa": "Defense Test",
+      "PosicionDesc": "Actively push your intent in the scene (may inflict 1 Wound if appropriate). Narrator describes outcome.",
+      "DefensaDesc": "Avoid danger, trap, or an NPC/threat action. Player describes outcome; failing usually inflicts 1 Wound."
+    },
+    "Outcomes": {
+      "Fracaso": "Failure",
+      "TriunfoCoste": "Success with a Cost",
+      "Triunfo": "Success",
+      "TriunfoIncremento": "Success with a Boost",
+      "Posicion": {
+        "Fracaso": "The action fails. The Narrator advances the situation with adverse consequences.",
+        "TriunfoCoste": "The Hunter gets what they want, with a cost chosen by the Narrator. May inflict 1 Wound if appropriate.",
+        "Triunfo": "The Hunter achieves their goal cleanly. May also inflict 1 Wound if appropriate.",
+        "TriunfoIncremento": "Greater success than expected: gain a Boost or trigger a Gift's special boost. May inflict 1 Wound if appropriate."
+      },
+      "Defensa": {
+        "Fracaso": "The Hunter fails to avoid the danger and suffers the consequences (usually 1 Wound).",
+        "TriunfoCoste": "The danger is avoided, with a complication chosen by the Narrator.",
+        "Triunfo": "The danger is avoided with no complications.",
+        "TriunfoIncremento": "The danger is avoided perfectly, also gaining a narrative or Gift boost."
+      }
+    },
+    "RollDialog": {
+      "Title": "Test Assistant — Monad Echo",
+      "TipoPrueba": "Test Type",
+      "NivelOposicion": "Opposition Level (OL)",
+      "DescriptoresTitle": "Which Descriptor applies to the narration?",
+      "SinDescriptor": "No relevant descriptor (1 Base Success)",
+      "ConDescriptor": "Relevant descriptor applied (3 Base Successes)",
+      "UsarEspecializacion": "Use Specialization (+1 Bonus Success)",
+      "Modificadores": "Modifiers",
+      "ExitosAdicionales": "Bonus Successes",
+      "Penalizadores": "Penalties",
+      "GastoSoma": "Spend Soma",
+      "SomaDisponible": "Available",
+      "GastarContador": "Spend Counter (optional)",
+      "ObjetivoTitle": "Choose your wager before rolling",
+      "ObjetivoHelp": "In Broken Tales you choose your target outcome beforehand. Each d6 adds +1 Success, but rolling a 1 on ANY die turns the entire test into a Failure.",
+      "ExitosGarantizados": "Guaranteed Successes",
+      "DadosATirar": "Dice to Roll",
+      "ExitoSeguro": "Automatic Success (0 dice)",
+      "ProbExito": "Success",
+      "ProbFracaso": "Failure (any 1)",
+      "NoAlcanza": "Below OL",
+      "ConfirmarTirada": "Roll Test",
+      "ConfirmarSinDados": "Resolve Without Dice",
+      "Cancelar": "Cancel"
+    },
+    "Interludio": {
+      "Title": "Declare an Interlude",
+      "Intro": "Hunters catch their breath between scenes. Remember that the scenario and NPCs keep moving in the meantime.",
+      "EraseUnaVezTitle": "1. Once Upon a Time... (Marked Descriptors → XP)",
+      "SinMarcados": "No descriptors are currently marked.",
+      "ConvertirMarcas": "Convert marks into +{count} XP and clear circles",
+      "DescansoTitle": "2. Free Interlude Recovery",
+      "RecuperarSoma": "Recover 2 Soma",
+      "CurarHerida": "Heal 1 Wound",
+      "SinHeridasCurables": "No healable wounds",
+      "GastarPXTitle": "3. Spend Additional XP (optional)",
+      "PXDisponibles": "Available XP after marks",
+      "PXRestantes": "Remaining XP",
+      "ExtraSoma": "+2 Soma (1 XP each)",
+      "ExtraHerida": "Heal additional Wound (1 XP)",
+      "ComprarEspec": "Turn Descriptor into Specialization (1 XP)",
+      "ComprarDonEscenario": "Gain Scenario Gift (1 XP)",
+      "NombreDonEscenario": "Scenario gift name",
+      "DescDonEscenario": "Scenario gift effect",
+      "Aplicar": "Complete Interlude",
+      "Cancelar": "Cancel"
+    },
+    "Notifications": {
+      "SinSoma": "Not enough Soma available.",
+      "SinPX": "Not enough XP for all selected purchases.",
+      "EgoOscuroHint": "You suffered 1 Wound. Remember you may activate your Dark Ego for this scene.",
+      "EgoOscuroActivado": "{name} activates their Dark Ego: {ego}",
+      "EgoOscuroDesactivado": "{name} calms their Dark Ego.",
+      "HeridaAutoinfligida": "{name} self-inflicts 1 Wound to unleash their Dark Ego.",
+      "FueraDeJuego": "{name} has reached their Wound limit and is Out of Play!",
+      "ItemEnviado": "Item posted to chat.",
+      "InterludioCompletado": "Interlude completed for {name}."
+    }
+  }
+}

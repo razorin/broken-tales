@@ -1,0 +1,125 @@
+<div class="bt-chat-card bt-chat-test outcome-{{evaluation.outcomeKey}}">
+  <header class="bt-chat-head">
+    <img src="{{actorImg}}" alt="{{actorName}}" class="bt-chat-avatar" />
+    <div class="bt-chat-head-info">
+      <div class="bt-chat-actor">{{testTypeLabel}}</div>
+      <div class="bt-chat-sub">
+        <span class="bt-chat-no">NO {{evaluation.nivelOposicion}}</span>
+        {{#if egoActivoName}}
+          <span class="bt-chat-ego-pill" data-tooltip="{{egoActivoSnippet}}">
+            <i class="fas fa-fire"></i> {{egoActivoName}}
+          </span>
+        {{/if}}
+      </div>
+    </div>
+  </header>
+
+  <div class="bt-chat-outcome-banner outcome-{{evaluation.outcomeKey}}">
+    <div class="bt-chat-outcome-title">{{outcomeLabel}}</div>
+    <div class="bt-chat-outcome-score">
+      {{#if evaluation.hayUno}}
+        <span>Lobo (Fracaso)</span>
+      {{else}}
+        <span>{{evaluation.totalExitos}} Éxitos vs NO {{evaluation.nivelOposicion}}</span>
+      {{/if}}
+    </div>
+  </div>
+
+  <p class="bt-chat-rule-text">{{outcomeRule}}</p>
+
+  <!-- REGISTRO DE CONFIGURACIÓN DE LA TIRADA (SOLO CAMPOS RELEVANTES) -->
+  <div class="bt-chat-ledger">
+    {{#if descriptors.length}}
+      <div class="bt-ledger-row bt-ledger-descriptors">
+        <span class="bt-ledger-key">Descriptor</span>
+        <div class="bt-ledger-chips">
+          {{#each descriptors as |d|}}
+            <span class="bt-chat-chip" {{#if d.snippet}}data-tooltip="{{d.snippet}}"{{/if}}>
+              {{d.name}}
+            </span>
+          {{/each}}
+        </div>
+      </div>
+    {{/if}}
+
+    <div class="bt-ledger-pills">
+      <span class="bt-ledger-pill" data-tooltip="{{#if evaluation.usaDescriptor}}Con descriptor relevante: 3 Éxitos básicos{{else}}Sin descriptor relevante: 1 Éxito básico{{/if}}">
+        <span>Básicos</span>
+        <strong>{{evaluation.exitosBasicos}}</strong>
+      </span>
+
+      {{#if (btGt evaluation.bonoEspecializacion 0)}}
+        <span class="bt-ledger-pill is-spec" {{#if especializacionName}}data-tooltip="Especialización usada: {{especializacionName}}"{{/if}}>
+          <span>Especialización</span>
+          <strong>+{{evaluation.bonoEspecializacion}}</strong>
+        </span>
+      {{/if}}
+
+      {{#if (btGt evaluation.exitosAdicionales 0)}}
+        <span class="bt-ledger-pill is-bonus" data-tooltip="Éxitos adicionales por Dones, Ego Oscuro o ayuda">
+          <span>Dones / Ego</span>
+          <strong>+{{evaluation.exitosAdicionales}}</strong>
+        </span>
+      {{/if}}
+
+      {{#if (btGt evaluation.penalizadores 0)}}
+        <span class="bt-ledger-pill is-pen" data-tooltip="Penalizadores restados del total">
+          <span>Penal.</span>
+          <strong>−{{evaluation.penalizadores}}</strong>
+        </span>
+      {{/if}}
+
+      {{#if (btGt evaluation.somaGastado 0)}}
+        <span class="bt-ledger-pill is-soma" data-tooltip="Puntos de Soma gastados (+1 Éxito garantizado c/u)">
+          <span>Soma</span>
+          <strong>+{{evaluation.somaGastado}}</strong>
+        </span>
+      {{/if}}
+
+      {{#if (btGt evaluation.diceCount 0)}}
+        <span class="bt-ledger-pill">
+          <span>Dados</span>
+          <strong>{{evaluation.diceCount}}</strong>
+        </span>
+      {{/if}}
+
+      {{#if contadorNombre}}
+        <span class="bt-ledger-pill is-counter" data-tooltip="Contador gastado en esta prueba (−1)">
+          <span>{{contadorNombre}}</span>
+          <strong>−1</strong>
+        </span>
+      {{/if}}
+    </div>
+
+    {{#if (btAnd evaluation.hayUno intendedOutcomeLabel)}}
+      <div class="bt-ledger-wager">
+        Apuesta declarada: <strong>{{intendedOutcomeLabel}}</strong> ({{intendedExitos}} éxitos)
+      </div>
+    {{/if}}
+
+    {{#if nota}}
+      <div class="bt-chat-note">
+        <i class="fas fa-feather-alt"></i> {{nota}}
+      </div>
+    {{/if}}
+  </div>
+
+  {{#if evaluation.dice.length}}
+    <div class="bt-dice-tray">
+      {{#each evaluation.dice as |die|}}
+        <div
+          class="bt-die-face {{#if die.isFailure}}is-fail{{else}}is-pass{{/if}}"
+          data-tooltip="{{#if die.isFailure}}Lobo — Fracaso{{else}}Éxito (+1){{/if}}"
+        >
+          {{#if die.isFailure}}
+            <img src="{{../wolfIcon}}" alt="Lobo (Fracaso)" class="bt-die-wolf" />
+          {{/if}}
+        </div>
+      {{/each}}
+    </div>
+  {{else}}
+    <div class="bt-auto-ribbon">
+      <i class="fas fa-feather-alt"></i> Resuelto sin lanzar dados (éxito automático)
+    </div>
+  {{/if}}
+</div>

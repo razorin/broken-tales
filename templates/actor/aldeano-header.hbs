@@ -1,0 +1,104 @@
+<header class="bt-sheet-header bt-aldeano-header">
+  <div class="bt-header-inner">
+    <div class="bt-portrait-frame">
+      <img
+        src="{{actor.img}}"
+        alt="{{actor.name}}"
+        class="bt-portrait-img"
+        data-action="onEditImage"
+        data-field="img"
+        data-tooltip="Cambiar retrato"
+      />
+    </div>
+
+    <div class="bt-identity">
+      <input
+        type="text"
+        name="name"
+        value="{{actor.name}}"
+        class="bt-hunter-name"
+        placeholder="{{localize 'BROKEN_TALES.Aldeano.NombrePlaceholder'}}"
+      />
+      <div class="bt-aldeano-meta-bar">
+        <div class="bt-player-row">
+          <span class="bt-player-label">{{localize "BROKEN_TALES.Aldeano.Rol"}}</span>
+          <input
+            type="text"
+            name="system.rol"
+            value="{{system.rol}}"
+            class="bt-player-input"
+            placeholder="Ej.: Bruja, Herrero..."
+          />
+        </div>
+        <div class="bt-player-row">
+          <span class="bt-player-label">{{localize "BROKEN_TALES.Aldeano.Edad"}}</span>
+          <select name="system.edadGrupo" class="bt-age-select">
+            {{selectOptions edadChoices selected=system.edadGrupo}}
+          </select>
+        </div>
+        <div class="bt-player-row">
+          <span class="bt-player-label">{{localize "BROKEN_TALES.Sheet.Jugador"}}</span>
+          <input
+            type="text"
+            name="system.jugador"
+            value="{{system.jugador}}"
+            class="bt-player-input bt-player-input-sm"
+            placeholder="{{localize 'BROKEN_TALES.Sheet.JugadorPlaceholder'}}"
+          />
+        </div>
+      </div>
+
+      <div class="bt-header-actions">
+        <button type="button" class="bt-btn bt-btn-primary" data-action="openTestDialog">
+          <i class="fas fa-dice-d6"></i>
+          <span>{{localize "BROKEN_TALES.Actions.RealizarPrueba"}}</span>
+        </button>
+        <button type="button" class="bt-btn bt-btn-ghost" data-action="openInterludio">
+          <i class="fas fa-campground"></i>
+          <span>{{localize "BROKEN_TALES.Actions.Interludio"}}</span>
+          {{#if (btGt marcadosCount 0)}}
+            <span class="bt-badge-pill">+{{marcadosCount}} PX</span>
+          {{/if}}
+        </button>
+        {{#if editable}}
+          <button
+            type="button"
+            class="bt-btn bt-btn-ghost bt-btn-wizard"
+            data-action="openVillagerWizard"
+            data-tooltip="{{localize 'BROKEN_TALES.Aldeano.WizardHint'}}"
+          >
+            <i class="fas fa-wand-magic-sparkles"></i>
+            <span>{{localize "BROKEN_TALES.Aldeano.WizardBtn"}}</span>
+          </button>
+        {{/if}}
+      </div>
+    </div>
+
+    <div class="bt-medallions">
+      <div class="bt-medallion bt-medallion-soma" data-tooltip="{{localize 'BROKEN_TALES.Resources.SomaHint'}}">
+        <span class="bt-medallion-label">{{localize "BROKEN_TALES.Resources.Soma"}}</span>
+        <div class="bt-medallion-controls">
+          <button type="button" class="bt-med-step" data-action="adjustSoma" data-delta="-1" aria-label="Reducir Soma">−</button>
+          <span class="bt-medallion-val">{{system.soma.value}}</span>
+          <button type="button" class="bt-med-step" data-action="adjustSoma" data-delta="1" aria-label="Aumentar Soma">+</button>
+        </div>
+        <div class="bt-medallion-sub">
+          <span>/</span>
+          <input type="number" name="system.soma.max" value="{{system.soma.max}}" min="1" max="20" class="bt-med-max-input" />
+        </div>
+      </div>
+
+      <div class="bt-medallion bt-medallion-px" data-tooltip="{{localize 'BROKEN_TALES.Resources.PXHint'}}">
+        <span class="bt-medallion-label">{{localize "BROKEN_TALES.Resources.PX"}}</span>
+        <div class="bt-medallion-controls">
+          <button type="button" class="bt-med-step" data-action="adjustPX" data-delta="-1" aria-label="Reducir PX">−</button>
+          <span class="bt-medallion-val">{{system.px}}</span>
+          <button type="button" class="bt-med-step" data-action="adjustPX" data-delta="1" aria-label="Aumentar PX">+</button>
+        </div>
+        <div class="bt-medallion-sub">
+          <span>exp.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
